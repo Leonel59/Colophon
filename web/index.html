@@ -959,7 +959,8 @@
       display: flex; align-items: center; gap: 28px;
     }
     .fc3-cov {
-      width: 132px; aspect-ratio: 3 / 4; border-radius: 3px 10px 10px 3px; object-fit: cover;
+      width: auto; height: 186px; max-width: 148px;
+      border-radius: 3px 10px 10px 3px; object-fit: contain;
       flex-shrink: 0;
       box-shadow: -10px 20px 44px rgba(0, 0, 0, 0.48), -4px 0 0 #d8d0c0;
     }
@@ -2170,21 +2171,27 @@
           ctx.font = "700 17px ui-monospace, Menlo, Consolas, monospace";
           ctx.fillText(isEn ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS" : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS", 74, 82);
 
-          // 4. Physical 3D-spine cover
+          // 4. Physical 3D-spine cover — exact natural aspect ratio (ZERO cropping!)
+          let tx = 74;
           if (covImg) {
+            const maxW = 224, maxH = 304;
+            const natRatio = (covImg.naturalWidth || 3) / (covImg.naturalHeight || 4);
+            let dw = maxW, dh = Math.round(maxW / natRatio);
+            if (dh > maxH) { dh = maxH; dw = Math.round(maxH * natRatio); }
+            const dx = 74, dy = Math.round(346 - dh / 2);
             ctx.save();
             ctx.shadowColor = "rgba(0,0,0,0.48)"; ctx.shadowBlur = 40; ctx.shadowOffsetX = -8; ctx.shadowOffsetY = 18;
             ctx.fillStyle = "#d8d0c0";
-            ctx.beginPath(); ctx.roundRect(68, 200, 14, 292, [6, 0, 0, 6]); ctx.fill();
+            ctx.beginPath(); ctx.roundRect(dx - 6, dy, 14, dh, [6, 0, 0, 6]); ctx.fill();
             ctx.restore();
             ctx.save();
-            ctx.beginPath(); ctx.roundRect(74, 200, 218, 292, [4, 12, 12, 4]); ctx.clip();
-            ctx.drawImage(covImg, 74, 200, 218, 292);
+            ctx.beginPath(); ctx.roundRect(dx, dy, dw, dh, [4, 12, 12, 4]); ctx.clip();
+            ctx.drawImage(covImg, dx, dy, dw, dh);
             ctx.restore();
+            tx = dx + dw + 44;
           }
 
           // 5. Title + meta + score pill
-          const tx = covImg ? 336 : 74;
           ctx.fillStyle = fg;
           ctx.font = "700 44px Georgia, serif";
           const words = j.name.split(" ");
