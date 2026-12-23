@@ -22,6 +22,7 @@
   <a href="#visual-showcase">Showcase</a> ·
   <a href="#key-scientific-finding-the-3-layer-orcid-gap">3-Layer ORCID Finding</a> ·
   <a href="#snapshot-summary-29-verified-journals">All 29 Journals</a> ·
+  <a href="#end-to-end-process-architecture">Process Flow</a> ·
   <a href="#scoring-rubric-0100">Rubric</a> ·
   <a href="#quick-start">Quick Start</a>
 </p>
@@ -114,6 +115,94 @@ Generated `2026-12-23 UTC` — average national health score: **`80.9 / 100`**.
 *\* Independent Honduran OJS portal outside CAMJOL.*
 
 </details>
+
+---
+
+## End-to-End Process Architecture
+
+Full industrial-style process flow from raw source discovery to the verified, hardened public portal:
+
+```mermaid
+flowchart TB
+    subgraph S1["1. Discovery & Catalog Deduplication"]
+        A1["CAMJOL Portal (camjol.info)"]
+        A2["OpenAlex API (country_code:HN)"]
+        A3["DOAJ API (publisher.country:HN)"]
+        A4["Independent OJS (.edu.hn / Self-Hosted)"]
+        A5["Deduplicate by Slug, ISSN & Name"]
+        A6["config/journals_hn.json (29 Verified Journals)"]
+        A1 --> A5
+        A2 --> A5
+        A3 --> A5
+        A4 --> A5
+        A5 --> A6
+    end
+
+    subgraph S2["2. Security Gate & Live Forensic Audit (audit_ojs.py)"]
+        G1["SSRF & URL Guard (Public HTTPS Only + Safe Redirects)"]
+        G2["XML Safety Gate (Reject DOCTYPE / ENTITY + 2 MB Cap)"]
+        C1["HTTPS / SSL Cert Validity (15 pts)"]
+        C2["OAI-PMH Identify & ListRecords (20 pts)"]
+        C3["Crossref DOI Resolution (25 pts)"]
+        C4["3-Layer ORCID Cross-Check: Crossref + HTML + XML (15 pts)"]
+        C5["Creative Commons License Detection (15 pts)"]
+        C6["Digital Preservation: PKP PN / LOCKSS / CLOCKSS (10 pts)"]
+        A6 --> G1
+        G1 --> C1
+        G1 --> G2
+        G2 --> C2
+        C2 --> C3
+        C2 --> C4
+        G1 --> C5
+        G1 --> C6
+    end
+
+    subgraph S3["3. Scoring, Enrichment & Caching"]
+        SC["Frozen Rubric (pipeline/scoring.py, 0-100)"]
+        J1["data/snapshots/journals_hn.json (29 Journals, Avg 80.9)"]
+        J2["data/snapshots/articles_hn.json (271 Live Articles)"]
+        J3["assets/covers/*.webp (29 Local WebP Covers)"]
+        C1 --> SC
+        C2 --> SC
+        C3 --> SC
+        C4 --> SC
+        C5 --> SC
+        C6 --> SC
+        SC --> J1
+        C2 --> J2
+        G1 --> J3
+    end
+
+    subgraph S4["4. Verification Gate (unittest)"]
+        T1["TestScoring (Deterministic Rubric)"]
+        T2["TestParsers (DOI, License, OAI XML)"]
+        T3["TestSnapshotIntegrity (host_type, Math, Alignment)"]
+        T4["TestSecurityHardening (CSP, HTTPS, SSRF, DTD)"]
+        T5["TestWebIntegrity (Responsive, Assets, Zero Tracking)"]
+        J1 --> T1
+        J1 --> T3
+        J2 --> T3
+        J3 --> T5
+        T1 --> T2
+        T3 --> T4
+    end
+
+    subgraph S5["5. Public Portal Delivery (web/index.html)"]
+        P0["GitHub Pages (CSP + no-referrer + safeUrl)"]
+        P1["Unified 3D Stack & Filters (CAMJOL / Independent)"]
+        P2["Ctrl+K Global Search (29 Journals + 271 Articles)"]
+        P3["Ver Revista Modal (Abstracts + APA/IEEE/BibTeX)"]
+        P4["EV2 Timeline + Paginated Matrix (TB2)"]
+        P5["Shareable Card (16:9 PNG + #SLUG Deep Links)"]
+        T4 --> P0
+        T5 --> P0
+        P0 --> P1
+        P0 --> P2
+        P0 --> P3
+        P0 --> P4
+        P0 --> P5
+    end
+```
 
 ---
 
