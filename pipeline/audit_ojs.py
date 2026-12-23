@@ -14,6 +14,7 @@ Performs 6 objective, reproducible checks on each public OJS journal catalog ent
 from __future__ import annotations
 
 import argparse
+import ipaddress
 import json
 import re
 import socket
@@ -93,12 +94,43 @@ def detect_preservation(text: str) -> tuple[str, list[str]]:
     return "ok", norm
 
 
+def _has_unsafe_xml_dtd(xml_text: str) -> bool:
+    """Reject XML documents carrying DTD or ENTITY declarations (defense-in-depth)."""
+    head = (xml_text or "")[:16384].upper()
+    return "<!DOCTYPE" in head or "<!ENTITY" in head
+
+
+def _validate_public_url(url: str) -> urllib.parse.ParseResult:
+    """Allow only public http(s) URLs and block loopback/private/link-local hosts (SSRF guard)."""
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme.lower() not in ("https", "http") or not parsed.hostname:
+        raise ValueError(f"unsupported_url_scheme:{parsed.scheme}")
+    host = parsed.hostname.strip().lower()
+    if host == "localhost" or host.endswith(".localhost") or host.endswith(".local"):
+        raise ValueError("blocked_private_host")
+    try:
+        ip = ipaddress.ip_address(host)
+    except ValueError:
+        ip = None
+    if ip is not None and (ip.is_private or ip.is_loopback or ip.is_link_local or ip.is_multicast or ip.is_reserved):
+        raise ValueError("blocked_private_ip")
+    return parsed
+
+
+class _SafeRedirectHandler(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # type: ignore[override]
+        _validate_public_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def parse_oai_identify(xml_text: str) -> dict[str, Any]:
     """Parse OAI-PMH Identify XML response without throwing on malformed input."""
+    if _has_unsafe_xml_dtd(xml_text):
+        return {"valid": False, "error": "unsafe_xml_dtd"}
     try:
         root = ET.fromstring(xml_text)
-    except ET.ParseError as exc:
-        return {"valid": False, "error": f"xml_parse_error:{exc}"}
+    except ET.ParseError:
+        return {"valid": False, "error": "xml_parse_error"}
 
     ident = root.find(".//oai:Identify", OAI_NS)
     if ident is None:
@@ -115,6 +147,8 @@ def parse_oai_identify(xml_text: str) -> dict[str, Any]:
 
 def parse_oai_sample_records(xml_text: str, max_records: int = 25) -> dict[str, Any]:
     """Inspect OAI-PMH ListRecords (oai_dc) XML for DOIs, ORCIDs, licenses, and record count."""
+    if _has_unsafe_xml_dtd(xml_text):
+        return {"records": 0, "dois": [], "orcids_found": 0, "license_hits": 0}
     try:
         root = ET.fromstring(xml_text)
     except ET.ParseError:
@@ -144,7 +178,10 @@ def parse_oai_sample_records(xml_text: str, max_records: int = 25) -> dict[str, 
 
 def check_ssl_cert(url: str, timeout: int = 10) -> dict[str, Any]:
     """Verify HTTPS TLS certificate validity and days remaining."""
-    parsed = urllib.parse.urlparse(url)
+    try:
+        parsed = _validate_public_url(url)
+    except ValueError as exc:
+        return {"status": "bad", "days_remaining": None, "error": str(exc)}
     if parsed.scheme.lower() != "https" or not parsed.hostname:
         return {"status": "bad", "days_remaining": None, "error": "not_https"}
 
@@ -166,9 +203,11 @@ def check_ssl_cert(url: str, timeout: int = 10) -> dict[str, Any]:
 
 
 def _http_get_text(url: str, mailto: str | None = None, timeout: int = 18) -> tuple[int, str]:
+    _validate_public_url(url)
     ua = f"Colophon-Audit/{SCHEMA_VERSION} (mailto:{mailto})" if mailto else f"Colophon-Audit/{SCHEMA_VERSION}"
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "text/html,application/xml,application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    opener = urllib.request.build_opener(_SafeRedirectHandler())
+    with opener.open(req, timeout=timeout) as resp:
         raw = resp.read(2_000_000)  # Cap read at 2 MB per page
         return resp.status, raw.decode("utf-8", errors="replace")
 

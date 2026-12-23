@@ -196,5 +196,70 @@ class TestWebIntegrity(unittest.TestCase):
             self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing cover WebP for {j['slug']}")
 
 
+class TestSecurityHardening(unittest.TestCase):
+    """Static-portal and pipeline cybersecurity regression tests."""
+
+    def test_html_security_headers_and_sinks(self) -> None:
+        import re
+
+        root = Path(__file__).resolve().parent.parent
+        for rel in ("index.html", "web/index.html"):
+            html = (root / rel).read_text(encoding="utf-8")
+            self.assertIn('http-equiv="Content-Security-Policy"', html, f"Missing CSP in {rel}")
+            self.assertIn("object-src 'none'", html, f"Missing object-src 'none' in {rel}")
+            self.assertIn("base-uri 'self'", html, f"Missing base-uri 'self' in {rel}")
+            self.assertIn("form-action 'none'", html, f"Missing form-action 'none' in {rel}")
+            self.assertIn('name="referrer" content="no-referrer"', html, f"Missing referrer policy in {rel}")
+
+        web = (root / "web" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("const safeUrl =", web)
+        self.assertIn("connect-src 'self'", web)
+        self.assertNotIn("document.write(", web)
+        self.assertNotIn("eval(", web)
+        self.assertNotIn("new Function(", web)
+
+        # Every target="_blank" tag must declare rel="noopener noreferrer"
+        blank_tags = re.findall(r'<a\b[^>]*target="_blank"[^>]*>', web)
+        self.assertGreater(len(blank_tags), 5)
+        for tag in blank_tags:
+            self.assertIn('rel="noopener noreferrer"', tag, f"Missing noopener noreferrer on: {tag}")
+
+    def test_snapshot_urls_are_strictly_https(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        snap = json.loads((root / "data" / "snapshots" / "journals_hn.json").read_text(encoding="utf-8"))
+        arts = json.loads((root / "data" / "snapshots" / "articles_hn.json").read_text(encoding="utf-8"))
+        for j in snap["journals"]:
+            for key in ("url", "oai_url", "cover_url"):
+                val = j.get(key)
+                if val:
+                    self.assertTrue(val.startswith("https://"), f"Unsafe URL {j['slug']}.{key}={val}")
+        for slug, bucket in arts["by_slug"].items():
+            for a in bucket.get("articles", []):
+                for key in ("url", "pdf_url"):
+                    val = a.get(key)
+                    if val:
+                        self.assertTrue(val.startswith("https://"), f"Unsafe article URL {slug}.{key}={val}")
+
+    def test_pipeline_ssrf_and_xml_dtd_guards(self) -> None:
+        for bad_url in (
+            "file:///etc/passwd",
+            "javascript:alert(1)",
+            "http://127.0.0.1:8080/oai",
+            "http://localhost/admin",
+            "http://169.254.169.254/latest/meta-data/",
+            "http://10.0.0.1/internal",
+            "http://192.168.1.1/router",
+        ):
+            with self.assertRaises(ValueError, msg=f"Should block {bad_url}"):
+                ao._validate_public_url(bad_url)
+        ao._validate_public_url("https://camjol.info/index.php/PDAC/oai")
+
+        dtd_xml = '<?xml version="1.0"?><!DOCTYPE foo [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><OAI-PMH/>'
+        self.assertEqual(ao.parse_oai_identify(dtd_xml), {"valid": False, "error": "unsafe_xml_dtd"})
+        self.assertEqual(ao.parse_oai_sample_records(dtd_xml)["records"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

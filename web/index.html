@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://camjol.info https://*.camjol.info data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
   <title>Colophon — Open Journal Health Index (Honduras)</title>
   <meta name="description" content="Observatorio abierto y reproducible de salud técnica de revistas científicas OJS en Honduras." />
   <link rel="icon" type="image/svg+xml" href="../assets/colophon-logo.svg" />
@@ -1308,8 +1310,8 @@
         <div>
           <div class="f1-col-h" id="fColSrc">Recursos</div>
           <div class="f1-list">
-            <a class="f1-link" href="https://camjol.info" target="_blank" rel="noreferrer" id="fLinkCam">Fuente: CAMJOL ↗</a>
-            <a class="f1-link" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noreferrer" id="fLinkOrc">ORCID del Autor ↗</a>
+            <a class="f1-link" href="https://camjol.info" target="_blank" rel="noopener noreferrer" id="fLinkCam">Fuente: CAMJOL ↗</a>
+            <a class="f1-link" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer" id="fLinkOrc">ORCID del Autor ↗</a>
             <a class="f1-link" href="../assets/colophon-logo.svg" download id="fLinkLogo">Descargar Logo SVG ↓</a>
           </div>
         </div>
@@ -1391,7 +1393,7 @@
           <div class="doi-list" id="mDois"></div>
           <div class="dev-toggle-row">
             <button class="dev-btn" id="rawJsonBtn" type="button">Ver datos técnicos (JSON)</button>
-            <a class="dev-btn" id="rawXmlLink" href="#" target="_blank" rel="noreferrer">XML original ↗</a>
+            <a class="dev-btn" id="rawXmlLink" href="#" target="_blank" rel="noopener noreferrer">XML original ↗</a>
           </div>
           <div class="raw-wrap" id="rawWrap">
             <pre class="json-box" id="mJson"></pre>
@@ -1522,7 +1524,7 @@
             </p>
             <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.6;" id="abAuthor">
               Creado por <strong style="color:var(--ink);">Luis Leonel Mejía Romero</strong> · Tegucigalpa, Honduras<br>
-              ORCID: <a href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noreferrer" style="color:var(--accent);text-decoration:none;">0009-0002-4199-7460 ↗</a>
+              ORCID: <a href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;">0009-0002-4199-7460 ↗</a>
             </div>
           </div>
         </div>
@@ -1536,8 +1538,8 @@
       <div class="m-foot">
         <span style="font-family:var(--mono);font-size:10.5px;color:var(--muted);" id="abLicense">Licencia MIT · Datos y código reproducibles</span>
         <div class="m-foot-btns">
-          <a class="cta ghost" href="https://camjol.info" target="_blank" rel="noreferrer">CAMJOL ↗</a>
-          <a class="cta pri" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noreferrer">ORCID ↗</a>
+          <a class="cta ghost" href="https://camjol.info" target="_blank" rel="noopener noreferrer">CAMJOL ↗</a>
+          <a class="cta pri" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
         </div>
       </div>
     </div>
@@ -1559,6 +1561,18 @@
       `<svg class="card-bg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#e8983e" stroke-width="1.6"><ellipse cx="600" cy="350" rx="460" ry="120" transform="rotate(-14 600 350)"/></g></svg>`
     ];
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    const safeUrl = (u, fallback = "#") => {
+      try {
+        const raw = String(u ?? "").trim();
+        if (!raw) return fallback;
+        const parsed = new URL(raw, location.href);
+        if (parsed.protocol === "https:") return parsed.href;
+        if (parsed.protocol === "http:" && (parsed.hostname === "localhost" || parsed.hostname === "127.0.0.1")) return parsed.href;
+        return fallback;
+      } catch {
+        return fallback;
+      }
+    };
     const I18N = {
       es: {
         nav_journals: "Revistas", nav_index: "Índice", nav_table: "Tabla", nav_about: "Acerca",
@@ -1854,11 +1868,11 @@
       document.getElementById("revistas").innerHTML = list.map((j, idx) => {
         const ev = j.evidence || {};
         const bgLayer = j.cover_url
-          ? `<img class="ambient-bg" src="${esc(j.cover_url)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
+          ? `<img class="ambient-bg" src="${esc(safeUrl(j.cover_url, ""))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
           : `${ARTS[idx % ARTS.length]}<div class="ambient-overlay"></div>`;
         const floatDelay = `${(idx % 5) * -1.1}s`;
         const book3dHtml = j.cover_url
-          ? `<div class="book-stage"><div class="book-float" style="animation-delay:${floatDelay};"><div class="book3d"><img src="${esc(j.cover_url)}" alt="Portada ${esc(j.name)}" loading="lazy" onerror="this.closest('.book-stage').style.display='none'" /></div></div></div>`
+          ? `<div class="book-stage"><div class="book-float" style="animation-delay:${floatDelay};"><div class="book3d"><img src="${esc(safeUrl(j.cover_url, ""))}" alt="Portada ${esc(j.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.book-stage').style.display='none'" /></div></div></div>`
           : "";
         const presLbl = (ev.preservation_signals || [])[0] || "PRES";
         const hudItems = [
@@ -1905,7 +1919,7 @@
         <tr data-slug="${esc(j.slug)}">
           <td>
             <div class="j-cell">
-              ${j.cover_url ? `<img class="mini-cov" src="${esc(j.cover_url)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" />` : ""}
+              ${j.cover_url ? `<img class="mini-cov" src="${esc(safeUrl(j.cover_url, ""))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'" />` : ""}
               <div>
                 <strong>${esc(j.name)}</strong>
                 <div style="font-size:11px;color:var(--muted);">${esc(j.slug)} · ${esc(j.issn ? `ISSN ${j.issn}` : j.institution)}</div>
@@ -2038,8 +2052,8 @@
             <div class="art-actions">
               ${a.abstract ? `<button class="mini-btn toggle-abs" type="button">${esc(tr().read_abs)}</button>` : ""}
               <button class="mini-btn toggle-cite" type="button">${LANG === "en" ? "Cite" : "Citar"}</button>
-              ${a.doi ? `<a class="mini-btn" href="https://doi.org/${encodeURIComponent(a.doi)}" target="_blank" rel="noreferrer">DOI ↗</a>` : ""}
-              <a class="mini-btn pri" href="${esc(a.pdf_url || a.url || j.url)}" target="_blank" rel="noreferrer">${esc(tr().read_pdf)}</a>
+              ${a.doi ? `<a class="mini-btn" href="https://doi.org/${encodeURIComponent(a.doi)}" target="_blank" rel="noopener noreferrer">DOI ↗</a>` : ""}
+              <a class="mini-btn pri" href="${esc(safeUrl(a.pdf_url || a.url || j.url))}" target="_blank" rel="noopener noreferrer">${esc(tr().read_pdf)}</a>
             </div>
             <div class="cite-panel">
               <div class="cite-btns">
@@ -2164,19 +2178,19 @@
       `).join("");
 
       document.getElementById("mDois").innerHTML = (ev.dois_sample || []).slice(0, 6)
-        .map((d) => `<a class="doi-pill" href="https://doi.org/${encodeURIComponent(d)}" target="_blank" rel="noreferrer">${esc(d)} ↗</a>`)
+        .map((d) => `<a class="doi-pill" href="https://doi.org/${encodeURIComponent(d)}" target="_blank" rel="noopener noreferrer">${esc(d)} ↗</a>`)
         .join("");
       document.getElementById("mJson").textContent = JSON.stringify(j, null, 2);
       document.getElementById("rawWrap").classList.remove("open");
       document.getElementById("rawJsonBtn").textContent = isEn ? "View technical JSON (Developers)" : "Ver datos técnicos (JSON)";
-      document.getElementById("rawXmlLink").href = `${j.oai_url}?verb=Identify`;
+      document.getElementById("rawXmlLink").href = safeUrl(`${j.oai_url}?verb=Identify`);
       document.getElementById("rawXmlLink").textContent = isEn ? "Raw XML ↗" : "XML original ↗";
 
       document.getElementById("mLic").textContent = ev.license_label || (isEn ? "Not detected" : "No detectada");
       document.getElementById("mPres").textContent = presList || (isEn ? "Not detected" : "No detectada");
       document.getElementById("mBtns").innerHTML = `
         <button class="cta ghost" type="button" id="auditBtnFoot">${isEn ? "Audit Trail" : "Ver Auditoría"}</button>
-        <a class="cta pri" href="${esc(j.url)}" target="_blank" rel="noreferrer">${esc(tr().portal_btn)}</a>
+        <a class="cta pri" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(tr().portal_btn)}</a>
       `;
       document.getElementById("auditBtnFoot").addEventListener("click", () => switchTab("tecnica"));
 
@@ -2418,7 +2432,7 @@
         html += jMatches.slice(0, 6).map((j) => `
           <button class="cmd-row" type="button" data-cmd-j="${esc(j.slug)}">
             <div class="cmd-row-main">
-              ${j.cover_url ? `<img class="cmd-cov" src="${esc(j.cover_url)}" alt="" onerror="this.style.display='none'" />` : ""}
+              ${j.cover_url ? `<img class="cmd-cov" src="${esc(safeUrl(j.cover_url, ""))}" alt="" referrerpolicy="no-referrer" onerror="this.style.display='none'" />` : ""}
               <div style="min-width:0;">
                 <div class="cmd-title">${esc(j.name)}</div>
                 <div class="cmd-sub">${esc(j.slug)} · ${esc(j.institution || "")}${j.issn ? ` · ISSN ${esc(j.issn)}` : ""}</div>
