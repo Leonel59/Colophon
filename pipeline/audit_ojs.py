@@ -145,6 +145,25 @@ def parse_oai_identify(xml_text: str) -> dict[str, Any]:
     }
 
 
+def parse_oai_metadata_formats(xml_text: str) -> list[str]:
+    """Parse OAI-PMH ListMetadataFormats XML and return unique lowercase metadataPrefix values."""
+    if _has_unsafe_xml_dtd(xml_text):
+        return []
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return []
+    prefixes: set[str] = set()
+    for elem in root.findall(".//oai:metadataFormat/oai:metadataPrefix", OAI_NS):
+        val = (elem.text or "").strip().lower()
+        if val:
+            prefixes.add(val)
+    return sorted(prefixes)
+
+
+ALT_ORCID_PREFIXES: tuple[str, ...] = ("jats", "oai_jats", "nlm", "marcxml", "oai_marc")
+
+
 def parse_oai_sample_records(xml_text: str, max_records: int = 25) -> dict[str, Any]:
     """Inspect OAI-PMH ListRecords (oai_dc) XML for DOIs, ORCIDs, licenses, and record count."""
     if _has_unsafe_xml_dtd(xml_text):
@@ -298,6 +317,37 @@ def audit_journal_live(
             pass
         time.sleep(delay_sec)
 
+    # OAI-PMH ListMetadataFormats (discover richer formats such as jats/marcxml beyond oai_dc)
+    oai_formats: list[str] = []
+    orcids_oai_alt = 0
+    oai_alt_format_with_orcid: str | None = None
+    if identify_info.get("valid"):
+        try:
+            _, fmt_xml = _http_get_text(f"{oai_url}?verb=ListMetadataFormats", mailto=mailto)
+            oai_formats = parse_oai_metadata_formats(fmt_xml)
+        except Exception:  # noqa: BLE001
+            oai_formats = []
+        time.sleep(delay_sec)
+
+    # Probe up to 2 advertised alternative formats for ORCIDs if oai_dc yielded 0
+    if identify_info.get("valid") and sample_info["orcids_found"] == 0 and oai_formats:
+        alt_candidates = [p for p in ALT_ORCID_PREFIXES if p in oai_formats][:2]
+        for alt_prefix in alt_candidates:
+            try:
+                _, alt_xml = _http_get_text(
+                    f"{oai_url}?verb=ListRecords&metadataPrefix={urllib.parse.quote(alt_prefix, safe='')}",
+                    mailto=mailto,
+                )
+                alt_sample = parse_oai_sample_records(alt_xml, max_records=25)
+                if alt_sample["orcids_found"] > 0:
+                    orcids_oai_alt = alt_sample["orcids_found"]
+                    oai_alt_format_with_orcid = alt_prefix
+                    sample_info["orcids_found"] = max(sample_info["orcids_found"], orcids_oai_alt)
+                    break
+            except Exception:  # noqa: BLE001
+                continue
+            time.sleep(delay_sec)
+
     # DOI extraction (prefer OAI-PMH sample, fallback combined HTML)
     dois_pool = list(sample_info["dois"])
     if len(dois_pool) < doi_sample_size and combined_html:
@@ -367,10 +417,13 @@ def audit_journal_live(
             "oai_earliest_datestamp": identify_info.get("earliest_datestamp") or None,
             "oai_sample_window": sample_window,
             "oai_records_sampled": sample_info["records"],
+            "oai_metadata_formats": oai_formats,
             "dois_tested": len(dois_tested),
             "dois_resolved_crossref": dois_resolved,
             "dois_sample": dois_tested,
             "orcids_detected_oai": sample_info["orcids_found"],
+            "orcids_detected_oai_alt": orcids_oai_alt,
+            "oai_alt_format_with_orcid": oai_alt_format_with_orcid,
             "orcids_detected_html": html_orcids,
             "license_label": lic_label,
             "preservation_signals": pres_list,

@@ -6,9 +6,9 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
-import audit_ojs as ao  # noqa: E402
-import scoring  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from pipeline import audit_ojs as ao  # noqa: E402
+from pipeline import scoring  # noqa: E402
 
 
 class TestScoring(unittest.TestCase):
@@ -78,6 +78,20 @@ class TestParsers(unittest.TestCase):
         self.assertTrue(parsed["valid"])
         self.assertEqual(parsed["repository_name"], "Revista Ciencia y Tecnología")
         self.assertFalse(ao.parse_oai_identify("<broken xml")["valid"])
+
+    def test_parse_oai_metadata_formats(self) -> None:
+        xml = """<?xml version="1.0" encoding="UTF-8"?>
+        <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+          <ListMetadataFormats>
+            <metadataFormat><metadataPrefix>oai_dc</metadataPrefix></metadataFormat>
+            <metadataFormat><metadataPrefix>JATS</metadataPrefix></metadataFormat>
+            <metadataFormat><metadataPrefix>marcxml</metadataPrefix></metadataFormat>
+            <metadataFormat><metadataPrefix>oai_dc</metadataPrefix></metadataFormat>
+          </ListMetadataFormats>
+        </OAI-PMH>"""
+        self.assertEqual(ao.parse_oai_metadata_formats(xml), ["jats", "marcxml", "oai_dc"])
+        self.assertEqual(ao.parse_oai_metadata_formats("<!DOCTYPE x><OAI-PMH/>"), [])
+        self.assertEqual(ao.parse_oai_metadata_formats("<broken xml"), [])
 
     def test_parse_oai_sample_records(self) -> None:
         xml = """<?xml version="1.0" encoding="UTF-8"?>

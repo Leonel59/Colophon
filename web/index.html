@@ -310,9 +310,32 @@
     @media (max-width: 720px) { .k3-find { grid-template-columns: 1fr; gap: 16px; } }
     .k3-find p { font-size: 14px; line-height: 1.52; color: var(--lead-ink); margin-top: 6px; }
     .k3-bars { display: flex; flex-direction: column; gap: 10px; font-family: var(--mono); font-size: 11px; }
-    .k3-br { display: grid; grid-template-columns: 74px 1fr 44px; align-items: center; gap: 10px; }
+    .k3-br { display: grid; grid-template-columns: 78px 1fr auto; align-items: center; gap: 10px; }
+    .k3-br > span:last-child { min-width: 44px; text-align: right; white-space: nowrap; }
+    .k3-br.is-muted { color: var(--muted); font-size: 10.5px; }
     .k3-bg { height: 7px; border-radius: 99px; background: var(--bar-track); overflow: hidden; }
     .k3-bg i { display: block; height: 100%; border-radius: 99px; width: 0%; transition: width 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .k3-bg.is-omitted {
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 4px,
+        rgba(166, 87, 18, 0.22) 4px,
+        rgba(166, 87, 18, 0.22) 7px
+      );
+      border: 1px dashed rgba(166, 87, 18, 0.38);
+    }
+    body.dark .k3-bg.is-omitted {
+      background: repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 4px,
+        rgba(232, 152, 62, 0.2) 4px,
+        rgba(232, 152, 62, 0.2) 7px
+      );
+      border-color: rgba(232, 152, 62, 0.35);
+    }
+    .k3-omit-tag { color: var(--accent); font-size: 10px; letter-spacing: 0.02em; }
 
     /* Filter chips + S2 Command Palette Trigger */
     .filters {
@@ -463,8 +486,8 @@
       padding: 16px 0;
     }
     @media (max-width: 820px) {
-      .stack-card { height: auto; min-height: 460px; padding: 22px 22px 24px; }
-      .card-center { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 22px; }
+      .stack-card { height: min(640px, calc(100dvh - 88px)); min-height: 440px; padding: 22px 22px 24px; }
+      .card-center { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 18px; }
     }
     .card-giant {
       font-size: clamp(28px, 4.4vw, 62px);
@@ -483,7 +506,12 @@
     }
 
     /* Interactive Animated 3D Floating Book Cover — clean GPU-safe 3D tilt */
-    .book-stage { perspective: 1100px; display: grid; place-items: center; padding: 10px 0; overflow: visible; }
+    .book-stage {
+      perspective: 1100px; display: grid; place-items: center; padding: 10px 0; overflow: visible;
+      touch-action: none; user-select: none; -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .stack-card.is-tilting .book-stage { cursor: grabbing; }
     .book-float { transform-style: preserve-3d; }
     .stack-card.in-view .book-float { animation: coverFloat 6.2s ease-in-out infinite; }
     @keyframes coverFloat {
@@ -652,7 +680,7 @@
       transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       overflow: hidden;
     }
-    .cine-bg.open { opacity: 1; pointer-events: auto; }
+    .cine-bg.open { opacity: 1; pointer-events: auto; touch-action: none; }
     .cine-aura {
       position: absolute; inset: -12%; width: 124%; height: 124%;
       object-fit: cover; filter: blur(60px) saturate(165%) brightness(0.32);
@@ -999,8 +1027,7 @@
       font-family: var(--mono); font-size: 10.5px; color: var(--muted);
     }
     @media (max-width: 600px) {
-      .fc3-card { aspect-ratio: auto; gap: 20px; padding: 22px 20px; }
-      .fc3-cov { width: 76px; }
+      .fc3-card { aspect-ratio: auto; gap: 16px; padding: 20px 18px; }
     }
     .share-tools {
       margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
@@ -1031,14 +1058,188 @@
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
       padding: 15px 26px; border-top: 1px solid var(--rule); background: var(--surface); flex-shrink: 0;
     }
-    .m-foot-btns { display: flex; gap: 10px; }
+    .m-foot-btns { display: flex; gap: 10px; flex-wrap: wrap; }
     .cta {
       padding: 9px 17px; border-radius: 999px; font-family: var(--mono); font-size: 11px;
       font-weight: 700; text-decoration: none; cursor: pointer;
     }
     .cta.pri { background: var(--ink); color: var(--bg); border: 1px solid var(--ink); }
+    .cta.accent { background: var(--accent); color: #ffffff; border: 1px solid var(--accent); }
+    .cta.accent:hover { filter: brightness(1.08); }
     .cta.ghost { border: 1px solid var(--ink); color: var(--ink); background: transparent; }
     .cta.ghost:hover { background: var(--ink); color: var(--bg); }
+    .cta.copied { background: var(--ok) !important; border-color: var(--ok) !important; color: #ffffff !important; }
+
+    /* === REMEDIATION GUIDE MODAL (OJS ACTION PLAN) === */
+    .rem-bg { z-index: 105; }
+    .rem-modal { width: min(820px, 96vw); }
+    .rem-head {
+      position: relative;
+      padding: 24px 28px 20px;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--rule);
+      flex-shrink: 0;
+    }
+    .rem-close {
+      position: absolute; top: 18px; right: 18px;
+      width: 34px; height: 34px; border-radius: 50%;
+      border: 1px solid var(--rule); background: var(--surface); color: var(--ink);
+      cursor: pointer; font-size: 14px;
+      display: grid; place-items: center;
+      transition: border-color 0.16s, color 0.16s;
+    }
+    .rem-close:hover { border-color: var(--accent); color: var(--accent); }
+    .rem-eye {
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent); font-weight: 700;
+      padding-right: 44px;
+    }
+    .rem-title {
+      font-family: var(--serif); font-size: 24px; font-weight: 700;
+      line-height: 1.18; margin-top: 6px; padding-right: 44px;
+    }
+    .rem-sub {
+      font-family: var(--mono); font-size: 11px; color: var(--muted);
+      margin-top: 6px;
+    }
+    .rem-score-row {
+      margin-top: 16px;
+      display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center;
+      padding: 12px 16px; border-radius: 14px;
+      background: var(--surface); border: 1px solid var(--rule);
+    }
+    .rem-stat { display: flex; flex-direction: column; gap: 2px; }
+    .rem-stat span {
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--muted);
+    }
+    .rem-stat strong { font-family: var(--mono); font-size: 22px; line-height: 1; }
+    .rem-stat.now strong { color: var(--warn); }
+    .rem-stat.now.bad strong { color: var(--bad); }
+    .rem-stat.pot strong { color: var(--ok); }
+    .rem-meter { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+    .rem-meter-track {
+      position: relative; height: 8px; border-radius: 99px;
+      background: var(--bar-track); overflow: hidden;
+    }
+    .rem-meter-now {
+      position: absolute; left: 0; top: 0; bottom: 0;
+      background: var(--ink); border-radius: 99px;
+      transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .rem-meter-gain {
+      position: absolute; top: 0; bottom: 0;
+      background: repeating-linear-gradient(-45deg, var(--ok), var(--ok) 5px, rgba(13, 122, 85, 0.55) 5px, rgba(13, 122, 85, 0.55) 10px);
+      transition: left 0.45s cubic-bezier(0.16, 1, 0.3, 1), width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .rem-meter-cap {
+      font-family: var(--mono); font-size: 10px; color: var(--muted);
+      text-align: center;
+    }
+    .rem-note {
+      font-size: 12.5px; line-height: 1.5; color: var(--muted);
+      padding: 10px 14px; border-radius: 10px;
+      background: var(--surface-2); border: 1px solid var(--rule);
+      margin-bottom: 14px;
+    }
+    .rem-card {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .rem-card.is-info { border-style: dashed; background: var(--surface-2); }
+    .rem-card-top {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 12px; flex-wrap: wrap;
+    }
+    .rem-card-title {
+      display: flex; align-items: center; gap: 10px; min-width: 0;
+    }
+    .rem-num {
+      width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+      background: var(--ink); color: var(--bg);
+      font-family: var(--mono); font-size: 11px; font-weight: 700;
+      display: grid; place-items: center;
+    }
+    .rem-card.is-info .rem-num { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+    .rem-card-title h4 { font-size: 15px; font-weight: 700; line-height: 1.25; }
+    .rem-badges { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+    .rem-badge {
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.08em;
+      text-transform: uppercase; font-weight: 700;
+      padding: 4px 8px; border-radius: 999px;
+      border: 1px solid var(--rule); color: var(--muted);
+      background: var(--surface-2); white-space: nowrap;
+    }
+    .rem-badge.gain { color: var(--ok); border-color: rgba(13, 122, 85, 0.35); background: rgba(13, 122, 85, 0.08); }
+    body.dark .rem-badge.gain { border-color: rgba(52, 211, 153, 0.35); background: rgba(52, 211, 153, 0.12); }
+    .rem-badge.eff-1 { color: var(--ok); border-color: rgba(13, 122, 85, 0.3); }
+    .rem-badge.eff-2 { color: var(--warn); border-color: rgba(180, 83, 9, 0.3); }
+    .rem-badge.eff-3 { color: var(--bad); border-color: rgba(185, 28, 28, 0.3); }
+    .rem-badge.info { color: var(--accent); border-color: rgba(166, 87, 18, 0.35); }
+    .rem-path {
+      margin-top: 12px;
+      padding: 8px 12px; border-radius: 8px;
+      background: var(--surface-2); border: 1px solid var(--rule);
+      font-family: var(--mono); font-size: 11px; color: var(--ink);
+      line-height: 1.45;
+    }
+    .rem-path span {
+      display: block; font-size: 9px; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 2px;
+    }
+    .rem-steps {
+      margin: 12px 0 12px 18px;
+      font-size: 13px; line-height: 1.55; color: var(--lead-ink);
+    }
+    .rem-steps li { margin-bottom: 5px; }
+    .rem-verify {
+      font-family: var(--mono); font-size: 11px; line-height: 1.45;
+      color: var(--muted);
+      padding-top: 10px; border-top: 1px dashed var(--rule);
+    }
+    .rem-verify strong { color: var(--ink); }
+    .rem-details {
+      margin-top: 16px;
+      border: 1px dashed var(--rule);
+      border-radius: 12px;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+    .rem-details summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 12px 15px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.16s ease, background 0.16s ease;
+    }
+    .rem-details summary::-webkit-details-marker { display: none; }
+    .rem-details summary::before {
+      content: "▸";
+      color: var(--accent);
+      font-size: 12px;
+      transition: transform 0.2s ease;
+      display: inline-block;
+    }
+    .rem-details[open] summary::before { transform: rotate(90deg); }
+    .rem-details summary:hover { color: var(--ink); }
+    .rem-details-body { padding: 0 12px 12px; }
+    .rem-details-body .rem-card { margin-bottom: 0; border-style: solid; background: var(--surface); }
+    @media (max-width: 680px) {
+      .rem-head { padding: 18px 16px 14px; }
+      .rem-title { font-size: 20px; }
+      .rem-score-row { grid-template-columns: auto 1fr auto; gap: 10px; padding: 10px 12px; }
+      .rem-stat strong { font-size: 18px; }
+      .rem-card { padding: 14px; }
+      .rem-badges { margin-top: 4px; }
+    }
 
     /* F1 · Giant Wordmark Colophon Footer */
     .f1-footer {
@@ -1123,18 +1324,24 @@
       .cmd-trigger { width: 100%; min-width: 0; }
       .cmd-trigger .kbd { display: none; }
 
-      /* Butter-smooth non-sticky 3D cards on mobile */
-      .stack-section { padding: 0 14px 44px; }
+      /* Sticky Swiss Stack 3D cards on mobile & responsive */
+      .stack-section { padding: 0 12px 56px; }
       .stack-card {
-        position: relative; top: auto; height: auto; min-height: 0;
-        border-radius: 18px; padding: 20px 18px 18px; margin-bottom: 16px;
-        gap: 16px;
+        position: sticky; top: 62px;
+        height: min(560px, calc(100dvh - 76px));
+        min-height: 420px;
+        border-radius: 20px 20px 0 0;
+        padding: 18px 16px 16px;
+        margin-bottom: 18px;
+        gap: 10px;
       }
-      .card-center { gap: 18px; padding: 8px 0 4px; }
-      .card-giant { font-size: clamp(24px, 7vw, 34px); }
-      .card-summary { font-size: 13px; margin-top: 10px; }
-      .book3d { width: 158px; }
-      .glass-hud { justify-content: space-between; gap: 12px; }
+      .card-center { gap: 12px; padding: 6px 0 2px; }
+      .card-giant { font-size: clamp(22px, 6.5vw, 32px); }
+      .card-summary { font-size: 12.5px; margin-top: 8px; line-height: 1.42; }
+      .card-sub { margin-top: 8px; font-size: 9.5px; }
+      .book-stage { padding: 4px 0; }
+      .book3d { width: clamp(124px, 34vw, 158px); }
+      .glass-hud { justify-content: space-between; gap: 10px; }
       .card-pills { gap: 6px 12px; }
       .cp { font-size: 9.5px; }
       .score-chip { font-size: 11px; padding: 5px 12px; }
@@ -1155,11 +1362,16 @@
       .m-foot-btns .cta { text-align: center; padding: 10px 12px; }
 
       /* Share card stacks neatly on phones */
-      .fc3-card { aspect-ratio: auto; padding: 22px 18px; gap: 18px; }
+      .fc3-card { aspect-ratio: auto; padding: 20px 18px; gap: 16px; }
+      .fc3-top { text-align: center; font-size: 9px; letter-spacing: 0.12em; }
       .fc3-mid { flex-direction: column; text-align: center; gap: 14px; }
-      .fc3-cov { height: 156px; max-width: 132px; }
+      .fc3-cov {
+        width: auto; height: auto;
+        max-width: 136px; max-height: 180px;
+        object-fit: cover; display: block; margin: 0 auto;
+      }
       .fc3-ghost-row { justify-content: center; gap: 8px 12px; }
-      .fc3-bottom { justify-content: center; }
+      .fc3-bottom { justify-content: center; flex-direction: column; text-align: center; gap: 10px; }
 
       /* 3D Lightbox comfortable on mobile */
       .cine-bg { padding: 18px 14px; }
@@ -1169,11 +1381,44 @@
       .cine-book { width: min(270px, 66vw); }
       .cine-cap h3 { font-size: 18px; }
 
-      /* Table & Footer */
-      .table-sec { padding: 16px 16px 48px; }
+      /* Table, Centered Pager, Mobile Owl & Footer */
+      .table-sec { padding: 16px 16px 10px; order: 1; width: 100%; max-width: 100%; min-width: 0; }
       .sec-head h2 { font-size: 22px; }
-      .table-wrap { -webkit-overflow-scrolling: touch; }
-      .f1-footer { padding: 0 14px; margin-bottom: 20px; }
+      .table-wrap { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .pager {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+        margin-top: 16px;
+      }
+      .pager-btns {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .bottom-library-wrap {
+        display: flex;
+        flex-direction: column;
+        padding-top: 4px;
+      }
+      .bottom-library-bg {
+        order: 2;
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        object-position: 62% 50%;
+        margin: -6px auto -24px;
+        opacity: 0.42;
+        -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+        mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 78%, transparent 100%);
+      }
+      body.dark .bottom-library-bg { opacity: 0.24; }
+      .f1-footer { order: 3; width: 100%; max-width: 100%; min-width: 0; padding: 0 14px; margin-bottom: 20px; }
       .f1-top { padding: 26px 20px 18px; gap: 22px; }
       .f1-word { padding: 6px 20px 8px; }
       .f1-bottom { padding: 14px 20px 18px; }
@@ -1458,6 +1703,44 @@
     </div>
   </div>
 
+  <!-- Actionable OJS Remediation Guide Modal -->
+  <div class="modal-bg rem-bg" id="remBg">
+    <div class="modal rem-modal" role="dialog" aria-modal="true" aria-labelledby="remTitle">
+      <div class="rem-head">
+        <button class="rem-close" id="remClose" type="button" aria-label="Cerrar guía">✕</button>
+        <div class="rem-eye" id="remEye">GUÍA DE REMEDIACIÓN OJS</div>
+        <h2 class="rem-title" id="remTitle">—</h2>
+        <div class="rem-sub" id="remSub">—</div>
+        <div class="rem-score-row">
+          <div class="rem-stat now" id="remNowWrap">
+            <span id="remNowLbl">Actual</span>
+            <strong id="remNowScore">—</strong>
+          </div>
+          <div class="rem-meter">
+            <div class="rem-meter-track">
+              <div class="rem-meter-now" id="remBarNow"></div>
+              <div class="rem-meter-gain" id="remBarGain"></div>
+            </div>
+            <div class="rem-meter-cap" id="remGainCap">—</div>
+          </div>
+          <div class="rem-stat pot">
+            <span id="remPotLbl">Potencial</span>
+            <strong id="remPotScore">100</strong>
+          </div>
+        </div>
+      </div>
+      <div class="m-prog-rail" aria-hidden="true"><i id="remProg"></i></div>
+      <div class="m-body no-sb" id="remBody"></div>
+      <div class="m-foot">
+        <span id="remFootNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);">Ordenado de menor a mayor esfuerzo · Fórmula oficial Colophon (0–100)</span>
+        <div class="m-foot-btns">
+          <button class="cta ghost" id="remBackBtn" type="button">Volver a ficha</button>
+          <button class="cta accent" id="remCopyBtn" type="button">Copiar guía para TI</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Cinematic 3D Full-Resolution Cover Lightbox -->
   <div class="cine-bg" id="cineBg" role="dialog" aria-modal="true" aria-label="Vista 3D de portada">
     <img class="cine-aura" id="cineAura" alt="" aria-hidden="true" />
@@ -1585,7 +1868,9 @@
         idx_foot: (s) => `Salud promedio · Escala 0–100<br>Corte ${s} UTC`,
         find_tag: "Hallazgo ORCID · 3 Capas",
         find_p: "El XML <code>oai_dc</code> produce falsos negativos. Al auditar HTML y Crossref aparece la brecha real de depósito.",
-        orcid_xml: "ORCID XML",
+        orcid_xml: "oai_dc XML",
+        oai_omit_lbl: (n) => `0/${n} · omitido`,
+        oai_omit_tip: "Limitación del formato estándar oai_dc de OJS: no serializa ORCID aunque el artículo sí lo tenga.",
         f_all: "Todas", f_alta: "Alta (≥85)", f_media: "Media (65–84)", f_baja: "Baja (<65)", f_unah: "Solo UNAH", f_other: "Otras HN", f_camjol: "CAMJOL", f_indep: "Independientes",
         card_cta: (s) => `Auditoría verificada · ${s} · Clic para ver revista`,
         table_h: "Matriz Forense de Cumplimiento",
@@ -1625,7 +1910,9 @@
         idx_foot: (s) => `Average health · 0–100 scale<br>Snapshot ${s} UTC`,
         find_tag: "ORCID Finding · 3 Layers",
         find_p: "OJS <code>oai_dc</code> XML creates false negatives. Auditing HTML and Crossref reveals the real deposit gap.",
-        orcid_xml: "ORCID XML",
+        orcid_xml: "oai_dc XML",
+        oai_omit_lbl: (n) => `0/${n} · omitted`,
+        oai_omit_tip: "OJS standard oai_dc limitation: it omits ORCID even when present on the article page.",
         f_all: "All", f_alta: "High (≥85)", f_media: "Medium (65–84)", f_baja: "Low (<65)", f_unah: "UNAH Only", f_other: "Other HN", f_camjol: "CAMJOL", f_indep: "Independent",
         card_cta: (s) => `Verified audit · ${s} · Click to open journal`,
         table_h: "Forensic Compliance Matrix",
@@ -1778,31 +2065,81 @@
     }
 
     let viewObs = null;
+    let scroll3DRaf = 0;
+    const prefersReducedMotion = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const updateScroll3D = () => {
+      scroll3DRaf = 0;
+      if (prefersReducedMotion()) return;
+      const vh = window.innerHeight || 1;
+      document.querySelectorAll(".stack-card.in-view").forEach((card) => {
+        if (card.classList.contains("is-tilting")) return;
+        const book = card.querySelector(".book3d");
+        if (!book) return;
+        const rect = card.getBoundingClientRect();
+        // -1 when card is entering from bottom, 0 when centered/sticky, +1 when passed top
+        const norm = Math.max(-1, Math.min(1, ((rect.top + rect.height * 0.5) - vh * 0.5) / (vh * 0.65)));
+        const ry = (-18 + norm * 14).toFixed(1);
+        const rx = (4 - norm * 10).toFixed(1);
+        const gx = (32 + norm * 22).toFixed(0);
+        const gy = (28 - norm * 14).toFixed(0);
+        book.style.setProperty("--ry", `${ry}deg`);
+        book.style.setProperty("--rx", `${rx}deg`);
+        book.style.setProperty("--gx", `${gx}%`);
+        book.style.setProperty("--gy", `${gy}%`);
+      });
+    };
+    const scheduleScroll3D = () => {
+      if (!scroll3DRaf) scroll3DRaf = requestAnimationFrame(updateScroll3D);
+    };
+    window.addEventListener("scroll", scheduleScroll3D, { passive: true });
+    window.addEventListener("resize", scheduleScroll3D, { passive: true });
+
     function bind3DTilt() {
       if (viewObs) viewObs.disconnect();
       if ("IntersectionObserver" in window) {
         viewObs = new IntersectionObserver((entries) => {
           entries.forEach((en) => en.target.classList.toggle("in-view", en.isIntersecting));
+          scheduleScroll3D();
         }, { rootMargin: "120px 0px" });
       }
       document.querySelectorAll(".stack-card").forEach((card) => {
         if (viewObs) viewObs.observe(card);
         else card.classList.add("in-view");
         const book = card.querySelector(".book3d");
+        const stage = card.querySelector(".book-stage");
         if (!book) return;
         let rafId = 0;
         let lastEvt = null;
+        let touchActive = false;
+        let startX = 0;
+        let startY = 0;
+        let moved = false;
+
+        const applyTilt = (clientX, clientY, targetEl, ampY, ampX, tz, sc) => {
+          const rect = targetEl.getBoundingClientRect();
+          const px = Math.max(0, Math.min(1, (clientX - rect.left) / (rect.width || 1)));
+          const py = Math.max(0, Math.min(1, (clientY - rect.top) / (rect.height || 1)));
+          card.classList.add("is-tilting");
+          book.style.setProperty("--ry", `${(-ampY + px * ampY * 2).toFixed(1)}deg`);
+          book.style.setProperty("--rx", `${(ampX - py * ampX * 2).toFixed(1)}deg`);
+          book.style.setProperty("--tz", `${tz}px`);
+          book.style.setProperty("--sc", `${sc}`);
+          book.style.setProperty("--gx", `${(px * 100).toFixed(0)}%`);
+          book.style.setProperty("--gy", `${(py * 100).toFixed(0)}%`);
+          book.style.setProperty("--glare", "0.48");
+        };
+
         const reset = () => {
           if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+          touchActive = false;
           card.classList.remove("is-tilting");
-          book.style.setProperty("--rx", "4deg");
-          book.style.setProperty("--ry", "-18deg");
           book.style.setProperty("--tz", "0px");
           book.style.setProperty("--sc", "1");
-          book.style.setProperty("--gx", "32%");
-          book.style.setProperty("--gy", "28%");
           book.style.setProperty("--glare", "0.26");
+          scheduleScroll3D();
         };
+
+        // Desktop hover tilt across the full card
         card.addEventListener("pointermove", (e) => {
           if (e.pointerType === "touch") return;
           lastEvt = e;
@@ -1810,21 +2147,49 @@
           rafId = requestAnimationFrame(() => {
             rafId = 0;
             if (!lastEvt) return;
-            const rect = card.getBoundingClientRect();
-            const px = (lastEvt.clientX - rect.left) / rect.width;
-            const py = (lastEvt.clientY - rect.top) / rect.height;
-            card.classList.add("is-tilting");
-            book.style.setProperty("--ry", `${(-22 + px * 42).toFixed(1)}deg`);
-            book.style.setProperty("--rx", `${(14 - py * 26).toFixed(1)}deg`);
-            book.style.setProperty("--tz", "18px");
-            book.style.setProperty("--sc", "1.05");
-            book.style.setProperty("--gx", `${(px * 100).toFixed(0)}%`);
-            book.style.setProperty("--gy", `${(py * 100).toFixed(0)}%`);
-            book.style.setProperty("--glare", "0.46");
+            applyTilt(lastEvt.clientX, lastEvt.clientY, card, 22, 14, 18, 1.05);
           });
         }, { passive: true });
-        card.addEventListener("pointerleave", reset);
+        card.addEventListener("pointerleave", (e) => {
+          if (e.pointerType !== "touch") reset();
+        });
+
+        // Touch / responsive drag tilt directly on the 3D cover stage
+        if (stage) {
+          stage.addEventListener("pointerdown", (e) => {
+            if (e.pointerType === "mouse") return;
+            touchActive = true;
+            moved = false;
+            startX = e.clientX;
+            startY = e.clientY;
+            try { stage.setPointerCapture(e.pointerId); } catch {}
+            applyTilt(e.clientX, e.clientY, stage, 28, 20, 22, 1.07);
+          });
+          stage.addEventListener("pointermove", (e) => {
+            if (!touchActive || e.pointerType === "mouse") return;
+            if (Math.hypot(e.clientX - startX, e.clientY - startY) > 8) moved = true;
+            lastEvt = e;
+            if (rafId) return;
+            rafId = requestAnimationFrame(() => {
+              rafId = 0;
+              if (!lastEvt || !touchActive) return;
+              applyTilt(lastEvt.clientX, lastEvt.clientY, stage, 28, 20, 22, 1.07);
+            });
+          });
+          const endTouch = (e) => {
+            if (!touchActive) return;
+            try { if (e && e.pointerId !== undefined) stage.releasePointerCapture(e.pointerId); } catch {}
+            if (moved) {
+              card.dataset.skipClick = "1";
+              setTimeout(() => { delete card.dataset.skipClick; }, 260);
+            }
+            reset();
+          };
+          stage.addEventListener("pointerup", endTouch);
+          stage.addEventListener("pointercancel", endTouch);
+        }
       });
+      scheduleScroll3D();
     }
 
     function render() {
@@ -1861,7 +2226,7 @@
               <div class="k3-bars">
                 <div class="k3-br"><span>Art. HTML</span><div class="k3-bg"><i style="background:var(--ok);" data-w="${n ? Math.round((htmlAny / n) * 100) : 0}"></i></div><span>${htmlAny}/${n}</span></div>
                 <div class="k3-br"><span>Crossref</span><div class="k3-bg"><i style="background:var(--warn);" data-w="${n ? Math.round((crOk / n) * 100) : 0}"></i></div><span>${crOk}/${n}</span></div>
-                <div class="k3-br"><span>${t.orcid_xml}</span><div class="k3-bg"><i style="background:var(--bad);" data-w="0"></i></div><span>0/${n}</span></div>
+                <div class="k3-br is-muted"><span>${t.orcid_xml}</span><div class="k3-bg is-omitted" title="${esc(t.oai_omit_tip || "")}"></div><span class="k3-omit-tag">${t.oai_omit_lbl ? t.oai_omit_lbl(n) : `0/${n}`}</span></div>
               </div>
             </div>
           </div>
@@ -1977,6 +2342,7 @@
 
       document.querySelectorAll("[data-slug]").forEach((el) => {
         el.addEventListener("click", () => {
+          if (el.dataset.skipClick) return;
           const found = SNAP.journals.find((x) => x.slug === el.dataset.slug);
           if (found) openModal(found);
         });
@@ -2198,9 +2564,12 @@
       document.getElementById("mLic").textContent = ev.license_label || (isEn ? "Not detected" : "No detectada");
       document.getElementById("mPres").textContent = presList || (isEn ? "Not detected" : "No detectada");
       document.getElementById("mBtns").innerHTML = `
+        ${j.score < 100 ? `<button class="cta accent" type="button" id="remBtnFoot">${isEn ? `How to fix (${getRemediationPlan(j).actionable.length} steps)` : `Ver cómo corregir (${getRemediationPlan(j).actionable.length} pasos)`}</button>` : ""}
         <button class="cta ghost" type="button" id="auditBtnFoot">${isEn ? "Audit Trail" : "Ver Auditoría"}</button>
         <a class="cta pri" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(tr().portal_btn)}</a>
       `;
+      const remBtnFoot = document.getElementById("remBtnFoot");
+      if (remBtnFoot) remBtnFoot.addEventListener("click", () => openRemediation(j));
       document.getElementById("auditBtnFoot").addEventListener("click", () => switchTab("tecnica"));
 
       // P1 · Ambient Aura + Book 3D + Open Air Ghost Shareable Card
@@ -2354,10 +2723,40 @@
           ctx.fillText(`Colophon · ${snapDate}`, 1206, 650);
           ctx.textAlign = "left";
 
-          const a = document.createElement("a");
-          a.href = cv.toDataURL("image/png");
-          a.download = `colophon-${j.slug}.png`;
-          a.click();
+          const dlBtn = document.getElementById("dlCardBtn");
+          const origTxt = dlBtn.dataset.origTxt || dlBtn.textContent;
+          dlBtn.dataset.origTxt = origTxt;
+          const fileName = `colophon-${j.slug}.png`;
+
+          const triggerDownload = (href, shouldRevoke = false) => {
+            const a = document.createElement("a");
+            a.href = href;
+            a.download = fileName;
+            a.rel = "noopener";
+            a.style.display = "none";
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => {
+              if (a.parentNode) a.parentNode.removeChild(a);
+              if (shouldRevoke) URL.revokeObjectURL(href);
+            }, 1500);
+            dlBtn.classList.add("copied");
+            dlBtn.textContent = isEn ? "✓ PNG downloaded" : "✓ PNG descargado";
+            setTimeout(() => { dlBtn.classList.remove("copied"); dlBtn.textContent = origTxt; }, 1600);
+          };
+
+          if (cv.toBlob) {
+            cv.toBlob((blob) => {
+              if (!blob) {
+                triggerDownload(cv.toDataURL("image/png"), false);
+                return;
+              }
+              const objUrl = URL.createObjectURL(blob);
+              triggerDownload(objUrl, true);
+            }, "image/png");
+          } else {
+            triggerDownload(cv.toDataURL("image/png"), false);
+          }
         };
 
         const loadImg = (src) => new Promise((res) => {
@@ -2397,8 +2796,367 @@
         rail.style.width = `${max > 0 ? Math.min(100, Math.round((box.scrollTop / max) * 100)) : 0}%`;
       }, { passive: true });
     };
+    // === OJS REMEDIATION GUIDE MODULE (aligned with pipeline/scoring.py) ===
+    const SCORING_WEIGHTS = { ssl: 15, oai: 20, doi: 25, orcid: 15, license: 15, preservation: 10 };
+    const STATUS_FACTOR = { ok: 1.0, warn: 0.5, bad: 0.0 };
+
+    const REMEDIATION_GUIDE = {
+      license: {
+        effort: 1,
+        weight: SCORING_WEIGHTS.license,
+        es: {
+          title: "Creative Commons (Licencia Abierta)",
+          effortLabel: "Esfuerzo bajo · ~10 min",
+          path: "OJS → Ajustes → Distribución → Permisos y Acceso",
+          steps: [
+            "Selecciona una licencia abierta estándar (recomendado: CC BY 4.0 o CC BY-NC 4.0) en el selector de licencia de derechos de autor.",
+            "Guarda los cambios y verifica que el enlace oficial https://creativecommons.org/licenses/... aparezca en el pie de página y en la página de cada artículo.",
+            "Si publicas números anteriores sin licencia, aplica la política a los nuevos envíos y declárala en la sección Acerca de la revista."
+          ],
+          verify: "Colophon detecta el URL o etiqueta Creative Commons (CC BY, CC BY-NC, CC BY-SA, etc.) en la metadata OAI-PMH (dc:rights) o en /about."
+        },
+        en: {
+          title: "Creative Commons (Open License)",
+          effortLabel: "Low effort · ~10 min",
+          path: "OJS → Settings → Distribution → Permissions & Access",
+          steps: [
+            "Select a standard open license (recommended: CC BY 4.0 or CC BY-NC 4.0) in the copyright license dropdown.",
+            "Save changes and verify the official https://creativecommons.org/licenses/... link displays in the footer and on each article page.",
+            "Declare the licensing policy explicitly in About the Journal for transparency with indexers."
+          ],
+          verify: "Colophon detects a Creative Commons URL or label (CC BY, CC BY-NC, CC BY-SA, etc.) in OAI-PMH metadata (dc:rights) or /about."
+        }
+      },
+      preservation: {
+        effort: 1,
+        weight: SCORING_WEIGHTS.preservation,
+        es: {
+          title: "Preservación Digital (LOCKSS / PKP PN)",
+          effortLabel: "Esfuerzo bajo · ~15 min",
+          path: "OJS → Ajustes → Sitio web → Módulos (Plugins) → Genéricos → PKP PN  |  Ajustes → Distribución → Archivo",
+          steps: [
+            "Habilita el módulo gratuito PKP Preservation Network (PKP PN) y acepta los términos del servicio de preservación.",
+            "En Ajustes → Distribución → Archivo, activa LOCKSS y/o CLOCKSS para habilitar el manifiesto de archivo público.",
+            "Confirma que el portal no bloquee el acceso de los nodos de preservación mediante firewall o reglas de bots."
+          ],
+          verify: "Colophon detecta una señal declarada de PKP PN, LOCKSS, CLOCKSS o Portico en /about o en el portal de la revista."
+        },
+        en: {
+          title: "Digital Preservation (LOCKSS / PKP PN)",
+          effortLabel: "Low effort · ~15 min",
+          path: "OJS → Settings → Website → Plugins → Generic → PKP PN  |  Settings → Distribution → Archiving",
+          steps: [
+            "Enable the free PKP Preservation Network (PKP PN) plugin and accept the preservation service terms.",
+            "Under Settings → Distribution → Archiving, turn on LOCKSS and/or CLOCKSS to publish the archiving manifest.",
+            "Ensure your firewall or bot-protection rules do not block preservation network harvesters."
+          ],
+          verify: "Colophon detects an explicit PKP PN, LOCKSS, CLOCKSS, or Portico signal on /about or the journal site."
+        }
+      },
+      oai: {
+        effort: 2,
+        weight: SCORING_WEIGHTS.oai,
+        es: {
+          title: "Endpoint OAI-PMH (XML válido)",
+          effortLabel: "Esfuerzo medio · ~30 min",
+          path: "OJS → Administración → Ajustes del sitio / config.inc.php → sección [oai]",
+          steps: [
+            "Verifica en config.inc.php que oai = On y que repository_id tenga un identificador único válido (sin espacios ni caracteres especiales).",
+            "Asegúrate de que /oai?verb=Identify devuelva XML UTF-8 válido sin avisos de PHP (display_errors = Off en producción).",
+            "Comprueba que el formato oai_dc esté activo y que /oai?verb=ListRecords&metadataPrefix=oai_dc liste los artículos publicados."
+          ],
+          verify: "Colophon recibe HTTP 200 con XML válido (<Identify>) y registros activos en /oai?verb=ListRecords."
+        },
+        en: {
+          title: "OAI-PMH Endpoint (Valid XML)",
+          effortLabel: "Medium effort · ~30 min",
+          path: "OJS → Administration → Site Settings / config.inc.php → [oai] section",
+          steps: [
+            "Confirm in config.inc.php that oai = On and repository_id is set to a valid unique identifier.",
+            "Ensure /oai?verb=Identify returns clean UTF-8 XML with no PHP warnings (display_errors = Off in production).",
+            "Check that oai_dc is enabled and /oai?verb=ListRecords&metadataPrefix=oai_dc returns published articles."
+          ],
+          verify: "Colophon receives HTTP 200 with valid XML (<Identify>) and active records on /oai?verb=ListRecords."
+        }
+      },
+      ssl: {
+        effort: 2,
+        weight: SCORING_WEIGHTS.ssl,
+        es: {
+          title: "HTTPS / SSL válido",
+          effortLabel: "Esfuerzo medio · ~45 min",
+          path: "Servidor web (Nginx/Apache) + OJS config.inc.php → force_ssl = On",
+          steps: [
+            "Instala o renueva el certificado TLS (p. ej. Let's Encrypt / Certbot con renovación automática vía cron o systemd timer).",
+            "Incluye la cadena completa de certificados intermedios (fullchain.pem) y configura redirección HTTP (80) → HTTPS (443).",
+            "Activa force_ssl = On y actualiza base_url con https:// en config.inc.php."
+          ],
+          verify: "Colophon establece conexión TLS válida sin errores de cadena, con certificado vigente y sin redirecciones inseguras."
+        },
+        en: {
+          title: "Valid HTTPS / SSL",
+          effortLabel: "Medium effort · ~45 min",
+          path: "Web Server (Nginx/Apache) + OJS config.inc.php → force_ssl = On",
+          steps: [
+            "Install or renew a trusted TLS certificate (e.g., Let's Encrypt / Certbot with automatic renewal).",
+            "Serve the full intermediate certificate chain (fullchain.pem) and redirect all HTTP (80) traffic to HTTPS (443).",
+            "Set force_ssl = On and update base_url to https:// in config.inc.php."
+          ],
+          verify: "Colophon completes a valid TLS handshake with a non-expired certificate and trusted chain."
+        }
+      },
+      orcid: {
+        effort: 2,
+        weight: SCORING_WEIGHTS.orcid,
+        es: {
+          title: "ORCID en Crossref",
+          effortLabel: "Esfuerzo medio · ~1 hora",
+          path: "OJS → Ajustes → Sitio web → Módulos → ORCID Profile + Herramientas → Crossref XML Export",
+          steps: [
+            "Activa el módulo oficial ORCID Profile y configura el client_id / client_secret (Public API o Member API) para validar ORCIDs autenticados.",
+            "Solicita a los autores vincular su ORCID desde la lista de colaboradores del artículo (Publicación → Colaboradores).",
+            "Re-deposita el XML de los artículos en Crossref usando el plugin Crossref XML Export (versión compatible con OJS 3.3+) para incluir el nodo <ORCID>."
+          ],
+          verify: "Colophon consulta api.crossref.org/works/{doi} en la muestra y verifica que ≥ 60% de los depósitos incluyan ORCID (≥ 1 otorga estado parcial)."
+        },
+        en: {
+          title: "ORCID in Crossref",
+          effortLabel: "Medium effort · ~1 hour",
+          path: "OJS → Settings → Website → Plugins → ORCID Profile + Tools → Crossref XML Export",
+          steps: [
+            "Enable the official ORCID Profile plugin and configure client_id / client_secret (Public or Member API) for authenticated ORCIDs.",
+            "Have authors link their ORCID in each article's contributor list (Publication → Contributors).",
+            "Re-deposit article XML to Crossref via the Crossref XML Export plugin so the <ORCID> tag is included in the metadata."
+          ],
+          verify: "Colophon queries api.crossref.org/works/{doi} across sampled DOIs and checks that ≥ 60% include ORCID (any hit grants partial credit)."
+        }
+      },
+      doi: {
+        effort: 3,
+        weight: SCORING_WEIGHTS.doi,
+        es: {
+          title: "DOI Crossref",
+          effortLabel: "Esfuerzo alto · 2–4 h / trámite",
+          path: "OJS → Ajustes → Sitio web → Módulos → Identificadores públicos → DOI + Crossref XML Export",
+          steps: [
+            "Tramita o confirma un prefijo DOI institucional (p. ej. 10.5377/... vía CAMJOL o membresía Crossref / Sponsoring Organization).",
+            "Habilita el módulo DOI, asigna el prefijo y el patrón de sufijo para artículos publicados.",
+            "Configura credenciales en Crossref XML Export y deposita cada número; confirma que la URL https://doi.org/{doi} resuelva al artículo oficial."
+          ],
+          verify: "Colophon prueba hasta 5 DOIs recientes en api.crossref.org/works/{doi}: ≥ 80% resueltos = OK, al menos 1 = parcial."
+        },
+        en: {
+          title: "Crossref DOI",
+          effortLabel: "High effort · 2–4 h / institutional setup",
+          path: "OJS → Settings → Website → Plugins → Public Identifiers → DOI + Crossref XML Export",
+          steps: [
+            "Obtain or confirm an institutional DOI prefix (e.g., 10.5377/... via CAMJOL or Crossref membership / Sponsoring Organization).",
+            "Enable the DOI plugin, enter the prefix, and configure the suffix pattern for published articles.",
+            "Configure Crossref XML Export credentials, deposit each issue, and verify https://doi.org/{doi} resolves to the official article page."
+          ],
+          verify: "Colophon tests up to 5 recent DOIs via api.crossref.org/works/{doi}: ≥ 80% resolved = OK, any hit = partial."
+        }
+      },
+      orcid_xml: {
+        effort: 3,
+        weight: 0,
+        isInfo: true,
+        es: {
+          title: "ORCID XML (OAI-PMH / oai_dc)",
+          effortLabel: "Esfuerzo alto · nivel plataforma",
+          path: "OJS → Ajustes → Sitio web → Módulos → OAI Metadata Formats (oai_dc / OAI-JATS)",
+          steps: [
+            "Por defecto, el formato estándar oai_dc de OJS omite el campo ORCID aunque los autores sí lo tengan en el HTML del artículo.",
+            "Evalúa habilitar formatos enriquecidos (como OAI-JATS o MarcXML) o actualizar el plugin de metadatos OAI junto con el equipo de soporte OJS.",
+            "Verifica que el ORCID también se deposite en Crossref, que es la fuente primaria que puntúa Colophon en su auditoría de 3 capas."
+          ],
+          verify: "Nota técnica: no resta puntaje directo (+0 pts), pero se monitorea en la capa OAI-PMH para detectar falsos negativos de la plataforma."
+        },
+        en: {
+          title: "ORCID XML (OAI-PMH / oai_dc)",
+          effortLabel: "High effort · platform level",
+          path: "OJS → Settings → Website → Plugins → OAI Metadata Formats (oai_dc / OAI-JATS)",
+          steps: [
+            "By default, OJS's standard oai_dc format omits author ORCIDs even when they appear on the live article HTML.",
+            "Consider enabling richer metadata formats (such as OAI-JATS or MarcXML) or updating the OAI metadata plugin with your OJS admin team.",
+            "Ensure ORCIDs are deposited in Crossref, which is the primary layer scored in Colophon's 3-layer audit."
+          ],
+          verify: "Technical note: adds +0 direct points, monitored on the OAI-PMH layer to surface platform-level false negatives."
+        }
+      }
+    };
+
+    const getRemediationPlan = (j) => {
+      const checks = j.checks || {};
+      const ev = j.evidence || {};
+      const actionable = Object.keys(SCORING_WEIGHTS)
+        .filter((k) => {
+          const st = String(checks[k] || "bad").toLowerCase();
+          return st !== "ok";
+        })
+        .map((k) => {
+          const st = String(checks[k] || "bad").toLowerCase();
+          const meta = REMEDIATION_GUIDE[k];
+          const gain = +(meta.weight * (1 - (STATUS_FACTOR[st] ?? 0))).toFixed(1);
+          return { key: k, status: st, effort: meta.effort, gain, weight: meta.weight, isInfo: false, meta };
+        })
+        .sort((a, b) => (a.effort - b.effort) || (b.gain - a.gain));
+
+      const infoItems = [];
+      if ((ev.orcids_oai_xml_hits || 0) === 0 && (ev.oai_records_sampled || 0) > 0) {
+        infoItems.push({ key: "orcid_xml", status: "info", effort: 3, gain: 0, weight: 0, isInfo: true, meta: REMEDIATION_GUIDE.orcid_xml });
+      }
+      const totalGain = actionable.reduce((acc, item) => acc + item.gain, 0);
+      const potential = Math.min(100, Math.round(j.score + totalGain));
+      return { actionable, infoItems, totalGain: Math.round(totalGain * 10) / 10, potential };
+    };
+
+    const buildRemediationMarkdown = (j, plan) => {
+      const isEn = LANG === "en";
+      const stamp = String(SNAP?.generated_at || "").slice(0, 10);
+      const lines = [
+        `# ${isEn ? "OJS Remediation Guide" : "Guía de Remediación OJS"} — ${j.name}`,
+        "",
+        `- **${isEn ? "Institution" : "Institución"}:** ${j.institution || "—"}`,
+        `- **ISSN:** ${j.issn || "—"}`,
+        `- **URL:** ${j.url}`,
+        `- **${isEn ? "Snapshot" : "Corte"}:** ${stamp} UTC`,
+        `- **${isEn ? "Current score" : "Puntaje actual"}:** ${j.score} / 100 (${j.grade})`,
+        `- **${isEn ? "Potential score" : "Puntaje potencial"}:** ${plan.potential} / 100 (+${plan.totalGain} pts)`,
+        "",
+        `## ${isEn ? "Checklist ordered by effort (lowest to highest)" : "Checklist ordenado de menor a mayor esfuerzo"}`,
+        ""
+      ];
+      plan.actionable.forEach((it, idx) => {
+        const loc = isEn ? it.meta.en : it.meta.es;
+        const stTxt = it.status === "warn" ? (isEn ? "PARTIAL" : "PARCIAL") : (isEn ? "MISSING" : "FALLA");
+        lines.push(`### ${idx + 1}. [ ] ${loc.title} (+${it.gain} pts · ${stTxt} · ${loc.effortLabel})`);
+        lines.push(`- **${isEn ? "OJS Path" : "Ruta en OJS"}:** \`${loc.path}\``);
+        loc.steps.forEach((s) => lines.push(`  - [ ] ${s}`));
+        lines.push(`- **${isEn ? "Verification" : "Criterio de verificación"}:** ${loc.verify}`);
+        lines.push("");
+      });
+      if (plan.infoItems.length) {
+        lines.push(`## ${isEn ? "Additional platform finding (0 direct pts)" : "Hallazgo adicional de plataforma (0 pts directos)"}`);
+        lines.push("");
+        plan.infoItems.forEach((it) => {
+          const loc = isEn ? it.meta.en : it.meta.es;
+          lines.push(`### [ ] ${loc.title} (${loc.effortLabel})`);
+          lines.push(`- **${isEn ? "OJS Path" : "Ruta en OJS"}:** \`${loc.path}\``);
+          loc.steps.forEach((s) => lines.push(`  - [ ] ${s}`));
+          lines.push(`- **${isEn ? "Verification" : "Nota"}:** ${loc.verify}`);
+          lines.push("");
+        });
+      }
+      lines.push(`---`);
+      lines.push(`_${isEn ? "Generated by Colophon — Open Journal Health Index" : "Generado por Colophon — Índice Abierto de Salud Técnica OJS"}_`);
+      return lines.join("\n");
+    };
+
+    let currentRemJournal = null;
+    const remBg = document.getElementById("remBg");
+    const closeRemediation = () => remBg.classList.remove("open");
+
+    const openRemediation = (j) => {
+      if (!j) return;
+      currentRemJournal = j;
+      const isEn = LANG === "en";
+      const plan = getRemediationPlan(j);
+      document.getElementById("remEye").textContent = isEn
+        ? `OJS REMEDIATION GUIDE · ${plan.actionable.length} ACTIONABLE STEP${plan.actionable.length === 1 ? "" : "S"}`
+        : `GUÍA DE REMEDIACIÓN OJS · ${plan.actionable.length} PASO${plan.actionable.length === 1 ? "" : "S"} ACCIONABLE${plan.actionable.length === 1 ? "" : "S"}`;
+      document.getElementById("remTitle").textContent = j.name;
+      document.getElementById("remSub").textContent = `${j.institution || j.slug} · ISSN ${j.issn || "—"} · ${String(SNAP?.generated_at || "").slice(0, 10)}`;
+      document.getElementById("remNowLbl").textContent = isEn ? "Current" : "Actual";
+      document.getElementById("remPotLbl").textContent = isEn ? "Potential" : "Potencial";
+      document.getElementById("remNowScore").textContent = j.score;
+      document.getElementById("remPotScore").textContent = plan.potential;
+      document.getElementById("remNowWrap").className = `rem-stat now ${j.score < 65 ? "bad" : ""}`;
+      document.getElementById("remBarNow").style.width = `${Math.max(0, Math.min(100, j.score))}%`;
+      document.getElementById("remBarGain").style.left = `${Math.max(0, Math.min(100, j.score))}%`;
+      document.getElementById("remBarGain").style.width = `${Math.max(0, Math.min(100 - j.score, plan.totalGain))}%`;
+      document.getElementById("remGainCap").textContent = isEn
+        ? `+${plan.totalGain} recoverable pts · sorted lowest to highest effort`
+        : `+${plan.totalGain} pts recuperables · de menor a mayor esfuerzo`;
+      document.getElementById("remFootNote").textContent = isEn
+        ? "Sorted lowest to highest effort · Official Colophon formula (0–100)"
+        : "Ordenado de menor a mayor esfuerzo · Fórmula oficial Colophon (0–100)";
+      document.getElementById("remBackBtn").textContent = isEn ? "Back to journal" : "Volver a ficha";
+      document.getElementById("remCopyBtn").textContent = isEn ? "Copy guide for IT" : "Copiar guía para TI";
+
+      const renderCard = (it, idx) => {
+        const loc = isEn ? it.meta.en : it.meta.es;
+        const stTxt = it.isInfo
+          ? (isEn ? "PLATFORM" : "PLATAFORMA")
+          : it.status === "warn" ? (isEn ? "PARTIAL" : "PARCIAL") : (isEn ? "FAIL" : "FALLA");
+        const badgeGain = it.isInfo
+          ? `<span class="rem-badge info">0 pts</span>`
+          : `<span class="rem-badge gain">+${it.gain} pts</span>`;
+        return `
+          <article class="rem-card ${it.isInfo ? "is-info" : ""}">
+            <div class="rem-card-top">
+              <div class="rem-card-title">
+                <span class="rem-num">${it.isInfo ? "!" : idx + 1}</span>
+                <h4>${esc(loc.title)}</h4>
+              </div>
+              <div class="rem-badges">
+                ${badgeGain}
+                <span class="rem-badge eff-${it.effort}">${esc(loc.effortLabel)}</span>
+                <span class="rem-badge">${esc(stTxt)}</span>
+              </div>
+            </div>
+            <div class="rem-path">
+              <span>${isEn ? "Exact OJS path" : "Ruta exacta en OJS"}</span>
+              ${esc(loc.path)}
+            </div>
+            <ol class="rem-steps">${loc.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>
+            <div class="rem-verify"><strong>${isEn ? "Verification:" : "Verificación:"}</strong> ${esc(loc.verify)}</div>
+          </article>`;
+      };
+
+      const infoBlock = plan.infoItems.length
+        ? `<details class="rem-details">
+            <summary>${isEn
+              ? "Platform technical note: why does oai_dc omit ORCID? (0 direct pts)"
+              : "Nota técnica de plataforma: ¿por qué oai_dc omite ORCID? (0 pts directos)"
+            }</summary>
+            <div class="rem-details-body">${plan.infoItems.map((it, i) => renderCard(it, i)).join("")}</div>
+          </details>`
+        : "";
+
+      document.getElementById("remBody").innerHTML = plan.actionable.map(renderCard).join("") + infoBlock;
+      document.getElementById("remBody").scrollTop = 0;
+      document.getElementById("remProg").style.width = "0%";
+      remBg.classList.add("open");
+    };
+
     bindRail("modalBody", "modalProg");
     bindRail("aboutBody", "aboutProg");
+    bindRail("remBody", "remProg");
+    document.getElementById("remClose").addEventListener("click", closeRemediation);
+    document.getElementById("remBackBtn").addEventListener("click", closeRemediation);
+    remBg.addEventListener("click", (e) => { if (e.target === remBg) closeRemediation(); });
+    document.getElementById("remCopyBtn").addEventListener("click", () => {
+      if (!currentRemJournal) return;
+      const md = buildRemediationMarkdown(currentRemJournal, getRemediationPlan(currentRemJournal));
+      const btn = document.getElementById("remCopyBtn");
+      const orig = btn.textContent;
+      const fallbackCopy = () => {
+        const ta = document.createElement("textarea");
+        ta.value = md; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); } catch {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(md).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+      btn.classList.add("copied");
+      btn.textContent = LANG === "en" ? "✓ Markdown copied" : "✓ Guía copiada";
+      setTimeout(() => { btn.classList.remove("copied"); btn.textContent = orig; }, 1600);
+    });
 
     document.getElementById("rawJsonBtn").addEventListener("click", () => {
       const open = document.getElementById("rawWrap").classList.toggle("open");
@@ -2580,6 +3338,8 @@
       cineBook.style.setProperty("--gy", `${(py * 100).toFixed(0)}%`);
       cineBook.style.setProperty("--glare", "0.46");
     }, { passive: true });
+    cineBg.addEventListener("pointerup", () => { cineIdle = true; });
+    cineBg.addEventListener("pointercancel", () => { cineIdle = true; });
     cineBg.addEventListener("pointerleave", () => { cineIdle = true; });
 
     window.addEventListener("keydown", (e) => {
@@ -2590,6 +3350,7 @@
       }
       if (e.key === "Escape") {
         if (cineBg.classList.contains("open")) closeCine();
+        else if (remBg.classList.contains("open")) closeRemediation();
         else { closeCmd(); closeModal(); closeAbout(); }
       }
     });
