@@ -930,13 +930,16 @@
       border-color: rgba(255, 255, 255, 0.14);
     }
     .fc3-owl {
-      position: absolute; right: -8px; bottom: -10px; width: 52%;
+      position: absolute; right: 0; bottom: 0; width: 64%; height: 100%;
+      object-fit: cover; object-position: right bottom;
       pointer-events: none; z-index: 0;
-      mix-blend-mode: multiply; opacity: 0.22;
+      mix-blend-mode: multiply; opacity: 0.24;
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 28%, rgba(0, 0, 0, 0.7) 58%, #000 84%);
+      mask-image: linear-gradient(90deg, transparent 0%, transparent 28%, rgba(0, 0, 0, 0.7) 58%, #000 84%);
     }
     body.dark .fc3-owl {
-      filter: invert(1) sepia(0.28) brightness(0.84);
-      mix-blend-mode: screen; opacity: 0.16;
+      filter: invert(1) sepia(0.28) brightness(0.84) contrast(1.06);
+      mix-blend-mode: screen; opacity: 0.18;
     }
     .fc3-top {
       position: relative; z-index: 2;
@@ -961,10 +964,13 @@
     }
     .fc3-score {
       margin-top: 12px; display: inline-block; padding: 6px 14px; border-radius: 999px;
-      background: var(--ok); color: #08120e; font-family: var(--mono); font-size: 11.5px; font-weight: 700;
+      background: var(--ok); color: #ffffff; font-family: var(--mono); font-size: 11.5px; font-weight: 700;
     }
-    .fc3-score.warn { background: var(--warn); color: #161105; }
-    .fc3-score.bad { background: var(--bad); color: #180808; }
+    body.dark .fc3-score { color: #08120e; }
+    .fc3-score.warn { background: var(--warn); color: #ffffff; }
+    body.dark .fc3-score.warn { color: #161105; }
+    .fc3-score.bad { background: var(--bad); color: #ffffff; }
+    body.dark .fc3-score.bad { color: #180808; }
     .fc3-foot {
       position: relative; z-index: 2;
       font-family: var(--mono); font-size: 10.5px; color: var(--muted);
@@ -1304,8 +1310,10 @@
           <div class="share-tools">
             <div class="box">
               <h3 id="hBadgeBox">Insignia Verificable</h3>
-              <div class="b-pill"><span class="l">Colophon</span><span class="r" id="badgeRight">100 / 100</span></div><br>
-              <button class="mini-btn" id="copyBadgeBtn" type="button">Copiar HTML</button>
+              <div class="b-pill"><span class="l">Colophon</span><span class="r" id="badgeRight">100 / 100</span></div>
+              <div style="margin-top:6px;">
+                <button class="mini-btn pri" id="dlCardBtn" type="button">Descargar PNG (16:9)</button>
+              </div>
             </div>
             <div class="box">
               <h3 id="hLinkBox">Enlace Directo</h3>
@@ -1554,7 +1562,7 @@
       document.getElementById("tabShareLabel").textContent = LANG === "en" ? "Share" : "Compartir";
       document.getElementById("hBadgeBox").textContent = LANG === "en" ? "Verifiable Badge" : "Insignia Verificable";
       document.getElementById("hLinkBox").textContent = LANG === "en" ? "Direct Link" : "Enlace Directo";
-      document.getElementById("copyBadgeBtn").textContent = LANG === "en" ? "Copy HTML" : "Copiar HTML";
+      document.getElementById("dlCardBtn").textContent = LANG === "en" ? "Download PNG (16:9)" : "Descargar PNG (16:9)";
       document.getElementById("copyShareBtn").textContent = LANG === "en" ? "Copy link" : "Copiar enlace";
       document.getElementById("fc3Top").textContent = LANG === "en"
         ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
@@ -2062,13 +2070,11 @@
       fc3Score.className = `fc3-score ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
       document.getElementById("fc3Foot").textContent = `Colophon · ${snapDate}`;
 
-      const badgeColorHex = j.score >= 85 ? "0d7a55" : j.score >= 65 ? "b45309" : "b91c1c";
       const badgeRight = document.getElementById("badgeRight");
       badgeRight.textContent = `${j.score} / 100`;
       badgeRight.className = `r ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
       const shareUrl = `https://leonel59.github.io/Colophon/#${encodeURIComponent(j.slug)}`;
       document.getElementById("shareUrlBox").textContent = shareUrl;
-      const badgeHtml = `<a href="${shareUrl}"><img src="https://img.shields.io/badge/Colophon-${j.score}%2F100%20${encodeURIComponent(j.grade.toUpperCase())}-${badgeColorHex}?style=flat-square" alt="Colophon ${j.score}/100"></a>`;
       const bindCopy = (id, text) => {
         const el = document.getElementById(id);
         el.onclick = () => {
@@ -2079,8 +2085,85 @@
           setTimeout(() => { el.classList.remove("copied"); el.textContent = orig; }, 1400);
         };
       };
-      bindCopy("copyBadgeBtn", badgeHtml);
       bindCopy("copyShareBtn", shareUrl);
+
+      document.getElementById("dlCardBtn").onclick = () => {
+        const isDark = document.body.classList.contains("dark");
+        const cv = document.createElement("canvas");
+        cv.width = 1280; cv.height = 720;
+        const ctx = cv.getContext("2d");
+        const bg = isDark ? "#101319" : "#f4f2ec";
+        const fg = isDark ? "#f2ede2" : "#0f1012";
+        const mut = isDark ? "#9a9589" : "#5a574f";
+        const acc = isDark ? "#e8983e" : "#a65712";
+        const pillBg = j.score >= 85 ? (isDark ? "#34d399" : "#0d7a55") : j.score >= 65 ? (isDark ? "#fbbf24" : "#b45309") : (isDark ? "#f87171" : "#b91c1c");
+        const pillFg = isDark ? "#08120e" : "#ffffff";
+
+        ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
+        const finishDraw = (covImg) => {
+          ctx.fillStyle = acc;
+          ctx.font = "700 18px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(isEn ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS" : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS", 74, 88);
+
+          if (covImg) {
+            ctx.save();
+            ctx.shadowColor = "rgba(0,0,0,0.35)"; ctx.shadowBlur = 32; ctx.shadowOffsetY = 14;
+            ctx.drawImage(covImg, 74, 210, 210, 280);
+            ctx.restore();
+          }
+          const tx = covImg ? 324 : 74;
+          ctx.fillStyle = fg;
+          ctx.font = "700 44px Georgia, serif";
+          const words = j.name.split(" ");
+          let line = "", y = 290;
+          for (const w of words) {
+            const test = line ? line + " " + w : w;
+            if (ctx.measureText(test).width > (1200 - tx) && line) {
+              ctx.fillText(line, tx, y); line = w; y += 52;
+            } else { line = test; }
+          }
+          if (line) ctx.fillText(line, tx, y);
+
+          ctx.fillStyle = mut;
+          ctx.font = "500 20px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(`${j.institution || j.slug} · ${j.issn ? "ISSN " + j.issn : j.slug} · ${okCount}/6 ${isEn ? "checks OK" : "criterios OK"}`, tx, y + 48);
+
+          const pTxt = `${j.score} / 100 · ${j.grade.toUpperCase()}`;
+          ctx.font = "700 22px ui-monospace, Menlo, Consolas, monospace";
+          const pw = ctx.measureText(pTxt).width + 44;
+          ctx.fillStyle = pillBg;
+          ctx.beginPath(); ctx.roundRect(tx, y + 74, pw, 48, 24); ctx.fill();
+          ctx.fillStyle = pillFg;
+          ctx.fillText(pTxt, tx + 22, y + 106);
+
+          ctx.fillStyle = mut;
+          ctx.font = "500 18px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(`Colophon · ${snapDate}`, 74, 650);
+
+          const a = document.createElement("a");
+          a.href = cv.toDataURL("image/png");
+          a.download = `colophon-${j.slug}.png`;
+          a.click();
+        };
+
+        const owl = new Image();
+        owl.onload = () => {
+          ctx.save();
+          ctx.globalAlpha = isDark ? 0.16 : 0.22;
+          if (isDark) ctx.filter = "invert(1) sepia(0.28)";
+          ctx.drawImage(owl, 420, 40, 960, 540);
+          ctx.restore();
+          if (j.cover_url) {
+            const cov = new Image();
+            cov.crossOrigin = "anonymous";
+            cov.onload = () => finishDraw(cov);
+            cov.onerror = () => finishDraw(null);
+            cov.src = j.cover_url;
+          } else { finishDraw(null); }
+        };
+        owl.onerror = () => finishDraw(null);
+        owl.src = "../assets/engraving-owl.jpg";
+      };
 
       try { history.replaceState(null, "", `#${encodeURIComponent(j.slug)}`); } catch {}
 
