@@ -656,14 +656,49 @@
       object-fit: cover; filter: blur(60px) saturate(165%) brightness(0.32);
       z-index: 0; pointer-events: none; opacity: 0.85;
     }
-    .cine-close {
+    .cine-controls {
       position: fixed; top: 22px; right: 24px; z-index: 135;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .cine-mode-btn {
+      height: 42px; padding: 0 16px; border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(16, 18, 24, 0.65); color: #f6f4ee;
+      cursor: pointer; font-family: var(--mono); font-size: 10.5px;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      backdrop-filter: blur(10px);
+      transition: background 0.18s, border-color 0.18s, color 0.18s;
+    }
+    .cine-mode-btn:hover { background: rgba(255, 255, 255, 0.18); border-color: #e8983e; }
+    .cine-mode-btn.flat { background: #e8983e; color: #0f1012; border-color: #e8983e; font-weight: 700; }
+    .cine-close {
       width: 42px; height: 42px; border-radius: 50%;
       border: 1px solid rgba(255, 255, 255, 0.28);
       background: rgba(16, 18, 24, 0.6); color: #f6f4ee;
       cursor: pointer; font-size: 16px;
       backdrop-filter: blur(10px);
       transition: background 0.18s, transform 0.22s;
+    }
+    .cine-bg.is-flat .cine-stage { cursor: default; }
+    .cine-bg.is-flat .cine-book {
+      width: min(500px, 84vw);
+      max-height: 70vh;
+      transform: none !important;
+    }
+    .cine-bg.is-flat .cine-spine,
+    .cine-bg.is-flat .cine-pages,
+    .cine-bg.is-flat .cine-back,
+    .cine-bg.is-flat .cine-shadow { display: none; }
+    .cine-bg.is-flat .cine-face {
+      transform: none;
+      border-radius: 10px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72);
+    }
+    .cine-bg.is-flat .cine-face::before,
+    .cine-bg.is-flat .cine-face::after { display: none; }
+    .cine-bg.is-flat .cine-face img {
+      object-fit: contain;
+      background: #0d0f14;
     }
     .cine-close:hover { background: rgba(255, 255, 255, 0.18); transform: rotate(90deg); }
     .cine-wrap {
@@ -1168,7 +1203,10 @@
   <!-- Cinematic 3D Full-Resolution Cover Lightbox -->
   <div class="cine-bg" id="cineBg" role="dialog" aria-modal="true" aria-label="Vista 3D de portada">
     <img class="cine-aura" id="cineAura" alt="" aria-hidden="true" />
-    <button class="cine-close" id="cineClose" type="button" aria-label="Cerrar vista 3D">✕</button>
+    <div class="cine-controls">
+      <button class="cine-mode-btn" id="cineModeBtn" type="button">Plana HD</button>
+      <button class="cine-close" id="cineClose" type="button" aria-label="Cerrar vista 3D">✕</button>
+    </div>
     <div class="cine-wrap">
       <div class="cine-stage" id="cineStage">
         <div class="cine-book" id="cineBook">
@@ -1979,17 +2017,31 @@
     let cineRx = 5, cineRy = -16, cineTx = 5, cineTy = -16, cineT = 0;
     let cineIdle = true;
 
+    let cineFlat = false;
+    const cineModeBtn = document.getElementById("cineModeBtn");
+    const syncCineMode = () => {
+      cineBg.classList.toggle("is-flat", cineFlat);
+      cineModeBtn.classList.toggle("flat", cineFlat);
+      cineModeBtn.textContent = cineFlat ? "3D" : (LANG === "en" ? "Flat HD" : "Plana HD");
+      document.getElementById("cineHint").textContent = cineFlat
+        ? (LANG === "en" ? "Native flat resolution · Click button to return to 3D" : "Resolución plana nativa · Clic en 3D para volver a girar")
+        : (LANG === "en" ? "Move cursor across the screen to orbit · ESC to close" : "Mueve el mouse por la pantalla para girar · ESC para cerrar");
+    };
+    cineModeBtn.addEventListener("click", () => { cineFlat = !cineFlat; syncCineMode(); });
+
     const cineTick = () => {
       if (!cineActive) { cineRaf = 0; return; }
-      cineT += 0.016;
-      const idleRx = 4 + Math.sin(cineT * 0.9) * 2.5;
-      const idleRy = -16 + Math.sin(cineT * 0.65) * 9;
-      const goalX = cineIdle ? idleRx : cineTx;
-      const goalY = cineIdle ? idleRy : cineTy;
-      cineRx += (goalX - cineRx) * 0.1;
-      cineRy += (goalY - cineRy) * 0.1;
-      const liftY = Math.sin(cineT * 1.1) * 5;
-      cineBook.style.transform = `translate3d(0, ${liftY.toFixed(2)}px, 0) rotateX(${cineRx.toFixed(2)}deg) rotateY(${cineRy.toFixed(2)}deg)`;
+      if (!cineFlat) {
+        cineT += 0.016;
+        const idleRx = 4 + Math.sin(cineT * 0.9) * 2.5;
+        const idleRy = -16 + Math.sin(cineT * 0.65) * 9;
+        const goalX = cineIdle ? idleRx : cineTx;
+        const goalY = cineIdle ? idleRy : cineTy;
+        cineRx += (goalX - cineRx) * 0.1;
+        cineRy += (goalY - cineRy) * 0.1;
+        const liftY = Math.sin(cineT * 1.1) * 5;
+        cineBook.style.transform = `translate3d(0, ${liftY.toFixed(2)}px, 0) rotateX(${cineRx.toFixed(2)}deg) rotateY(${cineRy.toFixed(2)}deg)`;
+      }
       cineRaf = requestAnimationFrame(cineTick);
     };
 
@@ -2000,9 +2052,8 @@
       document.getElementById("cineImg").alt = j.name;
       document.getElementById("cineTitle").textContent = j.name;
       document.getElementById("cineMeta").textContent = `${j.institution || j.slug} · ${j.issn ? `ISSN ${j.issn}` : j.slug} · ${j.score}/100`;
-      document.getElementById("cineHint").textContent = LANG === "en"
-        ? "Move cursor across the screen to orbit · ESC to close"
-        : "Mueve el mouse por la pantalla para girar · ESC para cerrar";
+      cineFlat = false;
+      syncCineMode();
       cineRx = 5; cineRy = -16; cineIdle = true; cineActive = true;
       cineBg.classList.add("open");
       if (!cineRaf) cineRaf = requestAnimationFrame(cineTick);
