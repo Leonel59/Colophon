@@ -1,0 +1,171 @@
+"""Offline unit tests for Colophon scoring and OJS/OAI-PMH auditing pipeline."""
+
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import audit_ojs as ao  # noqa: E402
+import scoring  # noqa: E402
+
+
+class TestScoring(unittest.TestCase):
+    def test_weights_sum_to_100(self) -> None:
+        self.assertEqual(sum(scoring.WEIGHTS.values()), 100)
+
+    def test_all_ok_scores_100(self) -> None:
+        checks = {k: "ok" for k in scoring.WEIGHTS}
+        self.assertEqual(scoring.compute_score(checks), 100)
+        self.assertEqual(scoring.grade_from_score(100), "Alta")
+
+    def test_all_bad_scores_0(self) -> None:
+        checks = {k: "bad" for k in scoring.WEIGHTS}
+        self.assertEqual(scoring.compute_score(checks), 0)
+        self.assertEqual(scoring.grade_from_score(0), "Baja")
+
+    def test_mixed_checks_deterministic(self) -> None:
+        checks = {"ssl": "ok", "oai": "ok", "doi": "warn", "orcid": "warn", "license": "ok", "preservation": "bad"}
+        # 15 + 20 + 12.5 + 7.5 + 15 + 0 = 70
+        self.assertEqual(scoring.compute_score(checks), 70)
+        self.assertEqual(scoring.grade_from_score(70), "Media")
+
+    def test_classify_ratio_zero_denominator_safe(self) -> None:
+        self.assertEqual(scoring.classify_ratio(0, 0, ok_threshold=0.8), "bad")
+        self.assertEqual(scoring.classify_ratio(4, 5, ok_threshold=0.8), "ok")
+        self.assertEqual(scoring.classify_ratio(1, 5, ok_threshold=0.8), "warn")
+
+
+class TestParsers(unittest.TestCase):
+    def test_extract_dois_deduplicates_and_strips_punctuation(self) -> None:
+        sample = """
+        See https://doi.org/10.5377/rct.v1i1.12345. Also http://dx.doi.org/10.5377/RCT.V1I1.12345,
+        <dc:identifier>10.5377/innovare.v12i1.15951</dc:identifier>
+        and doi: 10.5377/inn.v2i3.99999;
+        """
+        self.assertEqual(
+            ao.extract_dois(sample),
+            ["10.5377/rct.v1i1.12345", "10.5377/innovare.v12i1.15951", "10.5377/inn.v2i3.99999"],
+        )
+
+    def test_detect_license_cc_variant(self) -> None:
+        st, label = ao.detect_license('<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC</a>')
+        self.assertEqual(st, "ok")
+        self.assertEqual(label, "CC-BY-NC 4.0")
+
+    def test_detect_license_missing(self) -> None:
+        st, label = ao.detect_license("<html><body>All rights reserved</body></html>")
+        self.assertEqual(st, "bad")
+        self.assertIsNone(label)
+
+    def test_detect_preservation_networks(self) -> None:
+        st, nets = ao.detect_preservation("Archived in PKP PN and CLOCKSS for long-term access.")
+        self.assertEqual(st, "ok")
+        self.assertEqual(nets, ["CLOCKSS", "PKP PN"])
+
+    def test_parse_oai_identify_valid_and_invalid(self) -> None:
+        valid_xml = """<?xml version="1.0" encoding="UTF-8"?>
+        <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+          <Identify>
+            <repositoryName>Revista Ciencia y Tecnología</repositoryName>
+            <baseURL>https://camjol.info/index.php/RCT/oai</baseURL>
+            <protocolVersion>2.0</protocolVersion>
+            <earliestDatestamp>2010-01-01T00:00:00Z</earliestDatestamp>
+          </Identify>
+        </OAI-PMH>"""
+        parsed = ao.parse_oai_identify(valid_xml)
+        self.assertTrue(parsed["valid"])
+        self.assertEqual(parsed["repository_name"], "Revista Ciencia y Tecnología")
+        self.assertFalse(ao.parse_oai_identify("<broken xml")["valid"])
+
+    def test_parse_oai_sample_records(self) -> None:
+        xml = """<?xml version="1.0" encoding="UTF-8"?>
+        <OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+          <ListRecords>
+            <record><metadata>
+              <dc xmlns:dc="http://purl.org/dc/elements/1.1/">
+                <dc:identifier>https://doi.org/10.5377/rct.v1i1.100</dc:identifier>
+                <dc:creator>Doe, J. (https://orcid.org/0000-0002-4199-7460)</dc:creator>
+                <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+              </dc>
+            </metadata></record>
+          </ListRecords>
+        </OAI-PMH>"""
+        res = ao.parse_oai_sample_records(xml)
+        self.assertEqual(res["records"], 1)
+        self.assertEqual(res["dois"], ["10.5377/rct.v1i1.100"])
+        self.assertEqual(res["orcids_found"], 1)
+        self.assertEqual(res["license_hits"], 1)
+
+    def test_build_snapshot_orders_descending(self) -> None:
+        snap = ao.build_snapshot([
+            {"slug": "b", "name": "B", "score": 60, "checks": {k: "bad" for k in scoring.WEIGHTS}},
+            {"slug": "a", "name": "A", "score": 90, "checks": {k: "ok" for k in scoring.WEIGHTS}},
+        ])
+        self.assertEqual([j["slug"] for j in snap["journals"]], ["a", "b"])
+        self.assertEqual(snap["summary"]["average_score"], 75.0)
+        self.assertEqual(snap["summary"]["ssl_ok"], 1)
+
+
+class TestSnapshotIntegrity(unittest.TestCase):
+    """Surgical integrity checks against live catalog, snapshot, and articles JSON."""
+
+    def test_live_snapshot_matches_config_and_scoring(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        cfg = json.loads((root / "config" / "journals_hn.json").read_text(encoding="utf-8"))
+        snap = json.loads((root / "data" / "snapshots" / "journals_hn.json").read_text(encoding="utf-8"))
+        journals = snap["journals"]
+
+        # Exact unique slug coverage
+        cfg_slugs = {j["slug"] for j in cfg["journals"]}
+        snap_slugs = [j["slug"] for j in journals]
+        self.assertEqual(len(snap_slugs), len(set(snap_slugs)), "Duplicate slugs in snapshot")
+        self.assertEqual(set(snap_slugs), cfg_slugs, "Snapshot slugs differ from config")
+        self.assertGreaterEqual(len(journals), 25, "Expected full verified HN CAMJOL catalog (>=25)")
+
+        # Every journal satisfies rubric math, URL validity, and check enum
+        valid_states = {"ok", "warn", "bad"}
+        scores = []
+        for j in journals:
+            self.assertTrue(j["name"].strip(), f"Empty name for {j['slug']}")
+            self.assertTrue(j["url"].startswith("https://"), f"Non-HTTPS URL for {j['slug']}")
+            self.assertTrue(j["oai_url"].startswith("https://"), f"Non-HTTPS OAI URL for {j['slug']}")
+            self.assertEqual(set(j["checks"].keys()), set(scoring.WEIGHTS.keys()))
+            for k, v in j["checks"].items():
+                self.assertIn(v, valid_states, f"Invalid check state {k}={v} on {j['slug']}")
+            expected_score = scoring.compute_score(j["checks"])
+            self.assertEqual(j["score"], expected_score, f"Score mismatch for {j['slug']}")
+            self.assertEqual(j["grade"], scoring.grade_from_score(expected_score))
+            scores.append(j["score"])
+
+        # Summary consistency & descending sort
+        self.assertEqual(scores, sorted(scores, reverse=True), "Journals must be sorted descending by score")
+        self.assertEqual(snap["summary"]["journals_audited"], len(journals))
+        self.assertAlmostEqual(snap["summary"]["average_score"], round(sum(scores) / len(scores), 1), places=1)
+        self.assertEqual(snap["summary"]["ssl_ok"], sum(1 for j in journals if j["checks"]["ssl"] == "ok"))
+        self.assertEqual(snap["summary"]["oai_ok"], sum(1 for j in journals if j["checks"]["oai"] == "ok"))
+        self.assertEqual(snap["summary"]["doi_ok"], sum(1 for j in journals if j["checks"]["doi"] == "ok"))
+        self.assertEqual(snap["summary"]["orcid_ok"], sum(1 for j in journals if j["checks"]["orcid"] == "ok"))
+
+    def test_articles_snapshot_alignment(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        cfg = json.loads((root / "config" / "journals_hn.json").read_text(encoding="utf-8"))
+        arts = json.loads((root / "data" / "snapshots" / "articles_hn.json").read_text(encoding="utf-8"))
+        by_slug = arts["by_slug"]
+        cfg_slugs = {j["slug"] for j in cfg["journals"]}
+        self.assertEqual(set(by_slug.keys()), cfg_slugs, "Articles JSON slugs differ from config")
+        counted = 0
+        for slug, bucket in by_slug.items():
+            for a in bucket.get("articles", []):
+                self.assertTrue(a.get("title", "").strip(), f"Blank article title in {slug}")
+                counted += 1
+        self.assertEqual(arts["articles_saved"], counted)
+
+
+if __name__ == "__main__":
+    unittest.main()

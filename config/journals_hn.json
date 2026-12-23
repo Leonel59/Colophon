@@ -1,0 +1,207 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Honduras",
+  "verified_via": "CAMJOL OAI-PMH Identify — 86/86 live slugs scanned (2026-12-23)",
+  "journals": [
+    {
+      "slug": "RCT",
+      "name": "Revista Ciencia y Tecnología",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RCT",
+      "oai_url": "https://camjol.info/index.php/RCT/oai"
+    },
+    {
+      "slug": "PC",
+      "name": "Portal de la Ciencia",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/PC",
+      "oai_url": "https://camjol.info/index.php/PC/oai"
+    },
+    {
+      "slug": "EyA",
+      "name": "Economía y Administración (E&A)",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/EyA",
+      "oai_url": "https://camjol.info/index.php/EyA/oai"
+    },
+    {
+      "slug": "PDAC",
+      "name": "Población y Desarrollo - Argonautas y Caminantes",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/PDAC",
+      "oai_url": "https://camjol.info/index.php/PDAC/oai"
+    },
+    {
+      "slug": "RCEUCS",
+      "name": "Revista Científica de la Escuela Universitaria de las Ciencias de la Salud",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RCEUCS",
+      "oai_url": "https://camjol.info/index.php/RCEUCS/oai"
+    },
+    {
+      "slug": "PEDIATRICA",
+      "name": "Acta Pediátrica Hondureña",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/PEDIATRICA",
+      "oai_url": "https://camjol.info/index.php/PEDIATRICA/oai"
+    },
+    {
+      "slug": "RCFH",
+      "name": "Revista de Ciencias Forenses de Honduras",
+      "institution": "Honduras (CAMJOL)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RCFH",
+      "oai_url": "https://camjol.info/index.php/RCFH/oai"
+    },
+    {
+      "slug": "RMH",
+      "name": "Revista Médica Hondureña",
+      "institution": "Colegio Médico de Honduras",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RMH",
+      "oai_url": "https://camjol.info/index.php/RMH/oai"
+    },
+    {
+      "slug": "RHP",
+      "name": "Honduras Pediátrica",
+      "institution": "Asociación Pediátrica Hondureña",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RHP",
+      "oai_url": "https://camjol.info/index.php/RHP/oai"
+    },
+    {
+      "slug": "INNOVARE",
+      "name": "Innovare: Revista de ciencia y tecnología",
+      "institution": "UNITEC Honduras",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/INNOVARE",
+      "oai_url": "https://camjol.info/index.php/INNOVARE/oai"
+    },
+    {
+      "slug": "CEIBA",
+      "name": "Ceiba",
+      "institution": "Escuela Agrícola Panamericana Zamorano",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/CEIBA",
+      "oai_url": "https://camjol.info/index.php/CEIBA/oai"
+    },
+    {
+      "slug": "PARADIGMA",
+      "name": "Paradigma: Revista de Investigación Educativa",
+      "institution": "Universidad Pedagógica Nacional Francisco Morazán (UPNFM)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/PARADIGMA",
+      "oai_url": "https://camjol.info/index.php/PARADIGMA/oai"
+    },
+    {
+      "slug": "CE",
+      "name": "Ciencias Espaciales",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/CE",
+      "oai_url": "https://camjol.info/index.php/CE/oai"
+    },
+    {
+      "slug": "LRD",
+      "name": "La Revista de Derecho",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/LRD",
+      "oai_url": "https://camjol.info/index.php/LRD/oai"
+    },
+    {
+      "slug": "RPDD",
+      "name": "Revista Perspectivas del Desarrollo",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RPDD",
+      "oai_url": "https://camjol.info/index.php/RPDD/oai"
+    },
+    {
+      "slug": "RU",
+      "name": "Revista de la Universidad",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RU",
+      "oai_url": "https://camjol.info/index.php/RU/oai"
+    },
+    {
+      "slug": "ReLaPaC",
+      "name": "Revista Latinoamericana Estudios de la Paz y el Conflicto",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/ReLaPaC",
+      "oai_url": "https://camjol.info/index.php/ReLaPaC/oai"
+    },
+    {
+      "slug": "UNAHINNOV",
+      "name": "Revista UNAH INNOV@",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/UNAHINNOV",
+      "oai_url": "https://camjol.info/index.php/UNAHINNOV/oai"
+    },
+    {
+      "slug": "UNAHSOCIEDAD",
+      "name": "Revista UNAH Sociedad",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/UNAHSOCIEDAD",
+      "oai_url": "https://camjol.info/index.php/UNAHSOCIEDAD/oai"
+    },
+    {
+      "slug": "fisica",
+      "name": "Revista de la Escuela de Física",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/fisica",
+      "oai_url": "https://camjol.info/index.php/fisica/oai"
+    },
+    {
+      "slug": "rcs",
+      "name": "Revista de Ciencias Sociales",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/rcs",
+      "oai_url": "https://camjol.info/index.php/rcs/oai"
+    },
+    {
+      "slug": "RC",
+      "name": "Revista Comizahual",
+      "institution": "Secretaría de Educación de Honduras",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/RC",
+      "oai_url": "https://camjol.info/index.php/RC/oai"
+    },
+    {
+      "slug": "TATASCAN",
+      "name": "TATASCÁN",
+      "institution": "UNACIFOR Honduras",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/TATASCAN",
+      "oai_url": "https://camjol.info/index.php/TATASCAN/oai"
+    },
+    {
+      "slug": "UMH-S",
+      "name": "UMH - Sapientiae",
+      "institution": "Universidad Metropolitana de Honduras (UMH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/UMH-S",
+      "oai_url": "https://camjol.info/index.php/UMH-S/oai"
+    },
+    {
+      "slug": "rl",
+      "name": "Laurel: seguridad y sociedad",
+      "institution": "Universidad Nacional de la Policía de Honduras (UNPH)",
+      "country_code": "HN",
+      "url": "https://camjol.info/index.php/rl",
+      "oai_url": "https://camjol.info/index.php/rl/oai"
+    }
+  ]
+}
