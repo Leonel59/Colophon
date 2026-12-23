@@ -217,10 +217,11 @@
       max-width: 1400px; margin: 0 auto;
     }
     .hero-top {
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      display: flex; justify-content: flex-start; flex-wrap: wrap; gap: 8px 18px;
       font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em;
       text-transform: uppercase; color: var(--muted);
       border-top: 1px solid var(--rule); padding-top: 14px;
+      max-width: 720px;
     }
     .hero-lockup {
       display: flex; align-items: center; gap: clamp(16px, 3vw, 40px);
@@ -255,14 +256,14 @@
     }
     @keyframes letterUp { to { transform: translateY(0); opacity: 1; } }
     .hero-bottom {
-      display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: end;
+      display: flex; flex-direction: column; gap: 12px; align-items: flex-start;
       border-top: 1px solid var(--rule); padding-top: 18px;
+      max-width: 680px;
     }
-    @media (max-width: 780px) { .hero-bottom { grid-template-columns: 1fr; } }
     .hero-bottom p { font-size: 16.5px; line-height: 1.5; max-width: 600px; color: var(--lead-ink); }
     .hero-hint {
-      text-align: right; font-family: var(--mono); font-size: 11px;
-      letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+      text-align: left; font-family: var(--mono); font-size: 10.5px;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent);
     }
 
     /* === K3 · Editorial Stat Hero + Barras 3 Capas === */
