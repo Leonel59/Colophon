@@ -167,5 +167,34 @@ class TestSnapshotIntegrity(unittest.TestCase):
         self.assertEqual(arts["articles_saved"], counted)
 
 
+class TestWebIntegrity(unittest.TestCase):
+    """Surgical checks on production web/index.html, responsive rules, and local assets."""
+
+    def test_web_responsive_and_assets_complete(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        html = (root / "web" / "index.html").read_text(encoding="utf-8")
+        self.assertIn('name="viewport"', html)
+        self.assertIn("@media (max-width: 680px)", html)
+        self.assertIn("92dvh", html, "Mobile modal should use dynamic viewport height")
+        self.assertIn("touch-action: none", html, "3D lightbox should handle touch drag cleanly")
+        self.assertIn("prefers-reduced-motion: reduce", html)
+        self.assertNotIn("®", html, "Unregistered trademark symbol must stay removed")
+        self.assertNotIn("Astrolabe", html, "Colophon UI must remain standalone")
+
+        # Root redirect preserves #SLUG hash
+        root_idx = (root / "index.html").read_text(encoding="utf-8")
+        self.assertIn("window.location.hash", root_idx)
+
+        # Required engravings and all 25 local WebP covers exist
+        self.assertTrue((root / "assets" / "engraving-owl.jpg").exists())
+        self.assertTrue((root / "assets" / "engraving-owl-flight.jpg").exists())
+        snap = json.loads((root / "data" / "snapshots" / "journals_hn.json").read_text(encoding="utf-8"))
+        for j in snap["journals"]:
+            cov = root / "assets" / "covers" / f"{j['slug']}.webp"
+            self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing cover WebP for {j['slug']}")
+
+
 if __name__ == "__main__":
     unittest.main()
