@@ -2107,7 +2107,11 @@
 
           if (covImg) {
             ctx.save();
-            ctx.shadowColor = "rgba(0,0,0,0.35)"; ctx.shadowBlur = 32; ctx.shadowOffsetY = 14;
+            ctx.shadowColor = "rgba(0,0,0,0.34)"; ctx.shadowBlur = 32; ctx.shadowOffsetY = 14;
+            ctx.beginPath(); ctx.roundRect(74, 210, 210, 280, 12); ctx.fillStyle = bg; ctx.fill();
+            ctx.restore();
+            ctx.save();
+            ctx.beginPath(); ctx.roundRect(74, 210, 210, 280, 12); ctx.clip();
             ctx.drawImage(covImg, 74, 210, 210, 280);
             ctx.restore();
           }
@@ -2155,10 +2159,9 @@
           ctx.restore();
           if (j.cover_url) {
             const cov = new Image();
-            cov.crossOrigin = "anonymous";
             cov.onload = () => finishDraw(cov);
             cov.onerror = () => finishDraw(null);
-            cov.src = j.cover_url;
+            cov.src = `../assets/covers/${encodeURIComponent(j.slug)}.webp`;
           } else { finishDraw(null); }
         };
         owl.onerror = () => finishDraw(null);
