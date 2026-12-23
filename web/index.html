@@ -1376,8 +1376,8 @@
           linear-gradient(180deg, rgba(8, 10, 14, 0.18), rgba(8, 10, 14, 0.56));
       }
       .stack-card.in-view .book-float { animation: none; }
-      /* Keep 3D tilt crisp WITHOUT preserve-3d leaking over sibling sticky cards */
-      .book-stage { perspective: none; padding: 2px 0; overflow: clip; }
+      /* Keep 3D tilt crisp WITHOUT preserve-3d leaking or trapping vertical scroll */
+      .book-stage { perspective: none; padding: 2px 0; overflow: clip; touch-action: pan-y; }
       .book-float { transform-style: flat; }
       .card-meta { font-size: 9.5px; padding-top: 8px; gap: 4px 10px; flex-shrink: 0; }
       .card-center {
@@ -2241,34 +2241,55 @@
         });
 
         // Touch / responsive drag tilt directly on the 3D cover stage
+        // Uses directional intent: vertical swipes scroll smoothly; horizontal drags rotate 3D!
         if (stage) {
+          let gestureLocked = false;
+          let isHorizDrag = false;
           stage.addEventListener("pointerdown", (e) => {
             if (e.pointerType === "mouse") return;
             touchActive = true;
+            gestureLocked = false;
+            isHorizDrag = false;
             moved = false;
             startX = e.clientX;
             startY = e.clientY;
-            try { stage.setPointerCapture(e.pointerId); } catch {}
-            applyTilt(e.clientX, e.clientY, stage, 28, 20, 22, 1.07);
-          });
+          }, { passive: true });
           stage.addEventListener("pointermove", (e) => {
             if (!touchActive || e.pointerType === "mouse") return;
-            if (Math.hypot(e.clientX - startX, e.clientY - startY) > 8) moved = true;
+            const dx = e.clientX - startX;
+            const dy = e.clientY - startY;
+            if (!gestureLocked) {
+              if (Math.hypot(dx, dy) < 6) return;
+              gestureLocked = true;
+              if (Math.abs(dy) > Math.abs(dx)) {
+                // Vertical scroll gesture — yield immediately to browser scroll
+                touchActive = false;
+                return;
+              }
+              isHorizDrag = true;
+              moved = true;
+              try { stage.setPointerCapture(e.pointerId); } catch {}
+            }
+            if (!isHorizDrag) return;
             lastEvt = e;
             if (rafId) return;
             rafId = requestAnimationFrame(() => {
               rafId = 0;
-              if (!lastEvt || !touchActive) return;
+              if (!lastEvt || !touchActive || !isHorizDrag) return;
               applyTilt(lastEvt.clientX, lastEvt.clientY, stage, 28, 20, 22, 1.07);
             });
-          });
+          }, { passive: true });
           const endTouch = (e) => {
-            if (!touchActive) return;
-            try { if (e && e.pointerId !== undefined) stage.releasePointerCapture(e.pointerId); } catch {}
+            if (!touchActive && !isHorizDrag) return;
+            if (isHorizDrag) {
+              try { if (e && e.pointerId !== undefined) stage.releasePointerCapture(e.pointerId); } catch {}
+            }
             if (moved) {
               card.dataset.skipClick = "1";
               setTimeout(() => { delete card.dataset.skipClick; }, 260);
             }
+            gestureLocked = false;
+            isHorizDrag = false;
             reset();
           };
           stage.addEventListener("pointerup", endTouch);
