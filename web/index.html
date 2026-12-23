@@ -1030,10 +1030,11 @@
     .m-foot-btns { display: flex; gap: 10px; }
     .cta {
       padding: 9px 17px; border-radius: 999px; font-family: var(--mono); font-size: 11px;
-      font-weight: 700; text-decoration: none;
+      font-weight: 700; text-decoration: none; cursor: pointer;
     }
-    .cta.pri { background: var(--ink); color: var(--bg); }
-    .cta.ghost { border: 1px solid var(--ink); color: var(--ink); }
+    .cta.pri { background: var(--ink); color: var(--bg); border: 1px solid var(--ink); }
+    .cta.ghost { border: 1px solid var(--ink); color: var(--ink); background: transparent; }
+    .cta.ghost:hover { background: var(--ink); color: var(--bg); }
 
     /* F1 · Giant Wordmark Colophon Footer */
     .f1-footer {
@@ -2155,12 +2156,13 @@
             ctx.drawImage(covImg, -120, -120, 1520, 960);
             ctx.restore();
           }
-          // 2. Owl watermark on the right
+          // 2. Owl watermark on the right — true screen/multiply blend (ZERO box edge!)
           if (owlImg) {
             ctx.save();
-            ctx.globalAlpha = isDark ? 0.17 : 0.2;
-            if (isDark) ctx.filter = "invert(1) sepia(0.28)";
-            ctx.drawImage(owlImg, 440, 40, 940, 529);
+            ctx.globalCompositeOperation = isDark ? "screen" : "multiply";
+            ctx.globalAlpha = isDark ? 0.24 : 0.26;
+            if (isDark) ctx.filter = "invert(1) sepia(0.28) brightness(0.86) contrast(1.08)";
+            ctx.drawImage(owlImg, 360, 0, 1020, 574);
             ctx.restore();
           }
           // 3. Eyebrow
