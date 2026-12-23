@@ -679,26 +679,33 @@
       backdrop-filter: blur(10px);
       transition: background 0.18s, transform 0.22s;
     }
-    .cine-bg.is-flat .cine-stage { cursor: default; }
+    .cine-bg.is-flat .cine-stage { cursor: default; padding: 0; }
     .cine-bg.is-flat .cine-book {
-      width: min(500px, 84vw);
-      max-height: 70vh;
+      width: auto; height: auto; aspect-ratio: auto;
       transform: none !important;
+      display: grid; place-items: center;
     }
     .cine-bg.is-flat .cine-spine,
     .cine-bg.is-flat .cine-pages,
     .cine-bg.is-flat .cine-back,
     .cine-bg.is-flat .cine-shadow { display: none; }
     .cine-bg.is-flat .cine-face {
+      position: relative; inset: auto;
       transform: none;
       border-radius: 10px;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: transparent;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.72);
     }
     .cine-bg.is-flat .cine-face::before,
     .cine-bg.is-flat .cine-face::after { display: none; }
     .cine-bg.is-flat .cine-face img {
+      width: auto; height: auto;
+      max-width: min(560px, 86vw);
+      max-height: 66vh;
       object-fit: contain;
-      background: #0d0f14;
+      display: block;
+      background: transparent;
     }
     .cine-close:hover { background: rgba(255, 255, 255, 0.18); transform: rotate(90deg); }
     .cine-wrap {
