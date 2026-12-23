@@ -1070,18 +1070,11 @@
     .cta.ghost:hover { background: var(--ink); color: var(--bg); }
     .cta.copied { background: var(--ok) !important; border-color: var(--ok) !important; color: #ffffff !important; }
 
-    /* === REMEDIATION GUIDE MODAL (OJS ACTION PLAN) === */
+    /* === R2 · SPLIT COMMAND CENTER REMEDIATION MODAL === */
     .rem-bg { z-index: 105; }
-    .rem-modal { width: min(820px, 96vw); }
-    .rem-head {
-      position: relative;
-      padding: 24px 28px 20px;
-      background: var(--surface-2);
-      border-bottom: 1px solid var(--rule);
-      flex-shrink: 0;
-    }
+    .rem-modal { width: min(940px, 96vw); max-height: 90vh; display: flex; flex-direction: column; }
     .rem-close {
-      position: absolute; top: 18px; right: 18px;
+      position: absolute; top: 14px; right: 14px; z-index: 5;
       width: 34px; height: 34px; border-radius: 50%;
       border: 1px solid var(--rule); background: var(--surface); color: var(--ink);
       cursor: pointer; font-size: 14px;
@@ -1089,52 +1082,87 @@
       transition: border-color 0.16s, color 0.16s;
     }
     .rem-close:hover { border-color: var(--accent); color: var(--accent); }
+    .rem-split {
+      position: relative;
+      display: grid; grid-template-columns: 276px minmax(0, 1fr);
+      flex: 1; min-height: 0; overflow: hidden;
+    }
+    .rem-side {
+      background: var(--surface-2);
+      border-right: 1px solid var(--rule);
+      padding: 24px 20px 18px;
+      display: flex; flex-direction: column; gap: 16px;
+      overflow-y: auto; scrollbar-width: none;
+    }
+    .rem-side::-webkit-scrollbar { display: none; }
     .rem-eye {
-      font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em;
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.14em;
       text-transform: uppercase; color: var(--accent); font-weight: 700;
-      padding-right: 44px;
     }
     .rem-title {
-      font-family: var(--serif); font-size: 24px; font-weight: 700;
-      line-height: 1.18; margin-top: 6px; padding-right: 44px;
+      font-family: var(--serif); font-size: 21px; font-weight: 700;
+      line-height: 1.2; margin-top: 6px; color: var(--ink);
     }
     .rem-sub {
-      font-family: var(--mono); font-size: 11px; color: var(--muted);
-      margin-top: 6px;
+      font-family: var(--mono); font-size: 10px; color: var(--muted); margin-top: 4px; line-height: 1.4;
     }
-    .rem-score-row {
-      margin-top: 16px;
-      display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center;
-      padding: 12px 16px; border-radius: 14px;
-      background: var(--surface); border: 1px solid var(--rule);
+    .rem-ring-wrap { display: flex; align-items: center; gap: 14px; }
+    .rem-ring {
+      width: 82px; height: 82px; border-radius: 50%; flex-shrink: 0;
+      display: grid; place-items: center;
+      font-family: var(--mono); font-size: 22px; font-weight: 700;
+      transition: background 0.35s ease;
     }
-    .rem-stat { display: flex; flex-direction: column; gap: 2px; }
-    .rem-stat span {
-      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.12em;
-      text-transform: uppercase; color: var(--muted);
+    .rem-ring-in {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: var(--surface-2); color: var(--ink);
+      display: grid; place-items: center;
     }
-    .rem-stat strong { font-family: var(--mono); font-size: 22px; line-height: 1; }
-    .rem-stat.now strong { color: var(--warn); }
-    .rem-stat.now.bad strong { color: var(--bad); }
-    .rem-stat.pot strong { color: var(--ok); }
-    .rem-meter { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-    .rem-meter-track {
-      position: relative; height: 8px; border-radius: 99px;
-      background: var(--bar-track); overflow: hidden;
+    .rem-stats { font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.55; }
+    .rem-stats strong { color: var(--ink); }
+    .rem-stats strong.ok { color: var(--ok); }
+    .rem-mini-list { display: flex; flex-direction: column; gap: 6px; }
+    .rem-mini {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 11px; border-radius: 10px;
+      border: 1px solid var(--rule); background: var(--surface); color: var(--ink);
+      font-family: var(--mono); font-size: 10.5px; cursor: pointer;
+      transition: border-color 0.16s, color 0.16s, background 0.16s;
     }
-    .rem-meter-now {
-      position: absolute; left: 0; top: 0; bottom: 0;
-      background: var(--ink); border-radius: 99px;
-      transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .rem-meter-gain {
-      position: absolute; top: 0; bottom: 0;
-      background: repeating-linear-gradient(-45deg, var(--ok), var(--ok) 5px, rgba(13, 122, 85, 0.55) 5px, rgba(13, 122, 85, 0.55) 10px);
-      transition: left 0.45s cubic-bezier(0.16, 1, 0.3, 1), width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .rem-meter-cap {
+    .rem-mini:hover { border-color: var(--accent); }
+    .rem-mini.done { border-color: rgba(13, 122, 85, 0.45); color: var(--ok); background: rgba(13, 122, 85, 0.06); }
+    body.dark .rem-mini.done { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.1); }
+    .rem-side-foot {
+      margin-top: auto; padding-top: 8px;
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
       font-family: var(--mono); font-size: 10px; color: var(--muted);
-      text-align: center;
+    }
+    .rem-reset-link {
+      background: none; border: none; padding: 0; cursor: pointer;
+      font-family: var(--mono); font-size: 10px; color: var(--accent);
+      text-decoration: underline; text-underline-offset: 2px;
+    }
+    .rem-main-wrap { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--surface); }
+    .rem-main-wrap .m-body { padding: 20px 22px 18px; }
+    .rem-chk {
+      width: 22px; height: 22px; border-radius: 6px; flex-shrink: 0;
+      border: 1.5px solid var(--muted); background: transparent; color: #ffffff;
+      display: grid; place-items: center; cursor: pointer;
+      font-size: 12px; font-weight: 700; line-height: 1;
+      transition: all 0.16s ease;
+    }
+    .rem-chk:hover { border-color: var(--accent); }
+    .rem-chk.done { background: var(--ok); border-color: var(--ok); }
+    .rem-card.done { opacity: 0.6; }
+    .rem-card.done .rem-card-title h4 { text-decoration: line-through; color: var(--muted); }
+    @media (max-width: 760px) {
+      .rem-modal { width: 100vw; max-width: 100vw; max-height: 92dvh; border-radius: 20px 20px 0 0; border-bottom: none; }
+      .rem-split { grid-template-columns: 1fr; overflow-y: auto; }
+      .rem-side { border-right: none; border-bottom: 1px solid var(--rule); padding: 18px 16px 14px; overflow: visible; gap: 12px; }
+      .rem-title { padding-right: 36px; font-size: 19px; }
+      .rem-mini-list { flex-direction: row; flex-wrap: wrap; }
+      .rem-mini { flex: 1 1 auto; }
+      .rem-main-wrap .m-body { overflow: visible; padding: 14px 16px; }
     }
     .rem-note {
       font-size: 12.5px; line-height: 1.5; color: var(--muted);
@@ -1703,34 +1731,38 @@
     </div>
   </div>
 
-  <!-- Actionable OJS Remediation Guide Modal -->
+  <!-- Actionable OJS Remediation Guide Modal (R2 · Split Command Center) -->
   <div class="modal-bg rem-bg" id="remBg">
     <div class="modal rem-modal" role="dialog" aria-modal="true" aria-labelledby="remTitle">
-      <div class="rem-head">
+      <div class="rem-split">
         <button class="rem-close" id="remClose" type="button" aria-label="Cerrar guía">✕</button>
-        <div class="rem-eye" id="remEye">GUÍA DE REMEDIACIÓN OJS</div>
-        <h2 class="rem-title" id="remTitle">—</h2>
-        <div class="rem-sub" id="remSub">—</div>
-        <div class="rem-score-row">
-          <div class="rem-stat now" id="remNowWrap">
-            <span id="remNowLbl">Actual</span>
-            <strong id="remNowScore">—</strong>
+        <aside class="rem-side">
+          <div>
+            <div class="rem-eye" id="remEye">PLAN DE MEJORA</div>
+            <h2 class="rem-title" id="remTitle">—</h2>
+            <div class="rem-sub" id="remSub">—</div>
           </div>
-          <div class="rem-meter">
-            <div class="rem-meter-track">
-              <div class="rem-meter-now" id="remBarNow"></div>
-              <div class="rem-meter-gain" id="remBarGain"></div>
+          <div class="rem-ring-wrap">
+            <div class="rem-ring" id="remRing">
+              <div class="rem-ring-in" id="remRingVal">—</div>
             </div>
-            <div class="rem-meter-cap" id="remGainCap">—</div>
+            <div class="rem-stats">
+              <div><span id="remNowLbl">Actual</span>: <strong id="remNowScore">—</strong></div>
+              <div><span id="remSimLbl">Simulado</span>: <strong class="ok" id="remSimScore">—</strong></div>
+              <div><span id="remPotLbl">Meta</span>: <strong id="remPotScore">100</strong></div>
+            </div>
           </div>
-          <div class="rem-stat pot">
-            <span id="remPotLbl">Potencial</span>
-            <strong id="remPotScore">100</strong>
+          <div class="rem-mini-list" id="remMiniList"></div>
+          <div class="rem-side-foot">
+            <span id="remSimCount">0/0 pasos</span>
+            <button class="rem-reset-link" id="remResetBtn" type="button">Reiniciar</button>
           </div>
+        </aside>
+        <div class="rem-main-wrap">
+          <div class="m-prog-rail" aria-hidden="true"><i id="remProg"></i></div>
+          <div class="m-body no-sb" id="remBody"></div>
         </div>
       </div>
-      <div class="m-prog-rail" aria-hidden="true"><i id="remProg"></i></div>
-      <div class="m-body no-sb" id="remBody"></div>
       <div class="m-foot">
         <span id="remFootNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);">Ordenado de menor a mayor esfuerzo · Fórmula oficial Colophon (0–100)</span>
         <div class="m-foot-btns">
@@ -2626,7 +2658,7 @@
       const badgeRight = document.getElementById("badgeRight");
       badgeRight.textContent = `${j.score} / 100`;
       badgeRight.className = `r ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
-      const shareUrl = `https://leonel59.github.io/Colophon/#${encodeURIComponent(j.slug)}`;
+      const shareUrl = `https://colofon.me/#${encodeURIComponent(j.slug)}`;
       document.getElementById("shareUrlBox").textContent = shareUrl;
       const bindCopy = (id, text) => {
         const el = document.getElementById(id);
@@ -3073,50 +3105,70 @@
     };
 
     let currentRemJournal = null;
+    const remDoneKeys = new Set();
+    const REM_SHORT = {
+      ssl: "SSL", oai: "OAI-PMH", doi: "DOI", orcid: "ORCID", license: "CC", preservation: "Pres."
+    };
     const remBg = document.getElementById("remBg");
     const closeRemediation = () => remBg.classList.remove("open");
 
-    const openRemediation = (j) => {
+    const drawRemediation = () => {
+      const j = currentRemJournal;
       if (!j) return;
-      currentRemJournal = j;
       const isEn = LANG === "en";
       const plan = getRemediationPlan(j);
+      const simGain = plan.actionable.reduce((acc, it) => acc + (remDoneKeys.has(it.key) ? it.gain : 0), 0);
+      const simScore = Math.min(100, Math.round(j.score + simGain));
+      const deg = Math.round((simScore / 100) * 360);
+
       document.getElementById("remEye").textContent = isEn
-        ? `OJS REMEDIATION GUIDE · ${plan.actionable.length} ACTIONABLE STEP${plan.actionable.length === 1 ? "" : "S"}`
-        : `GUÍA DE REMEDIACIÓN OJS · ${plan.actionable.length} PASO${plan.actionable.length === 1 ? "" : "S"} ACCIONABLE${plan.actionable.length === 1 ? "" : "S"}`;
+        ? `ACTION PLAN · ${plan.actionable.length} STEP${plan.actionable.length === 1 ? "" : "S"}`
+        : `PLAN DE MEJORA · ${plan.actionable.length} PASO${plan.actionable.length === 1 ? "" : "S"}`;
       document.getElementById("remTitle").textContent = j.name;
-      document.getElementById("remSub").textContent = `${j.institution || j.slug} · ISSN ${j.issn || "—"} · ${String(SNAP?.generated_at || "").slice(0, 10)}`;
+      document.getElementById("remSub").textContent = `${j.institution || j.slug} · ISSN ${j.issn || "—"}`;
       document.getElementById("remNowLbl").textContent = isEn ? "Current" : "Actual";
-      document.getElementById("remPotLbl").textContent = isEn ? "Potential" : "Potencial";
+      document.getElementById("remSimLbl").textContent = isEn ? "Simulated" : "Simulado";
+      document.getElementById("remPotLbl").textContent = isEn ? "Goal" : "Meta";
       document.getElementById("remNowScore").textContent = j.score;
+      document.getElementById("remSimScore").textContent = simScore;
       document.getElementById("remPotScore").textContent = plan.potential;
-      document.getElementById("remNowWrap").className = `rem-stat now ${j.score < 65 ? "bad" : ""}`;
-      document.getElementById("remBarNow").style.width = `${Math.max(0, Math.min(100, j.score))}%`;
-      document.getElementById("remBarGain").style.left = `${Math.max(0, Math.min(100, j.score))}%`;
-      document.getElementById("remBarGain").style.width = `${Math.max(0, Math.min(100 - j.score, plan.totalGain))}%`;
-      document.getElementById("remGainCap").textContent = isEn
-        ? `+${plan.totalGain} recoverable pts · sorted lowest to highest effort`
-        : `+${plan.totalGain} pts recuperables · de menor a mayor esfuerzo`;
+      document.getElementById("remRingVal").textContent = simScore;
+      document.getElementById("remRing").style.background = `conic-gradient(var(--ok) ${deg}deg, var(--bar-track) 0deg)`;
+      document.getElementById("remSimCount").textContent = isEn
+        ? `${remDoneKeys.size}/${plan.actionable.length} simulated`
+        : `${remDoneKeys.size}/${plan.actionable.length} pasos simulados`;
+      document.getElementById("remResetBtn").textContent = isEn ? "Reset" : "Reiniciar";
       document.getElementById("remFootNote").textContent = isEn
         ? "Sorted lowest to highest effort · Official Colophon formula (0–100)"
         : "Ordenado de menor a mayor esfuerzo · Fórmula oficial Colophon (0–100)";
       document.getElementById("remBackBtn").textContent = isEn ? "Back to journal" : "Volver a ficha";
       document.getElementById("remCopyBtn").textContent = isEn ? "Copy guide for IT" : "Copiar guía para TI";
 
+      document.getElementById("remMiniList").innerHTML = plan.actionable.map((it) => {
+        const isDone = remDoneKeys.has(it.key);
+        return `<button class="rem-mini ${isDone ? "done" : ""}" data-rem-toggle="${esc(it.key)}" type="button">
+          <span>${isDone ? "✓" : "○"} ${esc(REM_SHORT[it.key] || it.key)}</span><strong>+${it.gain}</strong>
+        </button>`;
+      }).join("");
+
       const renderCard = (it, idx) => {
         const loc = isEn ? it.meta.en : it.meta.es;
+        const isDone = !it.isInfo && remDoneKeys.has(it.key);
         const stTxt = it.isInfo
           ? (isEn ? "PLATFORM" : "PLATAFORMA")
           : it.status === "warn" ? (isEn ? "PARTIAL" : "PARCIAL") : (isEn ? "FAIL" : "FALLA");
         const badgeGain = it.isInfo
           ? `<span class="rem-badge info">0 pts</span>`
           : `<span class="rem-badge gain">+${it.gain} pts</span>`;
+        const leading = it.isInfo
+          ? `<span class="rem-num">!</span>`
+          : `<button class="rem-chk ${isDone ? "done" : ""}" data-rem-toggle="${esc(it.key)}" type="button" aria-label="${isEn ? "Toggle step" : "Marcar paso"}">${isDone ? "✓" : ""}</button>`;
         return `
-          <article class="rem-card ${it.isInfo ? "is-info" : ""}">
+          <article class="rem-card ${it.isInfo ? "is-info" : ""} ${isDone ? "done" : ""}">
             <div class="rem-card-top">
               <div class="rem-card-title">
-                <span class="rem-num">${it.isInfo ? "!" : idx + 1}</span>
-                <h4>${esc(loc.title)}</h4>
+                ${leading}
+                <h4>${it.isInfo ? "" : `${idx + 1}. `}${esc(loc.title)}</h4>
               </div>
               <div class="rem-badges">
                 ${badgeGain}
@@ -3143,11 +3195,34 @@
           </details>`
         : "";
 
-      document.getElementById("remBody").innerHTML = plan.actionable.map(renderCard).join("") + infoBlock;
+      const body = document.getElementById("remBody");
+      const prevTop = body.scrollTop;
+      body.innerHTML = plan.actionable.map(renderCard).join("") + infoBlock;
+      body.scrollTop = prevTop;
+
+      remBg.querySelectorAll("[data-rem-toggle]").forEach((el) => {
+        el.addEventListener("click", () => {
+          const k = el.dataset.remToggle;
+          if (remDoneKeys.has(k)) remDoneKeys.delete(k);
+          else remDoneKeys.add(k);
+          drawRemediation();
+        });
+      });
+    };
+
+    const openRemediation = (j) => {
+      if (!j) return;
+      currentRemJournal = j;
+      remDoneKeys.clear();
       document.getElementById("remBody").scrollTop = 0;
       document.getElementById("remProg").style.width = "0%";
+      drawRemediation();
       remBg.classList.add("open");
     };
+    document.getElementById("remResetBtn").addEventListener("click", () => {
+      remDoneKeys.clear();
+      drawRemediation();
+    });
 
     bindRail("modalBody", "modalProg");
     bindRail("aboutBody", "aboutProg");
