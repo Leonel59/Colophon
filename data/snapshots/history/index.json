@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.1.0",
+  "updated_at": "2026-12-23T22:01:47Z",
+  "snapshots_count": 1,
+  "latest_date": "2026-12-23",
+  "previous_date": null,
+  "delta_average_score": null,
+  "timeline": [
+    {
+      "date": "2026-12-23",
+      "file": "2026-12-23_hn.json",
+      "generated_at": "2026-12-23T20:20:19Z",
+      "journals_audited": 29,
+      "average_score": 80.9
+    }
+  ],
+  "deltas_by_slug": {}
+}

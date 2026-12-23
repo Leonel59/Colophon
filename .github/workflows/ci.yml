@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Tests & Syntax Checks
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check Python syntax
+        run: python -m py_compile pipeline/audit_ojs.py pipeline/scoring.py pipeline/history.py
+
+      - name: Run offline unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Validate inline JavaScript in web/index.html
+        run: |
+          python - <<'EOF'
+          import re, subprocess, tempfile
+          from pathlib import Path
+
+          html = Path("web/index.html").read_text(encoding="utf-8")
+          m = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not m:
+              raise SystemExit("No inline <script> found in web/index.html")
+          with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as tmp:
+              tmp.write(m.group(1))
+              tmp.flush()
+              subprocess.run(["node", "--check", tmp.name], check=True)
+          print("Inline JS syntax: OK")
+          EOF

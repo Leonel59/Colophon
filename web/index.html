@@ -168,9 +168,9 @@
       transition: filter 0.28s ease;
     }
     body.dark .engraving-bg {
-      filter: invert(1) sepia(0.28) brightness(0.84) contrast(1.05);
+      filter: none;
       mix-blend-mode: screen;
-      opacity: 0.25;
+      opacity: 0.34;
       animation-name: inkRevealDark;
     }
     @keyframes inkRevealLight {
@@ -178,8 +178,8 @@
       to   { clip-path: inset(0 0 0% 0); opacity: 0.56; }
     }
     @keyframes inkRevealDark {
-      from { clip-path: inset(0 0 100% 0); opacity: 0.06; }
-      to   { clip-path: inset(0 0 0% 0); opacity: 0.25; }
+      from { clip-path: inset(0 0 100% 0); opacity: 0.08; }
+      to   { clip-path: inset(0 0 0% 0); opacity: 0.34; }
     }
     .paper-grain {
       position: absolute; inset: 0; z-index: 0; pointer-events: none; opacity: 0.34;
@@ -977,8 +977,8 @@
       mask-image: linear-gradient(90deg, transparent 0%, transparent 28%, rgba(0, 0, 0, 0.7) 58%, #000 84%);
     }
     body.dark .fc3-owl {
-      filter: invert(1) sepia(0.28) brightness(0.84) contrast(1.06);
-      mix-blend-mode: screen; opacity: 0.18;
+      filter: none;
+      mix-blend-mode: screen; opacity: 0.24;
     }
     .fc3-top {
       position: relative; z-index: 2;
@@ -1833,6 +1833,7 @@
   <script>
     const SNAPSHOT_URL = "../data/snapshots/journals_hn.json";
     const ARTICLES_URL = "../data/snapshots/articles_hn.json";
+    const HISTORY_URL = "../data/snapshots/history/index.json";
     const PALETTES = [
       "linear-gradient(155deg,#1d2e27,#0c1411)",
       "linear-gradient(155deg,#2a2118,#0f0c09)",
@@ -1956,6 +1957,24 @@
 
     let SNAP = null;
     let ARTICLES = { by_slug: {} };
+    let HISTORY = null;
+
+    const historyDeltaFor = (slug) => HISTORY?.deltas_by_slug?.[slug] || null;
+    const historySummaryNote = (slug) => {
+      const d = historyDeltaFor(slug);
+      if (d && d.delta !== 0) {
+        const sign = d.delta > 0 ? "↑ +" : "↓ ";
+        return LANG === "en"
+          ? `${sign}${d.delta} pts (${d.prev_score} → ${d.score} since ${d.prev_date})`
+          : `${sign}${d.delta} pts (${d.prev_score} → ${d.score} desde ${d.prev_date})`;
+      }
+      if (HISTORY?.latest_date && (HISTORY?.snapshots_count || 0) === 1) {
+        return LANG === "en"
+          ? `Baseline ${HISTORY.latest_date}`
+          : `Línea base ${HISTORY.latest_date}`;
+      }
+      return "";
+    };
     let activeFilter = "all";
     let tablePage = 1;
     const TABLE_PAGE_SIZE = 8;
@@ -2378,9 +2397,10 @@
       document.getElementById("mEye").textContent = `${j.institution} · ISSN ${j.issn || "—"} · ${j.country_code}`;
       currentModalJournal = j;
       document.getElementById("mTitle").textContent = j.name;
+      const hNote = historySummaryNote(j.slug);
       document.getElementById("mSub").textContent = LANG === "en"
-        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)} · ${j.host_type === "independent" ? "Independent OJS Portal" : "Official CAMJOL Source"}`
-        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)} · ${j.host_type === "independent" ? "Portal OJS Independiente" : "Fuente oficial CAMJOL"}`;
+        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${j.host_type === "independent" ? "Independent OJS Portal" : "Official CAMJOL Source"}`
+        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${j.host_type === "independent" ? "Portal OJS Independiente" : "Fuente oficial CAMJOL"}`;
       const rpVal = document.getElementById("rPlatformVal");
       if (rpVal) rpVal.textContent = j.host_type === "independent" ? "Portal Independiente (OJS)" : "CAMJOL (OJS)";
       document.getElementById("mScore").textContent = j.score;
@@ -2651,8 +2671,7 @@
           if (owlImg) {
             ctx.save();
             ctx.globalCompositeOperation = isDark ? "screen" : "multiply";
-            ctx.globalAlpha = isDark ? 0.24 : 0.26;
-            if (isDark) ctx.filter = "invert(1) sepia(0.28) brightness(0.86) contrast(1.08)";
+            ctx.globalAlpha = isDark ? 0.3 : 0.26;
             ctx.drawImage(owlImg, 360, 0, 1020, 574);
             ctx.restore();
           }
@@ -2767,7 +2786,7 @@
         });
         Promise.all([
           j.cover_url ? loadImg(localCov) : Promise.resolve(null),
-          loadImg("../assets/engraving-owl.jpg")
+          loadImg(isDark ? "../assets/engraving-owl-dark.jpg" : "../assets/engraving-owl.jpg")
         ]).then(([covImg, owlImg]) => finishDraw(covImg, owlImg));
       };
 
@@ -3378,6 +3397,10 @@
     function applyTheme(mode) {
       const isDark = mode === "dark";
       document.body.classList.toggle("dark", isDark);
+      const owlSrc = isDark ? "../assets/engraving-owl-dark.jpg" : "../assets/engraving-owl.jpg";
+      document.querySelectorAll(".engraving-bg, .fc3-owl").forEach((img) => {
+        if (img.getAttribute("src") !== owlSrc) img.setAttribute("src", owlSrc);
+      });
       themeBtn.textContent = isDark ? tr().light : tr().dark;
       try { localStorage.setItem("colophon_theme", mode); } catch {}
     }
@@ -3389,14 +3412,16 @@
       applyTheme(document.body.classList.contains("dark") ? "light" : "dark");
     });
 
-    // Load BOTH real snapshots in parallel
+    // Load real snapshots (journals, articles, optional historical index) in parallel
     Promise.all([
       fetch(SNAPSHOT_URL).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }),
-      fetch(ARTICLES_URL).then((r) => r.ok ? r.json() : { by_slug: {} }).catch(() => ({ by_slug: {} }))
+      fetch(ARTICLES_URL).then((r) => r.ok ? r.json() : { by_slug: {} }).catch(() => ({ by_slug: {} })),
+      fetch(HISTORY_URL).then((r) => r.ok ? r.json() : null).catch(() => null)
     ])
-      .then(([snap, arts]) => {
+      .then(([snap, arts, hist]) => {
         SNAP = snap;
         ARTICLES = arts || { by_slug: {} };
+        HISTORY = hist || null;
         applyStaticI18n();
         render();
         // Auto-open journal modal when visiting a shareable link (#PDAC, #CEIBA, etc.)

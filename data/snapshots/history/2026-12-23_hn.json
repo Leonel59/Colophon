@@ -1,0 +1,1527 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "region": "Honduras (CAMJOL + Portales Independientes)",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "summary": {
+    "journals_audited": 29,
+    "average_score": 80.9,
+    "ssl_ok": 29,
+    "oai_ok": 28,
+    "doi_ok": 24,
+    "orcid_ok": 15,
+    "license_ok": 13,
+    "preservation_ok": 16,
+    "camjol_count": 25,
+    "independent_count": 4
+  },
+  "journals": [
+    {
+      "slug": "CEIBA",
+      "name": "Ceiba",
+      "repository_name_oai": "Ceiba",
+      "institution": "Escuela Agrícola Panamericana Zamorano",
+      "country_code": "HN",
+      "issn": "0008-8692",
+      "url": "https://camjol.info/index.php/CEIBA",
+      "oai_url": "https://camjol.info/index.php/CEIBA/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2019-01-28T14:52:42Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/ceiba.v56i1.16283",
+          "10.5377/ceiba.v56i1.16352",
+          "10.5377/ceiba.v56i1.16354",
+          "10.5377/ceiba.v56i1.16361",
+          "10.5377/ceiba.v56i1.16367"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC 4.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 4,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/13/homepageImage_es.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "PDAC",
+      "name": "Población y Desarrollo - Argonautas y Caminantes",
+      "repository_name_oai": "Población y Desarrollo - Argonautas y Caminantes",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "1996-2025",
+      "url": "https://camjol.info/index.php/PDAC",
+      "oai_url": "https://camjol.info/index.php/PDAC/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2011-06-17T07:36:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 43,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/pdac.v19i1.17045",
+          "10.5377/pdac.v19i1.17052",
+          "10.5377/pdac.v19i1.17053",
+          "10.5377/pdac.v19i1.17054",
+          "10.5377/pdac.v19i1.17055"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [
+          "LOCKSS"
+        ],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/14/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RU",
+      "name": "Revista de la Universidad",
+      "repository_name_oai": "Revista de la Universidad",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "1979-1990",
+      "url": "https://camjol.info/index.php/RU",
+      "oai_url": "https://camjol.info/index.php/RU/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/ru.v2i2.14575",
+          "10.5377/ru.v2i2.14576",
+          "10.5377/ru.v2i2.14579",
+          "10.5377/ru.v2i2.14580",
+          "10.5377/ru.v2i2.14581"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 4,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/70/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ReLaPaC",
+      "name": "Revista Latinoamericana Estudios de la Paz y el Conflicto",
+      "repository_name_oai": "Revista Latinoamericana Estudios de la Paz y el Conflicto",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2016-2026",
+      "url": "https://camjol.info/index.php/ReLaPaC",
+      "oai_url": "https://camjol.info/index.php/ReLaPaC/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2020-12-15T17:25:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rlpc.v4i7.14385",
+          "10.5377/rlpc.v4i8.15241",
+          "10.5377/rlpc.v4i8.15561",
+          "10.5377/rlpc.v4i8.15858",
+          "10.5377/rlpc.v5i9.16122"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY 4.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/76/homepageImage_es.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "CE",
+      "name": "Ciencias Espaciales",
+      "repository_name_oai": "Ciencias Espaciales",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2225-5249",
+      "url": "https://camjol.info/index.php/CE",
+      "oai_url": "https://camjol.info/index.php/CE/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2013-05-11T09:04:47Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 46,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/ce.v13i1.11760",
+          "10.5377/ce.v13i1.11768",
+          "10.5377/ce.v13i1.11770",
+          "10.5377/ce.v14i1.15605",
+          "10.5377/ce.v14i1.15606"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 2,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/27/homepageImage_es.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "EyA",
+      "name": "Economía y Administración (E&A)",
+      "repository_name_oai": "Economía y Administración (E&A)",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2219-6722",
+      "url": "https://camjol.info/index.php/EyA",
+      "oai_url": "https://camjol.info/index.php/EyA/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2017-06-16T14:33:07Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/eya.v14i1.16729",
+          "10.5377/eya.v14i1.16730",
+          "10.5377/eya.v14i1.16732",
+          "10.5377/eya.v14i1.16733",
+          "10.5377/eya.v14i1.16735"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 1,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 2,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/44/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RHP",
+      "name": "Honduras Pediátrica",
+      "repository_name_oai": "Honduras Pediátrica",
+      "institution": "Asociación Pediátrica Hondureña",
+      "country_code": "HN",
+      "issn": "0018-4535",
+      "url": "https://camjol.info/index.php/RHP",
+      "oai_url": "https://camjol.info/index.php/RHP/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2021-12-29T22:01:00Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 42,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/hp.v35i1.15218",
+          "10.5377/hp.v35i1.15546",
+          "10.5377/hp.v35i1.15556",
+          "10.5377/hp.v35i1.15557",
+          "10.5377/hp.v35i1.15558"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/88/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "PARADIGMA",
+      "name": "Paradigma: Revista de Investigación Educativa",
+      "repository_name_oai": "Paradigma: Revista de Investigación Educativa",
+      "institution": "Universidad Pedagógica Nacional Francisco Morazán (UPNFM)",
+      "country_code": "HN",
+      "issn": "1817-4221",
+      "url": "https://camjol.info/index.php/PARADIGMA",
+      "oai_url": "https://camjol.info/index.php/PARADIGMA/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2014-05-19T08:35:05Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/paradigma.v30i49.16297",
+          "10.5377/paradigma.v30i49.16298",
+          "10.5377/paradigma.v30i49.16306",
+          "10.5377/paradigma.v30i49.16307",
+          "10.5377/paradigma.v30i49.16308"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/36/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RCFH",
+      "name": "Revista de Ciencias Forenses de Honduras",
+      "repository_name_oai": "Revista de Ciencias Forenses de Honduras",
+      "institution": "Honduras (CAMJOL)",
+      "country_code": "HN",
+      "issn": "2013-1067",
+      "url": "https://camjol.info/index.php/RCFH",
+      "oai_url": "https://camjol.info/index.php/RCFH/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2019-12-20T17:52:17Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rcfh.v8i1.14961",
+          "10.5377/rcfh.v8i1.14963",
+          "10.5377/rcfh.v8i1.14965",
+          "10.5377/rcfh.v8i1.14966",
+          "10.5377/rcfh.v8i1.14969"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/71/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RC",
+      "name": "Revista Comizahual",
+      "repository_name_oai": "Revista Comizahual",
+      "institution": "Secretaría de Educación de Honduras",
+      "country_code": "HN",
+      "issn": "1822-1823",
+      "url": "https://camjol.info/index.php/RC",
+      "oai_url": "https://camjol.info/index.php/RC/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 22,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rc.v1i1.20853",
+          "10.5377/rc.v1i1.20855",
+          "10.5377/rc.v1i1.20856",
+          "10.5377/rc.v1i1.20857",
+          "10.5377/rc.v1i1.20858"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/104/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "SALUS",
+      "name": "Salus et Vita",
+      "repository_name_oai": "Salus et Vita",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5103",
+      "url": "https://revistas.unicah.edu/index.php/salus-et-vita",
+      "oai_url": "https://revistas.unicah.edu/index.php/salus-et-vita/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-15"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2026-02-05T15:26:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.63975/sev.4",
+          "10.63975/sev.5",
+          "10.63975/sev.6",
+          "10.63975/sev.7",
+          "10.63975/sev.8"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unicah.edu/public/journals/1/cover_issue_9_es.jpg"
+    },
+    {
+      "slug": "SAPIENTIA",
+      "name": "Sapientia Postgraduate",
+      "repository_name_oai": "Sapientia Postgraduate",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5111",
+      "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate",
+      "oai_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-15"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2025-09-09T14:48:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 21,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.63975/sp.10",
+          "10.63975/sp.11",
+          "10.63975/sp.12",
+          "10.63975/sp.13",
+          "10.63975/sp.14"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 2,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unicah.edu/public/journals/2/cover_issue_8_es.jpg"
+    },
+    {
+      "slug": "LRD",
+      "name": "La Revista de Derecho",
+      "repository_name_oai": "La Revista de Derecho",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2015-2026",
+      "url": "https://camjol.info/index.php/LRD",
+      "oai_url": "https://camjol.info/index.php/LRD/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2016-05-20T11:44:25Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/lrd.v44i1.17141",
+          "10.5377/lrd.v44i1.17142",
+          "10.5377/lrd.v44i1.17143",
+          "10.5377/lrd.v44i1.17144",
+          "10.5377/lrd.v44i1.17145"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 0,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/34/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "PC",
+      "name": "Portal de la Ciencia",
+      "repository_name_oai": "Portal de la Ciencia",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2223-3059",
+      "url": "https://camjol.info/index.php/PC",
+      "oai_url": "https://camjol.info/index.php/PC/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2015-02-22T04:15:23Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 40,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/pc.v1i17.16067",
+          "10.5377/pc.v1i17.16075",
+          "10.5377/pc.v1i17.16076",
+          "10.5377/pc.v1i17.16077",
+          "10.5377/pc.v1i17.16078"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/41/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RCEUCS",
+      "name": "Revista Científica de la Escuela Universitaria de las Ciencias de la Salud",
+      "repository_name_oai": "Revista Científica de la Escuela Universitaria de las Ciencias de la Salud",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2409-9759",
+      "url": "https://camjol.info/index.php/RCEUCS",
+      "oai_url": "https://camjol.info/index.php/RCEUCS/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "bad",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2016-10-10T14:35:56Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rceucs.v8i2.16071",
+          "10.5377/rceucs.v8i2.16084",
+          "10.5377/rceucs.v8i2.16085",
+          "10.5377/rceucs.v8i2.16098",
+          "10.5377/rceucs.v8i2.16099"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 2,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/51/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "fisica",
+      "name": "Revista de la Escuela de Física",
+      "repository_name_oai": "Revista de la Escuela de Física",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2412-2564",
+      "url": "https://camjol.info/index.php/fisica",
+      "oai_url": "https://camjol.info/index.php/fisica/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2019-10-10T17:15:03Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 15,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/ref.v11i1.16743",
+          "10.5377/ref.v11i1.16744",
+          "10.5377/ref.v11i1.16821",
+          "10.5377/ref.v11i1.16822",
+          "10.5377/ref.v11i1.16823"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 0,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 0
+      },
+      "cover_url": "https://camjol.info/public/journals/65/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RPDD",
+      "name": "Revista Perspectivas del Desarrollo",
+      "repository_name_oai": "Revista Perspectivas del Desarrollo",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2414-8911",
+      "url": "https://camjol.info/index.php/RPDD",
+      "oai_url": "https://camjol.info/index.php/RPDD/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2016-02-23T02:27:11Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 30,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rpdd.v6i1.12417",
+          "10.5377/rpdd.v6i1.12419",
+          "10.5377/rpdd.v6i1.12420",
+          "10.5377/rpdd.v6i1.12430",
+          "10.5377/rpdd.v6i1.12431"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 1
+      },
+      "cover_url": "https://camjol.info/public/journals/35/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "UNAHSOCIEDAD",
+      "name": "Revista UNAH Sociedad",
+      "repository_name_oai": "Revista UNAH Sociedad",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2015-2025",
+      "url": "https://camjol.info/index.php/UNAHSOCIEDAD",
+      "oai_url": "https://camjol.info/index.php/UNAHSOCIEDAD/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2020-12-17T01:36:50Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 40,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rus.v5iviii.17152",
+          "10.5377/rus.v5iviii.17159",
+          "10.5377/rus.v5iviii.17184",
+          "10.5377/rus.v5iviii.17185",
+          "10.5377/rus.v5iviii.17186"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/78/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "TATASCAN",
+      "name": "TATASCÁN",
+      "repository_name_oai": "TATASCÁN",
+      "institution": "UNACIFOR Honduras",
+      "country_code": "HN",
+      "issn": "2219-1143",
+      "url": "https://camjol.info/index.php/TATASCAN",
+      "oai_url": "https://camjol.info/index.php/TATASCAN/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-04-28T22:01:01Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 41,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/tatascan.v31i1.15934",
+          "10.5377/tatascan.v31i1.15935",
+          "10.5377/tatascan.v31i1.15936",
+          "10.5377/tatascan.v31i1.15937",
+          "10.5377/tatascan.v31i1.15938"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/89/homepageImage_es.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "UMH-S",
+      "name": "UMH - Sapientiae",
+      "repository_name_oai": "UMH - Sapientiae",
+      "institution": "Universidad Metropolitana de Honduras (UMH)",
+      "country_code": "HN",
+      "issn": "2709-9903",
+      "url": "https://camjol.info/index.php/UMH-S",
+      "oai_url": "https://camjol.info/index.php/UMH-S/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2022-02-28T21:52:09Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 27,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/umhs.v4i1.17205",
+          "10.5377/umhs.v4i1.17206",
+          "10.5377/umhs.v4i1.17207",
+          "10.5377/umhs.v4i1.17208",
+          "10.5377/umhs.v4i1.17209"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 5,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/80/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RCT",
+      "name": "Revista Ciencia y Tecnología",
+      "repository_name_oai": "Revista Ciencia y Tecnología",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "1995-9613",
+      "url": "https://camjol.info/index.php/RCT",
+      "oai_url": "https://camjol.info/index.php/RCT/oai",
+      "http_status": 200,
+      "score": 78,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2011-08-05T05:25:50Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 2,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rct.v0i6.510",
+          "10.5377/rct.v0i6.511",
+          "10.5377/rct.v0i6.512",
+          "10.5377/rct.v0i6.513",
+          "10.5377/rct.v0i6.514"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 0,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/25/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RMH",
+      "name": "Revista Médica Hondureña",
+      "repository_name_oai": "Revista Médica Hondureña",
+      "institution": "Colegio Médico de Honduras",
+      "country_code": "HN",
+      "issn": "0375-1112",
+      "url": "https://camjol.info/index.php/RMH",
+      "oai_url": "https://camjol.info/index.php/RMH/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2021-07-05T20:10:53Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rmh.v88i2.11486",
+          "10.5377/rmh.v88i2.11487",
+          "10.5377/rmh.v88i2.11488",
+          "10.5377/rmh.v88i2.11489",
+          "10.5377/rmh.v88i2.11490"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/83/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "TEKNE",
+      "name": "TEKNÉ: Revista de Ciencias Sociales y Humanidades",
+      "repository_name_oai": "TEKNÉ Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Tecnológica Centroamericana (UNITEC)",
+      "country_code": "HN",
+      "issn": "2959-6629",
+      "url": "https://revistas.unitec.edu/index.php/tekne",
+      "oai_url": "https://revistas.unitec.edu/index.php/tekne/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 33,
+          "expires_at": "2027-01-26"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2024-08-20T17:48:16Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.69845/tekn.v2i1.341",
+          "10.69845/tekn.v2i1.342",
+          "10.69845/tekn.v2i1.343",
+          "10.69845/tekn.v2i1.344",
+          "10.69845/tekn.v2i1.345"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unitec.edu/public/journals/2/cover_issue_42_es_ES.png"
+    },
+    {
+      "slug": "INNOVARE",
+      "name": "Innovare: Revista de ciencia y tecnología",
+      "repository_name_oai": "Innovare: Revista de ciencia y tecnología",
+      "institution": "UNITEC Honduras",
+      "country_code": "HN",
+      "issn": "2310-290X",
+      "url": "https://camjol.info/index.php/INNOVARE",
+      "oai_url": "https://camjol.info/index.php/INNOVARE/oai",
+      "http_status": 200,
+      "score": 68,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2015-12-22T09:54:07Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/innovare.v12i1.15951",
+          "10.5377/innovare.v12i1.15952",
+          "10.5377/innovare.v12i1.15954",
+          "10.5377/innovare.v12i1.15955",
+          "10.5377/innovare.v12i1.15956"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 0,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/45/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "rl",
+      "name": "Laurel: seguridad y sociedad",
+      "repository_name_oai": "Laurel: seguridad y sociedad",
+      "institution": "Universidad Nacional de la Policía de Honduras (UNPH)",
+      "country_code": "HN",
+      "issn": "3136-6473",
+      "url": "https://camjol.info/index.php/rl",
+      "oai_url": "https://camjol.info/index.php/rl/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 11,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.5377/rl.v1i1.24079",
+          "10.5377/rl.v1i1.24081",
+          "10.5377/rl.v1i1.24277",
+          "10.5377/rl.v1i1.24278",
+          "10.5377/rl.v1i1.24283"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_tested": 5,
+        "orcids_crossref_hits": 0,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/116/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RVI",
+      "name": "Revista Científica Vanguardia Interdisciplinaria Educativa",
+      "repository_name_oai": "Revista Científica Vanguardia Interdisciplinaria Educativa",
+      "institution": "PlusIDSA (Honduras)",
+      "country_code": "HN",
+      "issn": "3107-2429",
+      "url": "https://revain.plusidsa.com/index.php/RVI",
+      "oai_url": "https://revain.plusidsa.com/index.php/RVI/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 19,
+          "expires_at": "2027-01-12"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2025-09-17T02:59:20Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 31,
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 0,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revain.plusidsa.com/public/journals/1/cover_issue_3_es.jpg"
+    },
+    {
+      "slug": "PEDIATRICA",
+      "name": "Acta Pediátrica Hondureña",
+      "repository_name_oai": "Acta Pediátrica Hondureña",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2410-1400",
+      "url": "https://camjol.info/index.php/PEDIATRICA",
+      "oai_url": "https://camjol.info/index.php/PEDIATRICA/oai",
+      "http_status": 200,
+      "score": 52,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "bad",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2019-01-28T14:42:17Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 0,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "cover_url": "https://camjol.info/public/journals/46/homepageImage_es.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "rcs",
+      "name": "Revista de Ciencias Sociales",
+      "repository_name_oai": "Revista de Ciencias Sociales",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "1982-1989",
+      "url": "https://camjol.info/index.php/rcs",
+      "oai_url": "https://camjol.info/index.php/rcs/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ],
+        "orcids_crossref_tested": 0,
+        "orcids_crossref_hits": 0,
+        "orcids_article_html_tested": 0,
+        "orcids_article_html_hits": 0
+      },
+      "cover_url": "https://camjol.info/public/journals/109/homepageImage_es_ES.png",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "UNAHINNOV",
+      "name": "Revista UNAH INNOV@",
+      "repository_name_oai": "Revista UNAH INNOV@",
+      "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+      "country_code": "HN",
+      "issn": "2020-2023",
+      "url": "https://camjol.info/index.php/UNAHINNOV",
+      "oai_url": "https://camjol.info/index.php/UNAHINNOV/oai",
+      "http_status": 200,
+      "score": 35,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": [],
+        "orcids_crossref_tested": 0,
+        "orcids_crossref_hits": 0,
+        "orcids_article_html_tested": 3,
+        "orcids_article_html_hits": 0
+      },
+      "cover_url": "https://camjol.info/public/journals/48/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
+    }
+  ]
+}

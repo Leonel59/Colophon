@@ -8,6 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline import audit_ojs as ao  # noqa: E402
+from pipeline import history  # noqa: E402
 from pipeline import scoring  # noqa: E402
 
 
@@ -289,6 +290,43 @@ class TestSecurityHardening(unittest.TestCase):
         dtd_xml = '<?xml version="1.0"?><!DOCTYPE foo [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><OAI-PMH/>'
         self.assertEqual(ao.parse_oai_identify(dtd_xml), {"valid": False, "error": "unsafe_xml_dtd"})
         self.assertEqual(ao.parse_oai_sample_records(dtd_xml)["records"], 0)
+
+
+class TestHistory(unittest.TestCase):
+    def test_single_snapshot_baseline_has_no_deltas(self) -> None:
+        snap = {
+            "generated_at": "2026-12-23T20:20:19Z",
+            "summary": {"journals_audited": 1, "average_score": 90.0},
+            "journals": [{"slug": "SALUS", "score": 90, "checks": {"ssl": "ok", "preservation": "bad"}}],
+        }
+        idx = history.compute_history_index([("2026-12-23_hn.json", snap)])
+        self.assertEqual(idx["snapshots_count"], 1)
+        self.assertEqual(idx["latest_date"], "2026-12-23")
+        self.assertIsNone(idx["previous_date"])
+        self.assertEqual(idx["deltas_by_slug"], {})
+
+    def test_two_snapshots_compute_deltas_and_improved_checks(self) -> None:
+        s1 = {
+            "generated_at": "2026-12-23T20:20:19Z",
+            "summary": {"journals_audited": 1, "average_score": 90.0},
+            "journals": [{"slug": "SALUS", "score": 90, "checks": {"ssl": "ok", "preservation": "bad"}}],
+        }
+        s2 = {
+            "generated_at": "2027-01-23T20:20:19Z",
+            "summary": {"journals_audited": 1, "average_score": 100.0},
+            "journals": [{"slug": "SALUS", "score": 100, "checks": {"ssl": "ok", "preservation": "ok"}}],
+        }
+        idx = history.compute_history_index([("2026-12-23_hn.json", s1), ("2027-01-23_hn.json", s2)])
+        self.assertEqual(idx["snapshots_count"], 2)
+        self.assertEqual(idx["previous_date"], "2026-12-23")
+        self.assertEqual(idx["latest_date"], "2027-01-23")
+        self.assertEqual(idx["delta_average_score"], 10.0)
+        salus = idx["deltas_by_slug"]["SALUS"]
+        self.assertEqual(salus["prev_score"], 90)
+        self.assertEqual(salus["score"], 100)
+        self.assertEqual(salus["delta"], 10)
+        self.assertEqual(salus["improved_checks"], ["preservation"])
+        self.assertEqual(salus["regressed_checks"], [])
 
 
 if __name__ == "__main__":
