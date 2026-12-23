@@ -915,25 +915,33 @@
     }
     .mini-btn.copied { background: var(--ok) !important; color: #0b1210 !important; border-color: var(--ok) !important; font-weight: 700; }
 
-    /* FC3 · Shareable 16:9 Card (Light / Dark follows system theme!) */
+    /* P1 · Ambient Aura + Book 3D + Open Air Ghost Share Card */
     .fc3-card {
       position: relative; width: 100%; aspect-ratio: 16 / 9;
-      border-radius: 16px; overflow: hidden; padding: 28px 34px;
+      border-radius: 16px; overflow: hidden; padding: 30px 36px;
       background: var(--bg); color: var(--ink);
       border: 1px solid var(--rule);
       display: flex; flex-direction: column; justify-content: space-between;
-      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 22px 52px rgba(0, 0, 0, 0.24);
       isolation: isolate;
     }
     body.dark .fc3-card {
-      background: linear-gradient(135deg, #101319 0%, #191d26 60%, #120f0c 100%);
+      background: #101319;
       border-color: rgba(255, 255, 255, 0.14);
+    }
+    .fc3-aura {
+      position: absolute; inset: -14%; width: 128%; height: 128%;
+      object-fit: cover; z-index: 0; pointer-events: none;
+      filter: blur(48px) saturate(135%) brightness(1.04); opacity: 0.26;
+    }
+    body.dark .fc3-aura {
+      filter: blur(48px) saturate(165%) brightness(0.4); opacity: 0.92;
     }
     .fc3-owl {
       position: absolute; right: 0; bottom: 0; width: 64%; height: 100%;
       object-fit: cover; object-position: right bottom;
-      pointer-events: none; z-index: 0;
-      mix-blend-mode: multiply; opacity: 0.24;
+      pointer-events: none; z-index: 1;
+      mix-blend-mode: multiply; opacity: 0.22;
       -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 28%, rgba(0, 0, 0, 0.7) 58%, #000 84%);
       mask-image: linear-gradient(90deg, transparent 0%, transparent 28%, rgba(0, 0, 0, 0.7) 58%, #000 84%);
     }
@@ -948,13 +956,24 @@
     }
     .fc3-mid {
       position: relative; z-index: 2;
-      display: flex; align-items: center; gap: 24px;
+      display: flex; align-items: center; gap: 28px;
     }
     .fc3-cov {
-      width: 112px; aspect-ratio: 3 / 4; border-radius: 8px; object-fit: cover;
-      flex-shrink: 0; box-shadow: 0 18px 38px rgba(0, 0, 0, 0.36);
-      border: 1px solid var(--rule);
+      width: 132px; aspect-ratio: 3 / 4; border-radius: 3px 10px 10px 3px; object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: -10px 20px 44px rgba(0, 0, 0, 0.48), -4px 0 0 #d8d0c0;
     }
+    .fc3-bottom {
+      position: relative; z-index: 2;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    }
+    .fc3-ghost-row {
+      display: flex; gap: 14px; flex-wrap: wrap;
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase;
+    }
+    .fc3-ghost-row span { padding-bottom: 3px; border-bottom: 2px solid var(--ok); color: var(--ink); }
+    .fc3-ghost-row span.warn { border-bottom-color: var(--warn); }
+    .fc3-ghost-row span.bad { border-bottom-color: var(--bad); }
     .fc3-title {
       font-family: var(--serif); font-size: clamp(20px, 2.6vw, 30px);
       font-weight: 700; line-height: 1.12; color: var(--ink);
@@ -1294,6 +1313,7 @@
 
         <div class="pane" id="pane-compartir">
           <div class="fc3-card" id="fc3Card">
+            <img class="fc3-aura" id="fc3Aura" alt="" aria-hidden="true" />
             <img class="fc3-owl" src="../assets/engraving-owl.jpg" alt="" aria-hidden="true" />
             <div class="fc3-top" id="fc3Top">COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS</div>
             <div class="fc3-mid">
@@ -1304,7 +1324,10 @@
                 <span class="fc3-score" id="fc3Score">—</span>
               </div>
             </div>
-            <div class="fc3-foot" id="fc3Foot">Colophon · 2026-12-23</div>
+            <div class="fc3-bottom">
+              <div class="fc3-ghost-row" id="fc3Checks"></div>
+              <div class="fc3-foot" id="fc3Foot">Colophon · 2026-12-23</div>
+            </div>
           </div>
 
           <div class="share-tools">
@@ -2057,18 +2080,36 @@
       `;
       document.getElementById("auditBtnFoot").addEventListener("click", () => switchTab("tecnica"));
 
-      // FC3 · Shareable 16:9 Card + Badge + Shareable #SLUG link
+      // P1 · Ambient Aura + Book 3D + Open Air Ghost Shareable Card
       const snapDate = String(SNAP.generated_at || "").slice(0, 10);
       const okCount = Object.values(j.checks || {}).filter((v) => v === "ok").length;
+      const localCov = `../assets/covers/${encodeURIComponent(j.slug)}.webp`;
       const fc3Cov = document.getElementById("fc3Cov");
-      if (j.cover_url) { fc3Cov.src = j.cover_url; fc3Cov.style.display = "block"; }
-      else { fc3Cov.style.display = "none"; }
+      const fc3Aura = document.getElementById("fc3Aura");
+      if (j.cover_url) {
+        fc3Cov.src = localCov; fc3Cov.style.display = "block";
+        fc3Aura.src = localCov; fc3Aura.style.display = "block";
+      } else {
+        fc3Cov.style.display = "none"; fc3Aura.style.display = "none";
+      }
       document.getElementById("fc3Title").textContent = j.name;
       document.getElementById("fc3Meta").textContent = `${j.institution || j.slug} · ${j.issn ? `ISSN ${j.issn}` : j.slug} · ${okCount}/6 ${isEn ? "checks OK" : "criterios OK"}`;
       const fc3Score = document.getElementById("fc3Score");
       fc3Score.textContent = `${j.score} / 100 · ${j.grade.toUpperCase()}`;
       fc3Score.className = `fc3-score ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
       document.getElementById("fc3Foot").textContent = `Colophon · ${snapDate}`;
+
+      const p1Pres = (ev.preservation_signals || [])[0] || "PRES";
+      const p1Checks = [
+        { txt: `SSL · ${j.checks.ssl === "ok" ? "OK" : j.checks.ssl === "warn" ? tr().short_warn : tr().short_bad}`, st: j.checks.ssl },
+        { txt: `OAI · ${j.checks.oai === "ok" ? "OK" : j.checks.oai === "warn" ? tr().short_warn : tr().short_bad}`, st: j.checks.oai },
+        { txt: `DOI · ${ev.dois_resolved_crossref ?? 0}/${ev.dois_tested ?? 0}`, st: j.checks.doi },
+        { txt: `ORCID · ${ev.orcids_crossref_hits ?? 0}/${ev.orcids_crossref_tested ?? 0}`, st: j.checks.orcid },
+        { txt: `CC · ${j.checks.license === "ok" ? "OK" : j.checks.license === "warn" ? tr().short_warn : tr().short_bad}`, st: j.checks.license },
+        { txt: `${p1Pres} · ${j.checks.preservation === "ok" ? "OK" : tr().short_bad}`, st: j.checks.preservation }
+      ];
+      document.getElementById("fc3Checks").innerHTML = p1Checks
+        .map((c) => `<span class="${c.st === "ok" ? "" : c.st}">${esc(c.txt)}</span>`).join("");
 
       const badgeRight = document.getElementById("badgeRight");
       badgeRight.textContent = `${j.score} / 100`;
@@ -2094,28 +2135,54 @@
         const ctx = cv.getContext("2d");
         const bg = isDark ? "#101319" : "#f4f2ec";
         const fg = isDark ? "#f2ede2" : "#0f1012";
-        const mut = isDark ? "#9a9589" : "#5a574f";
+        const mut = isDark ? "rgba(242,237,226,0.72)" : "#5a574f";
         const acc = isDark ? "#e8983e" : "#a65712";
-        const pillBg = j.score >= 85 ? (isDark ? "#34d399" : "#0d7a55") : j.score >= 65 ? (isDark ? "#fbbf24" : "#b45309") : (isDark ? "#f87171" : "#b91c1c");
+        const okCol = isDark ? "#34d399" : "#0d7a55";
+        const warnCol = isDark ? "#fbbf24" : "#b45309";
+        const badCol = isDark ? "#f87171" : "#b91c1c";
+        const stCol = (s) => s === "ok" ? okCol : s === "warn" ? warnCol : badCol;
+        const pillBg = stCol(j.score >= 85 ? "ok" : j.score >= 65 ? "warn" : "bad");
         const pillFg = isDark ? "#08120e" : "#ffffff";
 
         ctx.fillStyle = bg; ctx.fillRect(0, 0, 1280, 720);
-        const finishDraw = (covImg) => {
-          ctx.fillStyle = acc;
-          ctx.font = "700 18px ui-monospace, Menlo, Consolas, monospace";
-          ctx.fillText(isEn ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS" : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS", 74, 88);
 
+        const finishDraw = (covImg, owlImg) => {
+          // 1. Ambient blurred cover aura (same-origin local WebP!)
           if (covImg) {
             ctx.save();
-            ctx.shadowColor = "rgba(0,0,0,0.34)"; ctx.shadowBlur = 32; ctx.shadowOffsetY = 14;
-            ctx.beginPath(); ctx.roundRect(74, 210, 210, 280, 12); ctx.fillStyle = bg; ctx.fill();
-            ctx.restore();
-            ctx.save();
-            ctx.beginPath(); ctx.roundRect(74, 210, 210, 280, 12); ctx.clip();
-            ctx.drawImage(covImg, 74, 210, 210, 280);
+            ctx.filter = isDark ? "blur(56px) saturate(165%) brightness(0.42)" : "blur(60px) saturate(130%) brightness(1.06)";
+            ctx.globalAlpha = isDark ? 0.92 : 0.28;
+            ctx.drawImage(covImg, -120, -120, 1520, 960);
             ctx.restore();
           }
-          const tx = covImg ? 324 : 74;
+          // 2. Owl watermark on the right
+          if (owlImg) {
+            ctx.save();
+            ctx.globalAlpha = isDark ? 0.17 : 0.2;
+            if (isDark) ctx.filter = "invert(1) sepia(0.28)";
+            ctx.drawImage(owlImg, 440, 40, 940, 529);
+            ctx.restore();
+          }
+          // 3. Eyebrow
+          ctx.fillStyle = acc;
+          ctx.font = "700 17px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(isEn ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS" : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS", 74, 82);
+
+          // 4. Physical 3D-spine cover
+          if (covImg) {
+            ctx.save();
+            ctx.shadowColor = "rgba(0,0,0,0.48)"; ctx.shadowBlur = 40; ctx.shadowOffsetX = -8; ctx.shadowOffsetY = 18;
+            ctx.fillStyle = "#d8d0c0";
+            ctx.beginPath(); ctx.roundRect(68, 200, 14, 292, [6, 0, 0, 6]); ctx.fill();
+            ctx.restore();
+            ctx.save();
+            ctx.beginPath(); ctx.roundRect(74, 200, 218, 292, [4, 12, 12, 4]); ctx.clip();
+            ctx.drawImage(covImg, 74, 200, 218, 292);
+            ctx.restore();
+          }
+
+          // 5. Title + meta + score pill
+          const tx = covImg ? 336 : 74;
           ctx.fillStyle = fg;
           ctx.font = "700 44px Georgia, serif";
           const words = j.name.split(" ");
@@ -2129,20 +2196,33 @@
           if (line) ctx.fillText(line, tx, y);
 
           ctx.fillStyle = mut;
-          ctx.font = "500 20px ui-monospace, Menlo, Consolas, monospace";
-          ctx.fillText(`${j.institution || j.slug} · ${j.issn ? "ISSN " + j.issn : j.slug} · ${okCount}/6 ${isEn ? "checks OK" : "criterios OK"}`, tx, y + 48);
+          ctx.font = "500 19px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(`${j.institution || j.slug} · ${j.issn ? "ISSN " + j.issn : j.slug} · ${okCount}/6 ${isEn ? "checks OK" : "criterios OK"}`, tx, y + 46);
 
           const pTxt = `${j.score} / 100 · ${j.grade.toUpperCase()}`;
-          ctx.font = "700 22px ui-monospace, Menlo, Consolas, monospace";
+          ctx.font = "700 21px ui-monospace, Menlo, Consolas, monospace";
           const pw = ctx.measureText(pTxt).width + 44;
           ctx.fillStyle = pillBg;
-          ctx.beginPath(); ctx.roundRect(tx, y + 74, pw, 48, 24); ctx.fill();
+          ctx.beginPath(); ctx.roundRect(tx, y + 70, pw, 46, 23); ctx.fill();
           ctx.fillStyle = pillFg;
-          ctx.fillText(pTxt, tx + 22, y + 106);
+          ctx.fillText(pTxt, tx + 22, y + 100);
 
+          // 6. Open Air Ghost checks row (bottom left) + Colophon · date (bottom right)
+          ctx.font = "600 16px ui-monospace, Menlo, Consolas, monospace";
+          let cx = 74;
+          for (const c of p1Checks) {
+            const w = ctx.measureText(c.txt).width;
+            ctx.fillStyle = fg;
+            ctx.fillText(c.txt, cx, 646);
+            ctx.fillStyle = stCol(c.st);
+            ctx.fillRect(cx, 654, w, 3);
+            cx += w + 28;
+          }
           ctx.fillStyle = mut;
-          ctx.font = "500 18px ui-monospace, Menlo, Consolas, monospace";
-          ctx.fillText(`Colophon · ${snapDate}`, 74, 650);
+          ctx.textAlign = "right";
+          ctx.font = "500 17px ui-monospace, Menlo, Consolas, monospace";
+          ctx.fillText(`Colophon · ${snapDate}`, 1206, 650);
+          ctx.textAlign = "left";
 
           const a = document.createElement("a");
           a.href = cv.toDataURL("image/png");
@@ -2150,22 +2230,16 @@
           a.click();
         };
 
-        const owl = new Image();
-        owl.onload = () => {
-          ctx.save();
-          ctx.globalAlpha = isDark ? 0.16 : 0.22;
-          if (isDark) ctx.filter = "invert(1) sepia(0.28)";
-          ctx.drawImage(owl, 420, 40, 960, 540);
-          ctx.restore();
-          if (j.cover_url) {
-            const cov = new Image();
-            cov.onload = () => finishDraw(cov);
-            cov.onerror = () => finishDraw(null);
-            cov.src = `../assets/covers/${encodeURIComponent(j.slug)}.webp`;
-          } else { finishDraw(null); }
-        };
-        owl.onerror = () => finishDraw(null);
-        owl.src = "../assets/engraving-owl.jpg";
+        const loadImg = (src) => new Promise((res) => {
+          const im = new Image();
+          im.onload = () => res(im);
+          im.onerror = () => res(null);
+          im.src = src;
+        });
+        Promise.all([
+          j.cover_url ? loadImg(localCov) : Promise.resolve(null),
+          loadImg("../assets/engraving-owl.jpg")
+        ]).then(([covImg, owlImg]) => finishDraw(covImg, owlImg));
       };
 
       try { history.replaceState(null, "", `#${encodeURIComponent(j.slug)}`); } catch {}
