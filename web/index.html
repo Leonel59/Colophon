@@ -900,6 +900,92 @@
     .raw-wrap { display: none; margin-top: 12px; }
     .raw-wrap.open { display: block; }
 
+    /* Inline Citation Drawer inside Ver Revista */
+    .cite-panel {
+      display: none; margin-top: 10px; padding-top: 10px;
+      border-top: 1px dashed var(--rule);
+    }
+    .cite-panel.open { display: block; }
+    .cite-btns { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+    .cite-out {
+      padding: 10px 12px; border-radius: 9px;
+      background: var(--surface); border: 1px solid var(--rule);
+      font-family: var(--mono); font-size: 10.5px; line-height: 1.5;
+      color: var(--ink); word-break: break-word; white-space: pre-wrap;
+    }
+    .mini-btn.copied { background: var(--ok) !important; color: #0b1210 !important; border-color: var(--ok) !important; font-weight: 700; }
+
+    /* FC3 · Shareable 16:9 Card (Light / Dark follows system theme!) */
+    .fc3-card {
+      position: relative; width: 100%; aspect-ratio: 16 / 9;
+      border-radius: 16px; overflow: hidden; padding: 28px 34px;
+      background: var(--bg); color: var(--ink);
+      border: 1px solid var(--rule);
+      display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.2);
+      isolation: isolate;
+    }
+    body.dark .fc3-card {
+      background: linear-gradient(135deg, #101319 0%, #191d26 60%, #120f0c 100%);
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+    .fc3-owl {
+      position: absolute; right: -8px; bottom: -10px; width: 52%;
+      pointer-events: none; z-index: 0;
+      mix-blend-mode: multiply; opacity: 0.22;
+    }
+    body.dark .fc3-owl {
+      filter: invert(1) sepia(0.28) brightness(0.84);
+      mix-blend-mode: screen; opacity: 0.16;
+    }
+    .fc3-top {
+      position: relative; z-index: 2;
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .fc3-mid {
+      position: relative; z-index: 2;
+      display: flex; align-items: center; gap: 24px;
+    }
+    .fc3-cov {
+      width: 112px; aspect-ratio: 3 / 4; border-radius: 8px; object-fit: cover;
+      flex-shrink: 0; box-shadow: 0 18px 38px rgba(0, 0, 0, 0.36);
+      border: 1px solid var(--rule);
+    }
+    .fc3-title {
+      font-family: var(--serif); font-size: clamp(20px, 2.6vw, 30px);
+      font-weight: 700; line-height: 1.12; color: var(--ink);
+    }
+    .fc3-meta {
+      font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin-top: 6px;
+    }
+    .fc3-score {
+      margin-top: 12px; display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: var(--ok); color: #08120e; font-family: var(--mono); font-size: 11.5px; font-weight: 700;
+    }
+    .fc3-score.warn { background: var(--warn); color: #161105; }
+    .fc3-score.bad { background: var(--bad); color: #180808; }
+    .fc3-foot {
+      position: relative; z-index: 2;
+      font-family: var(--mono); font-size: 10.5px; color: var(--muted);
+    }
+    @media (max-width: 600px) {
+      .fc3-card { aspect-ratio: auto; gap: 20px; padding: 22px 20px; }
+      .fc3-cov { width: 76px; }
+    }
+    .share-tools {
+      margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    }
+    @media (max-width: 680px) { .share-tools { grid-template-columns: 1fr; } }
+    .b-pill {
+      display: inline-flex; border-radius: 6px; overflow: hidden;
+      font-family: var(--mono); font-size: 11px; font-weight: 700; margin-bottom: 10px;
+    }
+    .b-pill .l { background: #171b24; color: #f2ede2; padding: 5px 10px; }
+    .b-pill .r { background: #0d7a55; color: #ffffff; padding: 5px 10px; }
+    .b-pill .r.warn { background: #b45309; }
+    .b-pill .r.bad { background: #b91c1c; }
+
     .doi-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
     .doi-pill {
       display: inline-block; padding: 6px 11px; border-radius: 999px;
@@ -1140,6 +1226,7 @@
         <button class="tab" data-t="resumen" type="button" id="tabResLabel">Resumen &amp; Salud</button>
         <button class="tab" data-t="tecnica" type="button" id="tabTecLabel">Evidencia Técnica</button>
         <button class="tab" data-t="derechos" type="button" id="tabDerLabel">Derechos &amp; Acceso</button>
+        <button class="tab" data-t="compartir" type="button" id="tabShareLabel">Compartir</button>
       </div>
       <div class="m-prog-rail" aria-hidden="true"><i id="modalProg"></i></div>
 
@@ -1196,6 +1283,35 @@
             <p id="rNote" style="font-size:13px;color:var(--muted);line-height:1.55;margin-top:14px;">
               Colophon no clona ni re-aloja PDFs de terceros: indexa metadatos abiertos vía OAI-PMH y dirige al lector directamente al artículo oficial con atribución institucional.
             </p>
+          </div>
+        </div>
+
+        <div class="pane" id="pane-compartir">
+          <div class="fc3-card" id="fc3Card">
+            <img class="fc3-owl" src="../assets/engraving-owl.jpg" alt="" aria-hidden="true" />
+            <div class="fc3-top" id="fc3Top">COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS</div>
+            <div class="fc3-mid">
+              <img class="fc3-cov" id="fc3Cov" alt="" />
+              <div>
+                <div class="fc3-title" id="fc3Title">—</div>
+                <div class="fc3-meta" id="fc3Meta">—</div>
+                <span class="fc3-score" id="fc3Score">—</span>
+              </div>
+            </div>
+            <div class="fc3-foot" id="fc3Foot">Colophon · 2026-12-23</div>
+          </div>
+
+          <div class="share-tools">
+            <div class="box">
+              <h3 id="hBadgeBox">Insignia Verificable</h3>
+              <div class="b-pill"><span class="l">Colophon</span><span class="r" id="badgeRight">100 / 100</span></div><br>
+              <button class="mini-btn" id="copyBadgeBtn" type="button">Copiar HTML</button>
+            </div>
+            <div class="box">
+              <h3 id="hLinkBox">Enlace Directo</h3>
+              <div class="cite-out" id="shareUrlBox" style="margin-bottom:10px;">—</div>
+              <button class="mini-btn pri" id="copyShareBtn" type="button">Copiar enlace</button>
+            </div>
           </div>
         </div>
       </div>
@@ -1435,6 +1551,14 @@
       document.getElementById("tabResLabel").textContent = t.tab_res;
       document.getElementById("tabTecLabel").textContent = t.tab_tec;
       document.getElementById("tabDerLabel").textContent = t.tab_der;
+      document.getElementById("tabShareLabel").textContent = LANG === "en" ? "Share" : "Compartir";
+      document.getElementById("hBadgeBox").textContent = LANG === "en" ? "Verifiable Badge" : "Insignia Verificable";
+      document.getElementById("hLinkBox").textContent = LANG === "en" ? "Direct Link" : "Enlace Directo";
+      document.getElementById("copyBadgeBtn").textContent = LANG === "en" ? "Copy HTML" : "Copiar HTML";
+      document.getElementById("copyShareBtn").textContent = LANG === "en" ? "Copy link" : "Copiar enlace";
+      document.getElementById("fc3Top").textContent = LANG === "en"
+        ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
+        : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS";
       document.getElementById("artSearch").placeholder = t.search_ph;
       document.getElementById("hOrcidBox").textContent = t.h_orcid;
       document.getElementById("hChecksBox").textContent = t.h_checks;
@@ -1748,13 +1872,29 @@
       const rec = ARTICLES.by_slug?.[j.slug] || { articles: [] };
       const arts = rec.articles || [];
       document.getElementById("tabArtLabel").textContent = tr().tab_art(arts.length);
+      const buildCite = (a, fmt) => {
+        const rawAuth = (a.authors || []).filter(Boolean);
+        const year = (a.date || "").slice(0, 4) || "s.f.";
+        const doiUrl = a.doi ? `https://doi.org/${a.doi}` : (a.url || j.url);
+        if (fmt === "apa") {
+          const authStr = rawAuth.length ? rawAuth.join(", ") : j.institution;
+          return `${authStr} (${year}). ${a.title}. ${j.name}.${a.doi ? ` ${doiUrl}` : ""}`;
+        }
+        if (fmt === "ieee") {
+          const authStr = rawAuth.length ? rawAuth.join(", ") : j.institution;
+          return `${authStr}, "${a.title}," ${j.name}, ${year}.${a.doi ? ` doi: ${a.doi}.` : ""}`;
+        }
+        const key = ((rawAuth[0] || j.slug).toLowerCase().replace(/[^a-z0-9]+/g, "") || "ref") + year;
+        return `@article{${key},\n  author  = {${rawAuth.join(" and ") || j.institution}},\n  title   = {${a.title}},\n  journal = {${j.name}},\n  year    = {${year}}${a.doi ? `,\n  doi     = {${a.doi}}` : ""}\n}`;
+      };
+
       const drawArts = (q = "") => {
         const ql = q.toLowerCase();
         const filtered = arts.filter((a) =>
           (a.title + " " + (a.authors || []).join(" ") + " " + (a.doi || "") + " " + (a.abstract || "")).toLowerCase().includes(ql)
         );
-        document.getElementById("artList").innerHTML = filtered.map((a) => `
-          <div class="art-item">
+        document.getElementById("artList").innerHTML = filtered.map((a, idx) => `
+          <div class="art-item" data-aidx="${idx}">
             <div class="art-top">
               <h4>${esc(a.title)}</h4>
               <span style="font-family:var(--mono);font-size:10.5px;color:var(--accent);white-space:nowrap;">${esc(a.date || "")}</span>
@@ -1766,8 +1906,17 @@
             ${a.abstract ? `<p class="art-abs">${esc(a.abstract)}</p>` : ""}
             <div class="art-actions">
               ${a.abstract ? `<button class="mini-btn toggle-abs" type="button">${esc(tr().read_abs)}</button>` : ""}
+              <button class="mini-btn toggle-cite" type="button">${LANG === "en" ? "Cite" : "Citar"}</button>
               ${a.doi ? `<a class="mini-btn" href="https://doi.org/${encodeURIComponent(a.doi)}" target="_blank" rel="noreferrer">DOI ↗</a>` : ""}
               <a class="mini-btn pri" href="${esc(a.pdf_url || a.url || j.url)}" target="_blank" rel="noreferrer">${esc(tr().read_pdf)}</a>
+            </div>
+            <div class="cite-panel">
+              <div class="cite-btns">
+                <button class="mini-btn cite-copy" data-fmt="apa" type="button">${LANG === "en" ? "Copy APA 7" : "Copiar APA 7"}</button>
+                <button class="mini-btn cite-copy" data-fmt="ieee" type="button">${LANG === "en" ? "Copy IEEE" : "Copiar IEEE"}</button>
+                <button class="mini-btn cite-copy" data-fmt="bib" type="button">${LANG === "en" ? "Copy BibTeX" : "Copiar BibTeX"}</button>
+              </div>
+              <div class="cite-out">${esc(buildCite(a, "apa"))}</div>
             </div>
           </div>
         `).join("") || `<p style="font-family:var(--mono);font-size:12px;color:var(--muted);">${esc(tr().no_arts(j.slug))}</p>`;
@@ -1776,6 +1925,24 @@
             const card = b.closest(".art-item");
             const exp = card.classList.toggle("exp");
             b.textContent = exp ? tr().hide_abs : tr().read_abs;
+          });
+        });
+        document.querySelectorAll(".toggle-cite").forEach((b) => {
+          b.addEventListener("click", () => {
+            b.closest(".art-item").querySelector(".cite-panel").classList.toggle("open");
+          });
+        });
+        document.querySelectorAll(".cite-copy").forEach((b) => {
+          const orig = b.textContent;
+          b.addEventListener("click", () => {
+            const card = b.closest(".art-item");
+            const art = filtered[Number(card.dataset.aidx)];
+            const txt = buildCite(art, b.dataset.fmt);
+            card.querySelector(".cite-out").textContent = txt;
+            navigator.clipboard?.writeText(txt).catch(() => {});
+            b.classList.add("copied");
+            b.textContent = LANG === "en" ? "✓ Copied" : "✓ Copiado";
+            setTimeout(() => { b.classList.remove("copied"); b.textContent = orig; }, 1400);
           });
         });
       };
@@ -1882,6 +2049,41 @@
       `;
       document.getElementById("auditBtnFoot").addEventListener("click", () => switchTab("tecnica"));
 
+      // FC3 · Shareable 16:9 Card + Badge + Shareable #SLUG link
+      const snapDate = String(SNAP.generated_at || "").slice(0, 10);
+      const okCount = Object.values(j.checks || {}).filter((v) => v === "ok").length;
+      const fc3Cov = document.getElementById("fc3Cov");
+      if (j.cover_url) { fc3Cov.src = j.cover_url; fc3Cov.style.display = "block"; }
+      else { fc3Cov.style.display = "none"; }
+      document.getElementById("fc3Title").textContent = j.name;
+      document.getElementById("fc3Meta").textContent = `${j.institution || j.slug} · ${j.issn ? `ISSN ${j.issn}` : j.slug} · ${okCount}/6 ${isEn ? "checks OK" : "criterios OK"}`;
+      const fc3Score = document.getElementById("fc3Score");
+      fc3Score.textContent = `${j.score} / 100 · ${j.grade.toUpperCase()}`;
+      fc3Score.className = `fc3-score ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
+      document.getElementById("fc3Foot").textContent = `Colophon · ${snapDate}`;
+
+      const badgeColorHex = j.score >= 85 ? "0d7a55" : j.score >= 65 ? "b45309" : "b91c1c";
+      const badgeRight = document.getElementById("badgeRight");
+      badgeRight.textContent = `${j.score} / 100`;
+      badgeRight.className = `r ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
+      const shareUrl = `https://leonel59.github.io/Colophon/#${encodeURIComponent(j.slug)}`;
+      document.getElementById("shareUrlBox").textContent = shareUrl;
+      const badgeHtml = `<a href="${shareUrl}"><img src="https://img.shields.io/badge/Colophon-${j.score}%2F100%20${encodeURIComponent(j.grade.toUpperCase())}-${badgeColorHex}?style=flat-square" alt="Colophon ${j.score}/100"></a>`;
+      const bindCopy = (id, text) => {
+        const el = document.getElementById(id);
+        el.onclick = () => {
+          const orig = el.textContent;
+          navigator.clipboard?.writeText(text).catch(() => {});
+          el.classList.add("copied");
+          el.textContent = isEn ? "✓ Copied" : "✓ Copiado";
+          setTimeout(() => { el.classList.remove("copied"); el.textContent = orig; }, 1400);
+        };
+      };
+      bindCopy("copyBadgeBtn", badgeHtml);
+      bindCopy("copyShareBtn", shareUrl);
+
+      try { history.replaceState(null, "", `#${encodeURIComponent(j.slug)}`); } catch {}
+
       switchTab("articulos");
       document.getElementById("modalBg").classList.add("open");
       requestAnimationFrame(() => {
@@ -1916,7 +2118,10 @@
         : (isEn ? "View technical JSON (Developers)" : "Ver datos técnicos (JSON)");
     });
 
-    const closeModal = () => document.getElementById("modalBg").classList.remove("open");
+    const closeModal = () => {
+      document.getElementById("modalBg").classList.remove("open");
+      try { if (location.hash) history.replaceState(null, "", location.pathname + location.search); } catch {}
+    };
     const closeAbout = () => document.getElementById("aboutBg").classList.remove("open");
     const cmdBg = document.getElementById("cmdBg");
     const cmdInput = document.getElementById("cmdInput");
@@ -2143,6 +2348,12 @@
         ARTICLES = arts || { by_slug: {} };
         applyStaticI18n();
         render();
+        // Auto-open journal modal when visiting a shareable link (#PDAC, #CEIBA, etc.)
+        const slugHash = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+        if (slugHash) {
+          const match = (SNAP?.journals || []).find((x) => x.slug.toLowerCase() === slugHash.toLowerCase());
+          if (match) openModal(match);
+        }
       })
       .catch((err) => {
         document.getElementById("snapStamp").textContent = "Error al cargar JSON";
