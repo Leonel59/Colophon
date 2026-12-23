@@ -6,14 +6,14 @@
 
 <p align="center">
   <strong>Open Journal Health Index &amp; Unified Portal for Honduran Scientific Journals</strong><br />
-  <em>Portal unificado y auditoría técnica abierta de las 25 revistas científicas OJS de Honduras en CAMJOL</em>
+  <em>Portal unificado y auditoría técnica abierta de 29 revistas científicas OJS de Honduras (25 CAMJOL + 4 portales independientes)</em>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Journals%20Audited-25%20%2F%2025%20(CAMJOL%20HN)-0d7a55?style=flat-square" alt="25/25 Honduran Journals" />
-  <img src="https://img.shields.io/badge/Average%20Health-81.4%20%2F%20100-a65712?style=flat-square" alt="Average Health 81.4/100" />
-  <img src="https://img.shields.io/badge/Live%20Articles-231%20(OAI--PMH)-1f2937?style=flat-square" alt="231 Real Articles" />
-  <img src="https://img.shields.io/badge/Unit%20Tests-14%2F14%20Passing-0d7a55?style=flat-square" alt="14/14 Tests Passing" />
+  <img src="https://img.shields.io/badge/Journals%20Audited-29%20(25%20CAMJOL%20%2B%204%20Indep.)-0d7a55?style=flat-square" alt="29 Honduran Journals" />
+  <img src="https://img.shields.io/badge/Average%20Health-80.9%20%2F%20100-a65712?style=flat-square" alt="Average Health 80.9/100" />
+  <img src="https://img.shields.io/badge/Live%20Articles-271%20(OAI--PMH)-1f2937?style=flat-square" alt="271 Real Articles" />
+  <img src="https://img.shields.io/badge/Unit%20Tests-18%2F18%20Passing-0d7a55?style=flat-square" alt="18/18 Tests Passing" />
   <img src="https://img.shields.io/badge/Dependencies-Zero%20(Stdlib)-374151?style=flat-square" alt="Zero Dependencies" />
   <img src="https://img.shields.io/badge/License-MIT-a65712?style=flat-square" alt="MIT License" />
 </p>
@@ -21,7 +21,7 @@
 <p align="center">
   <a href="#visual-showcase">Showcase</a> ·
   <a href="#key-scientific-finding-the-3-layer-orcid-gap">3-Layer ORCID Finding</a> ·
-  <a href="#snapshot-summary-25-verified-journals">All 25 Journals</a> ·
+  <a href="#snapshot-summary-29-verified-journals">All 29 Journals</a> ·
   <a href="#scoring-rubric-0100">Rubric</a> ·
   <a href="#quick-start">Quick Start</a>
 </p>
@@ -29,12 +29,12 @@
 ---
 
 <p align="center">
-  <img src="docs/screenshots/hero.jpg" alt="Colophon Hero — Owl of Minerva Engraving & National Index 81.4" width="100%" />
+  <img src="docs/screenshots/hero.jpg" alt="Colophon Hero — Owl of Minerva Engraving & National Index" width="100%" />
 </p>
 
 **Colophon** is a zero-dependency, open, and reproducible observatory that serves **two purposes in one place**:
 
-1. **Unified Journal Portal:** Browse real journal covers, metadata, and **231 live articles** harvested via OAI-PMH across **100% of verified Honduran OJS journals on CAMJOL (`25/25`)** — with instant **`Ctrl + K` global search**, expandable abstracts, and direct links to official articles and DOIs.
+1. **Unified Journal Portal:** Browse real journal covers, metadata, and **271 live articles** harvested via OAI-PMH across **29 verified Honduran OJS journals** — **25 on CAMJOL** plus **4 independent portals** (`UNITEC`, `UNICAH`, and `PlusIDSA`) — with instant **`Ctrl + K` global search**, expandable abstracts, **`CAMJOL` / `Independientes` filters**, citations (`APA 7` · `IEEE` · `BibTeX`), and shareable PNG cards.
 2. **Forensic Technical Auditor:** Objectively measures six reproducible open-science infrastructure criteria (`HTTPS/SSL`, `OAI-PMH`, `Crossref DOIs`, `3-Layer ORCID`, `Creative Commons License`, and `Digital Preservation`) on a frozen **0–100 rubric**.
 
 ---
@@ -61,52 +61,57 @@ Because `camjol.info` sends `X-Frame-Options: SAMEORIGIN`, Colophon renders a fa
 
 ## Key Scientific Finding: The 3-Layer ORCID Gap
 
-Scanning all **86 live slugs** on `camjol.info` (`2026-12-23`) identified **25 verified Honduran journals**. Auditing only OAI-PMH `oai_dc` XML yields a **100% false negative** for ORCID presence because CAMJOL's `oai_dc` serializer strips ORCID identifiers.
+Auditing **29 verified Honduran OJS journals** (`25 CAMJOL` + `4 independent portals`, `2026-12-23`) reveals that checking only OAI-PMH `oai_dc` XML yields a **100% false negative** for ORCID presence across both CAMJOL and independent installations.
 
 Colophon resolves this by cross-checking **three independent layers**:
 
 | Verification Layer | Journals Exposing ORCID | Insight |
 |---|---:|---|
-| **1. Live Article HTML** | **20 / 25** (`80%`) | Most editorial teams actively collect author ORCIDs |
-| **2. Crossref API Deposits** | **13 / 25** (`52%`) | Deposits ≥60% verified across sampled DOIs |
-| **3. OAI-PMH `oai_dc` XML** | **0 / 25** (`0%`) | Platform-level serialization omission (`false negative`) |
+| **1. Live Article HTML** | **24 / 29** (`82.8%`) | Most editorial teams actively collect author ORCIDs |
+| **2. Crossref API Deposits** | **15 / 29** (`51.7%`) | Deposits ≥60% verified across sampled DOIs (includes `SALUS` & `SAPIENTIA` at `5/5`) |
+| **3. OAI-PMH `oai_dc` XML** | **0 / 29** (`0%`) | Platform-level serialization omission (`false negative`) |
 
-Notable real gaps surfaced by the 3-layer audit:
-- **Deposit gap:** Journals such as `LRD` and `rl` display ORCIDs on **3/3 live article HTML pages** while depositing **0/5 to Crossref**.
+Notable real gaps surfaced by the multi-portal audit:
+- **Preservation gap on independent portals:** **0 / 4** independent Honduran journals (`SALUS`, `SAPIENTIA`, `TEKNE`, `RVI`) declare digital preservation signals (`PKP PN`, `LOCKSS`, or `CLOCKSS`).
+- **Deposit gap:** Journals such as `LRD`, `rl`, and `TEKNE` display ORCIDs on **3/3 live article HTML pages** while depositing **0/5 to Crossref**.
 - **Top performers (`100 / 100`):** `CEIBA`, `PDAC`, `RU`, and `ReLaPaC` pass all six checks cleanly.
 
 ---
 
-## Snapshot Summary (25 Verified Journals)
+## Snapshot Summary (29 Verified Journals)
 
-Generated `2026-12-23 UTC` — average national health score: **`81.4 / 100`**.
+Generated `2026-12-23 UTC` — average national health score: **`80.9 / 100`**.
 
 | Metric | Result | Coverage |
 |---|---:|---:|
-| **Verified Honduran CAMJOL Journals** | **25** | 100% of scanned `camjol.info` HN slugs |
-| **HTTPS / SSL Valid** | **25 / 25** | 100% |
-| **OAI-PMH XML Endpoint Active** | **24 / 25** | 96% |
-| **Crossref DOI Resolution (Sample OK)** | **21 / 25** | 84% |
-| **ORCID Crossref Deposit (≥60%)** | **13 / 25** | 52% |
-| **Live Articles Indexed (OAI-PMH)** | **231** | Latest per journal |
+| **Verified Honduran OJS Journals** | **29** | `25 CAMJOL` + `4 Independientes` |
+| **HTTPS / SSL Valid** | **29 / 29** | 100% |
+| **OAI-PMH XML Endpoint Active** | **28 / 29** | 96.6% |
+| **Crossref DOI Resolution (Sample OK)** | **24 / 29** | 82.8% |
+| **ORCID Crossref Deposit (≥60%)** | **15 / 29** | 51.7% |
+| **Open License Detected** | **13 / 29** | 44.8% |
+| **Digital Preservation Declared** | **16 / 29** | 55.2% (`0/4` independent) |
+| **Live Articles Indexed (OAI-PMH)** | **271** | Latest per journal |
 
 <details>
-<summary><strong>View highlights across all 25 audited journals</strong></summary>
+<summary><strong>View highlights across all 29 audited journals</strong></summary>
 
 | Score | Grade | Journals (Slug) |
 |---:|---|---|
 | **100** | Alta | `CEIBA`, `PDAC`, `RU`, `ReLaPaC` |
 | **92** | Alta | `CE`, `EyA`, `RHP`, `PARADIGMA`, `RCFH` |
-| **90** | Alta | `RC` |
-| **85** | Alta | `PC`, `RCEUCS`, `LRD`, `fisica` |
+| **90** | Alta | `RC`, `SALUS`*, `SAPIENTIA`* |
+| **85** | Alta | `LRD`, `PC`, `RCEUCS`, `fisica` |
 | **82** | Media | `RPDD`, `UNAHSOCIEDAD`, `TATASCAN`, `UMH-S` |
 | **78** | Media | `RCT` |
-| **75** | Media | `RMH` |
+| **75** | Media | `RMH`, `TEKNE`* |
 | **68** | Media | `INNOVARE` |
-| **58** | Baja | `rl` |
+| **58** | Baja | `rl`, `RVI`* |
 | **52** | Baja | `PEDIATRICA` |
 | **50** | Baja | `rcs` |
 | **35** | Baja | `UNAHINNOV` |
+
+*\* Independent Honduran OJS portal outside CAMJOL.*
 
 </details>
 
@@ -131,7 +136,7 @@ Generated `2026-12-23 UTC` — average national health score: **`81.4 / 100`**.
 
 - **Bilingual UI (`ES / EN`)** with persistent `localStorage` toggle across every view, modal, and filter.
 - **Light & Dark Themes** — archival parchment (`#f4f2ec`) with sepia copperplate engravings in Light mode, inverted to golden chalk on obsidian (`#08090c`) in Dark mode.
-- **Global Command Palette (`Ctrl + K` / `⌘K`)** searching both the **25 journals** and all **231 live articles** simultaneously.
+- **Global Command Palette (`Ctrl + K` / `⌘K`)** searching both the **29 journals** and all **271 live articles** simultaneously.
 - **Visual Verification Timeline (`EV2`)** translating raw SSL/OAI-PMH/Crossref/ORCID checks into a clear 5-step story (with raw JSON & XML tucked behind an optional developer toggle).
 - **Paginated Forensic Matrix (`TB2`)** with real cover thumbnails, compact statuses, and colored health bars (`8` rows per page).
 - **Zero Scrollbars + Live Amber Progress Rails (`SC5`)** across the main page and modals.
@@ -148,11 +153,11 @@ Colophon/
 ├── pipeline/
 │   ├── audit_ojs.py            # Stdlib-only OJS / OAI-PMH / SSL / Crossref auditor
 │   └── scoring.py              # Frozen 0–100 deterministic scoring rubric
-├── config/journals_hn.json     # 25 verified Honduran CAMJOL journals
+├── config/journals_hn.json     # 29 verified Honduran journals (CAMJOL + independent)
 ├── data/snapshots/
-│   ├── journals_hn.json        # Live audited snapshot (25 journals, avg 81.4)
-│   └── articles_hn.json        # 231 real latest articles via OAI-PMH
-├── tests/test_audit_ojs.py     # 14 unit & snapshot-integrity tests
+│   ├── journals_hn.json        # Live audited snapshot (29 journals, avg 80.9)
+│   └── articles_hn.json        # 271 real latest articles via OAI-PMH
+├── tests/test_audit_ojs.py     # 18 unit, integrity & security tests
 ├── assets/                     # Twin Spines + Slash SVG logo & owl engravings
 └── docs/screenshots/           # Real UI screenshots for documentation
 ```
@@ -167,7 +172,7 @@ No build step. No `node_modules`. No external Python packages required.
 git clone https://github.com/Leonel59/Colophon.git
 cd Colophon
 
-# 1. Run all 14 unit & snapshot integrity tests
+# 1. Run all 18 unit, integrity & security tests
 python -m unittest discover -s tests -v
 
 # 2. Launch the local portal
@@ -196,4 +201,4 @@ ORCID: [`0009-0002-4199-7460`](https://orcid.org/0009-0002-4199-7460) · GitHub:
 ## License
 
 - **Code & original audit snapshots:** [MIT License](LICENSE).
-- **Journal covers, article metadata, and PDFs:** remain the property of their respective journals and institutions hosted on [CAMJOL](https://camjol.info).
+- **Journal covers, article metadata, and PDFs:** remain the property of their respective journals and institutions across [CAMJOL](https://camjol.info) and independent institutional portals (`.edu.hn` and self-hosted OJS).

@@ -1298,7 +1298,7 @@
             </svg>
             <div>Coloph<span class="accent-on">on</span></div>
           </div>
-          <p class="f1-mono" id="fDesc" style="margin-top:12px;max-width:300px;">Portal unificado y auditoría técnica abierta de las 25 revistas científicas OJS de Honduras en CAMJOL.</p>
+          <p class="f1-mono" id="fDesc" style="margin-top:12px;max-width:300px;">Portal unificado y auditoría técnica abierta de 29 revistas científicas OJS de Honduras (CAMJOL y portales independientes).</p>
         </div>
         <div>
           <div class="f1-col-h" id="fColNav">Navegación</div>
@@ -1325,7 +1325,7 @@
       <div class="f1-word" aria-hidden="true">Coloph<span>on</span></div>
       <div class="f1-bottom">
         <span>© 2026 Colophon · Open Journal Health Index · Honduras</span>
-        <span id="fStats">25 revistas verificadas · 231 artículos OAI-PMH · MIT License</span>
+        <span id="fStats">29 revistas verificadas · 271 artículos OAI-PMH · MIT License</span>
       </div>
       </div>
     </footer>
@@ -1405,7 +1405,7 @@
         <div class="pane" id="pane-derechos">
           <div class="box">
             <h3 id="hRightsBox">Política de Enlace Limpio y Derechos</h3>
-            <div class="c-row"><span id="rPlatform">Plataforma origen</span><strong style="font-family:var(--mono);font-size:12px;">CAMJOL (OJS)</strong></div>
+            <div class="c-row"><span id="rPlatform">Plataforma origen</span><strong id="rPlatformVal" style="font-family:var(--mono);font-size:12px;">OJS (CAMJOL / Independiente)</strong></div>
             <div class="c-row"><span id="rLicense">Licencia detectada</span><strong id="mLic" style="font-family:var(--mono);font-size:12px;">—</strong></div>
             <div class="c-row"><span id="rPres">Preservación digital</span><strong id="mPres" style="font-family:var(--mono);font-size:12px;">—</strong></div>
             <div class="c-row"><span id="rPdf">Alojamiento de PDFs</span><strong id="rPdfVal" style="font-family:var(--mono);font-size:12px;color:var(--accent);">Solo enlace al portal oficial</strong></div>
@@ -1452,7 +1452,7 @@
       </div>
 
       <div class="m-foot">
-        <span id="mFootNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);">Portada y artículos reales enlazados desde camjol.info</span>
+        <span id="mFootNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);">Portadas y artículos reales enlazados desde sus portales oficiales (CAMJOL y .edu.hn)</span>
         <div class="m-foot-btns" id="mBtns"></div>
       </div>
     </div>
@@ -1533,7 +1533,7 @@
         <div class="box" style="margin-top:16px;">
           <h3 id="abMethodH">Hallazgo Metodológico: Auditoría ORCID de 3 Capas</h3>
           <p id="abMethodP" style="font-size:13.5px;line-height:1.58;color:var(--lead-ink);">
-            Revisar únicamente el feed <code>oai_dc</code> de CAMJOL genera falsos negativos en el 100% de las revistas. Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.
+            Revisar únicamente el feed <code>oai_dc</code> genera falsos negativos en el 100% de las revistas (CAMJOL e independientes). Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.
           </p>
         </div>
       </div>
@@ -1594,7 +1594,7 @@
         tab_art: (n) => n ? `Ver Revista (${n})` : "Ver Revista",
         tab_res: "Resumen & Salud", tab_tec: "Evidencia Técnica", tab_der: "Derechos & Acceso",
         search_ph: "Buscar por título, autor o DOI...",
-        read_abs: "Leer abstract", hide_abs: "Ocultar abstract", read_pdf: "Leer en CAMJOL / PDF ↗",
+        read_abs: "Leer abstract", hide_abs: "Ocultar abstract", read_pdf: "Leer en Portal / PDF ↗",
         no_arts: (s) => `No hay artículos indexados aún para ${s} con ese filtro.`,
         h_orcid: "Auditoría ORCID (3 Capas)", h_checks: "Checklist de Infraestructura", h_edit: "Resumen Editorial",
         h_json: "Línea de Tiempo de Verificación", h_rights: "Política de Enlace Limpio y Derechos",
@@ -1609,7 +1609,7 @@
         ab_rubric: "Rúbrica Abierta (0–100 pts)", ab_why: "¿Por qué importa?",
         ab_why_p: "Muchas revistas latinoamericanas publican ciencia valiosa, pero sufren fallas invisibles de infraestructura (DOIs rotos, falta de preservación o ORCID ausente en Crossref). Colophon audita cada revista con evidencia técnica verificable y enlaza directamente a sus artículos oficiales.",
         ab_method: "Hallazgo Metodológico: Auditoría ORCID de 3 Capas",
-        ab_method_p: "Revisar únicamente el feed <code>oai_dc</code> de CAMJOL genera falsos negativos en el 100% de las revistas. Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.",
+        ab_method_p: "Revisar únicamente el feed <code>oai_dc</code> genera falsos negativos en el 100% de las revistas (CAMJOL e independientes). Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.",
         ab_lic: "Licencia MIT · Datos y código reproducibles",
         cmd_trigger: "Buscar revistas o artículos...",
         cmd_ph: "Buscar revista, institución, ISSN, artículo o DOI...",
@@ -1624,7 +1624,7 @@
         idx_tag: (n) => `National Index · ${n} Journals`,
         idx_foot: (s) => `Average health · 0–100 scale<br>Snapshot ${s} UTC`,
         find_tag: "ORCID Finding · 3 Layers",
-        find_p: "CAMJOL's <code>oai_dc</code> XML creates false negatives. Auditing HTML and Crossref reveals the real deposit gap.",
+        find_p: "OJS <code>oai_dc</code> XML creates false negatives. Auditing HTML and Crossref reveals the real deposit gap.",
         orcid_xml: "ORCID XML",
         f_all: "All", f_alta: "High (≥85)", f_media: "Medium (65–84)", f_baja: "Low (<65)", f_unah: "UNAH Only", f_other: "Other HN", f_camjol: "CAMJOL", f_indep: "Independent",
         card_cta: (s) => `Verified audit · ${s} · Click to open journal`,
@@ -1634,7 +1634,7 @@
         tab_art: (n) => n ? `Browse Journal (${n})` : "Browse Journal",
         tab_res: "Summary & Health", tab_tec: "Technical Evidence", tab_der: "Rights & Access",
         search_ph: "Search by title, author, or DOI...",
-        read_abs: "Read abstract", hide_abs: "Hide abstract", read_pdf: "Read on CAMJOL / PDF ↗",
+        read_abs: "Read abstract", hide_abs: "Hide abstract", read_pdf: "Read on Portal / PDF ↗",
         no_arts: (s) => `No indexed articles match that filter for ${s}.`,
         h_orcid: "ORCID Audit (3 Layers)", h_checks: "Infrastructure Checklist", h_edit: "Editorial Summary",
         h_json: "Verification Timeline", h_rights: "Clean-Link & Rights Policy",
@@ -1649,7 +1649,7 @@
         ab_rubric: "Open Rubric (0–100 pts)", ab_why: "Why does it matter?",
         ab_why_p: "Many Latin American journals publish valuable science while suffering invisible infrastructure gaps (broken DOIs, missing preservation, or ORCID missing from Crossref). Colophon audits every journal with reproducible technical evidence and links directly to official articles.",
         ab_method: "Methodological Finding: 3-Layer ORCID Audit",
-        ab_method_p: "Checking only CAMJOL's <code>oai_dc</code> feed yields 100% false negatives. Colophon cross-checks <strong>3 independent layers</strong>: (1) Crossref deposits, (2) live article HTML, and (3) OAI-PMH XML metadata.",
+        ab_method_p: "Checking only OJS <code>oai_dc</code> feeds yields 100% false negatives across CAMJOL and independent portals. Colophon cross-checks <strong>3 independent layers</strong>: (1) Crossref deposits, (2) live article HTML, and (3) OAI-PMH XML metadata.",
         ab_lic: "MIT License · Reproducible data and code",
         cmd_trigger: "Search journals or articles...",
         cmd_ph: "Search journal, institution, ISSN, article, or DOI...",
@@ -1731,8 +1731,8 @@
       document.getElementById("abMethodP").innerHTML = t.ab_method_p;
       document.getElementById("abLicense").textContent = t.ab_lic;
       document.getElementById("fDesc").textContent = LANG === "en"
-        ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 25} Honduran OJS scientific journals on CAMJOL.`
-        : `Portal unificado y auditoría técnica abierta de las ${SNAP?.summary?.journals_audited ?? 25} revistas científicas OJS de Honduras en CAMJOL.`;
+        ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 29} Honduran OJS scientific journals (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independent portals).`
+        : `Portal unificado y auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 29} revistas científicas OJS de Honduras (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independientes).`;
       document.getElementById("fColNav").textContent = LANG === "en" ? "Navigation" : "Navegación";
       document.getElementById("fLinkRev").textContent = LANG === "en" ? `Journals (${SNAP?.summary?.journals_audited ?? 25})` : `Revistas (${SNAP?.summary?.journals_audited ?? 25})`;
       document.getElementById("fLinkIdx").textContent = LANG === "en" ? "National Index" : "Índice Nacional";
@@ -2013,8 +2013,10 @@
       currentModalJournal = j;
       document.getElementById("mTitle").textContent = j.name;
       document.getElementById("mSub").textContent = LANG === "en"
-        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)} · Official CAMJOL source`
-        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)} · Fuente oficial CAMJOL`;
+        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)} · ${j.host_type === "independent" ? "Independent OJS Portal" : "Official CAMJOL Source"}`
+        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)} · ${j.host_type === "independent" ? "Portal OJS Independiente" : "Fuente oficial CAMJOL"}`;
+      const rpVal = document.getElementById("rPlatformVal");
+      if (rpVal) rpVal.textContent = j.host_type === "independent" ? "Portal Independiente (OJS)" : "CAMJOL (OJS)";
       document.getElementById("mScore").textContent = j.score;
       const gEl = document.getElementById("mGrade");
       gEl.textContent = `${j.grade} / 100`;

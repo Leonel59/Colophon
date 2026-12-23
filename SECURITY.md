@@ -5,7 +5,7 @@
 ## Superficie de ataque y controles activos
 
 - **Portal web (`web/index.html` e `index.html`):**
-  - `Content-Security-Policy` restrictiva (`default-src 'self'`, `connect-src 'self'`, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`, `img-src` limitado a `'self'` y `camjol.info`).
+  - `Content-Security-Policy` restrictiva (`default-src 'self'`, `connect-src 'self'`, `object-src 'none'`, `base-uri 'self'`, `form-action 'none'`, `img-src` limitado a `'self'` y a los dominios oficiales auditados).
   - `referrer` configurado en `no-referrer`.
   - Todos los enlaces externos con `target="_blank"` usan `rel="noopener noreferrer"`.
   - Todos los datos renderizados desde JSON pasan por `esc()` (escape HTML) y todas las URLs dinámicas pasan por `safeUrl()` (solo `https:`).
