@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
-  "generated_at": "2026-12-23T17:43:13Z",
-  "region": "Honduras (100% CAMJOL)",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "region": "Honduras (CAMJOL + Portales Independientes)",
   "rubric_weights": {
     "ssl": 15,
     "oai": 20,
@@ -11,14 +11,16 @@
     "preservation": 10
   },
   "summary": {
-    "journals_audited": 25,
-    "average_score": 81.4,
-    "ssl_ok": 25,
-    "oai_ok": 24,
-    "doi_ok": 21,
-    "orcid_ok": 13,
-    "license_ok": 10,
-    "preservation_ok": 16
+    "journals_audited": 29,
+    "average_score": 80.9,
+    "ssl_ok": 29,
+    "oai_ok": 28,
+    "doi_ok": 24,
+    "orcid_ok": 15,
+    "license_ok": 13,
+    "preservation_ok": 16,
+    "camjol_count": 25,
+    "independent_count": 4
   },
   "journals": [
     {
@@ -72,7 +74,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/13/homepageImage_es.png"
+      "cover_url": "https://camjol.info/public/journals/13/homepageImage_es.png",
+      "host_type": "camjol"
     },
     {
       "slug": "PDAC",
@@ -124,7 +127,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/14/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/14/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "RU",
@@ -177,7 +181,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/70/homepageImage_es_ES.jpg"
+      "cover_url": "https://camjol.info/public/journals/70/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "ReLaPaC",
@@ -230,7 +235,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/76/homepageImage_es.png"
+      "cover_url": "https://camjol.info/public/journals/76/homepageImage_es.png",
+      "host_type": "camjol"
     },
     {
       "slug": "CE",
@@ -283,7 +289,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/27/homepageImage_es.png"
+      "cover_url": "https://camjol.info/public/journals/27/homepageImage_es.png",
+      "host_type": "camjol"
     },
     {
       "slug": "EyA",
@@ -336,7 +343,8 @@
         "orcids_article_html_hits": 2,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/44/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/44/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RHP",
@@ -389,7 +397,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/88/homepageImage_es_ES.jpg"
+      "cover_url": "https://camjol.info/public/journals/88/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "PARADIGMA",
@@ -441,7 +450,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/36/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/36/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RCFH",
@@ -494,7 +504,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/71/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/71/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RC",
@@ -544,7 +555,110 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/104/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/104/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "SALUS",
+      "name": "Salus et Vita",
+      "repository_name_oai": "Salus et Vita",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5103",
+      "url": "https://revistas.unicah.edu/index.php/salus-et-vita",
+      "oai_url": "https://revistas.unicah.edu/index.php/salus-et-vita/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-15"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2026-02-05T15:26:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.63975/sev.4",
+          "10.63975/sev.5",
+          "10.63975/sev.6",
+          "10.63975/sev.7",
+          "10.63975/sev.8"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unicah.edu/public/journals/1/cover_issue_9_es.jpg"
+    },
+    {
+      "slug": "SAPIENTIA",
+      "name": "Sapientia Postgraduate",
+      "repository_name_oai": "Sapientia Postgraduate",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5111",
+      "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate",
+      "oai_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-15"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2025-09-09T14:48:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 21,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.63975/sp.10",
+          "10.63975/sp.11",
+          "10.63975/sp.12",
+          "10.63975/sp.13",
+          "10.63975/sp.14"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 5,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 2,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unicah.edu/public/journals/2/cover_issue_8_es.jpg"
     },
     {
       "slug": "LRD",
@@ -597,7 +711,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/34/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/34/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "PC",
@@ -650,7 +765,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/41/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/41/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RCEUCS",
@@ -703,7 +819,8 @@
         "orcids_article_html_hits": 2,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/51/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/51/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "fisica",
@@ -756,7 +873,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 0
       },
-      "cover_url": "https://camjol.info/public/journals/65/homepageImage_es_ES.jpg"
+      "cover_url": "https://camjol.info/public/journals/65/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RPDD",
@@ -806,7 +924,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 1
       },
-      "cover_url": "https://camjol.info/public/journals/35/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/35/homepageImage_es.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "UNAHSOCIEDAD",
@@ -856,7 +975,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/78/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/78/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "TATASCAN",
@@ -906,7 +1026,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/89/homepageImage_es.png"
+      "cover_url": "https://camjol.info/public/journals/89/homepageImage_es.png",
+      "host_type": "camjol"
     },
     {
       "slug": "UMH-S",
@@ -956,7 +1077,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/80/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/80/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "RCT",
@@ -1009,7 +1131,8 @@
         "orcids_article_html_hits": 0,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/25/homepageImage_es_ES.jpg"
+      "cover_url": "https://camjol.info/public/journals/25/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
     },
     {
       "slug": "RMH",
@@ -1059,7 +1182,59 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/83/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/83/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "TEKNE",
+      "name": "TEKNÉ: Revista de Ciencias Sociales y Humanidades",
+      "repository_name_oai": "TEKNÉ Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Tecnológica Centroamericana (UNITEC)",
+      "country_code": "HN",
+      "issn": "2959-6629",
+      "url": "https://revistas.unitec.edu/index.php/tekne",
+      "oai_url": "https://revistas.unitec.edu/index.php/tekne/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 33,
+          "expires_at": "2027-01-26"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2024-08-20T17:48:16Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.69845/tekn.v2i1.341",
+          "10.69845/tekn.v2i1.342",
+          "10.69845/tekn.v2i1.343",
+          "10.69845/tekn.v2i1.344",
+          "10.69845/tekn.v2i1.345"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 5,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unitec.edu/public/journals/2/cover_issue_42_es_ES.png"
     },
     {
       "slug": "INNOVARE",
@@ -1109,7 +1284,8 @@
         "orcids_article_html_hits": 0,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/45/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/45/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "rl",
@@ -1159,7 +1335,53 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 3
       },
-      "cover_url": "https://camjol.info/public/journals/116/homepageImage_es.jpg"
+      "cover_url": "https://camjol.info/public/journals/116/homepageImage_es.jpg",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "RVI",
+      "name": "Revista Científica Vanguardia Interdisciplinaria Educativa",
+      "repository_name_oai": "Revista Científica Vanguardia Interdisciplinaria Educativa",
+      "institution": "PlusIDSA (Honduras)",
+      "country_code": "HN",
+      "issn": "3107-2429",
+      "url": "https://revain.plusidsa.com/index.php/RVI",
+      "oai_url": "https://revain.plusidsa.com/index.php/RVI/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 19,
+          "expires_at": "2027-01-12"
+        },
+        "oai_valid": true,
+        "oai_earliest_datestamp": "2025-09-17T02:59:20Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 31,
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": [],
+        "orcids_crossref_hits": 0,
+        "orcids_crossref_tested": 0,
+        "orcids_article_html_hits": 3,
+        "orcids_article_html_tested": 3
+      },
+      "host_type": "independent",
+      "cover_url": "https://revain.plusidsa.com/public/journals/1/cover_issue_3_es.jpg"
     },
     {
       "slug": "PEDIATRICA",
@@ -1206,7 +1428,8 @@
         "orcids_article_html_hits": 3,
         "orcids_article_html_tested": 3
       },
-      "cover_url": "https://camjol.info/public/journals/46/homepageImage_es.png"
+      "cover_url": "https://camjol.info/public/journals/46/homepageImage_es.png",
+      "host_type": "camjol"
     },
     {
       "slug": "rcs",
@@ -1252,7 +1475,8 @@
         "orcids_article_html_tested": 0,
         "orcids_article_html_hits": 0
       },
-      "cover_url": "https://camjol.info/public/journals/109/homepageImage_es_ES.png"
+      "cover_url": "https://camjol.info/public/journals/109/homepageImage_es_ES.png",
+      "host_type": "camjol"
     },
     {
       "slug": "UNAHINNOV",
@@ -1296,7 +1520,8 @@
         "orcids_article_html_tested": 3,
         "orcids_article_html_hits": 0
       },
-      "cover_url": "https://camjol.info/public/journals/48/homepageImage_es_ES.jpg"
+      "cover_url": "https://camjol.info/public/journals/48/homepageImage_es_ES.jpg",
+      "host_type": "camjol"
     }
   ]
 }

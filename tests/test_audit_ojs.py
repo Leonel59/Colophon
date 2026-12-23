@@ -124,7 +124,21 @@ class TestSnapshotIntegrity(unittest.TestCase):
         snap_slugs = [j["slug"] for j in journals]
         self.assertEqual(len(snap_slugs), len(set(snap_slugs)), "Duplicate slugs in snapshot")
         self.assertEqual(set(snap_slugs), cfg_slugs, "Snapshot slugs differ from config")
-        self.assertGreaterEqual(len(journals), 25, "Expected full verified HN CAMJOL catalog (>=25)")
+        self.assertGreaterEqual(len(journals), 29, "Expected 25 CAMJOL + verified independent HN journals (>=29)")
+
+        # Host-type breakdown matches live URLs (non-CAMJOL portals included!)
+        camjol_cnt = sum(1 for j in journals if j.get("host_type") == "camjol")
+        indep_cnt = sum(1 for j in journals if j.get("host_type") == "independent")
+        self.assertEqual(camjol_cnt + indep_cnt, len(journals), "Every journal must declare host_type")
+        self.assertGreaterEqual(camjol_cnt, 25)
+        self.assertGreaterEqual(indep_cnt, 4)
+        self.assertEqual(snap["summary"]["camjol_count"], camjol_cnt)
+        self.assertEqual(snap["summary"]["independent_count"], indep_cnt)
+        for j in journals:
+            if j["host_type"] == "camjol":
+                self.assertIn("camjol.info", j["url"])
+            else:
+                self.assertNotIn("camjol.info", j["url"], f"Independent journal must not point to camjol.info: {j['slug']}")
 
         # Every journal satisfies rubric math, URL validity, and check enum
         valid_states = {"ok", "warn", "bad"}
@@ -180,6 +194,8 @@ class TestWebIntegrity(unittest.TestCase):
         self.assertIn("92dvh", html, "Mobile modal should use dynamic viewport height")
         self.assertIn("touch-action: none", html, "3D lightbox should handle touch drag cleanly")
         self.assertIn("prefers-reduced-motion: reduce", html)
+        self.assertIn('data-f="camjol"', html)
+        self.assertIn('data-f="independent"', html)
         self.assertNotIn("®", html, "Unregistered trademark symbol must stay removed")
         self.assertNotIn("Astrolabe", html, "Colophon UI must remain standalone")
 

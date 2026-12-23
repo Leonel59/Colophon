@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T17:43:13Z",
-  "journals_count": 25,
-  "articles_saved": 231,
+  "generated_at": "2026-12-23T20:20:19Z",
+  "journals_count": 29,
+  "articles_saved": 271,
   "by_slug": {
     "CEIBA": {
       "window": "from=2024-01-01",
@@ -3042,6 +3042,514 @@
           "doi": "10.5377/rl.v1i1.24359",
           "url": "https://camjol.info/index.php/rl/article/view/24359",
           "pdf_url": "https://camjol.info/index.php/rl/article/view/24359/29866"
+        }
+      ]
+    },
+    "TEKNE": {
+      "window": "from=2024-01-01",
+      "total_in_window": 88,
+      "articles": [
+        {
+          "title": "Análisis de las motivaciones, los retos y limitaciones del sector de organizaciones sin fines de lucro en Honduras para la adopción del crowdfunding",
+          "authors": [
+            "Acosta, Natalie",
+            "Cerna Palacios, Mario",
+            "Acosta, Natalie",
+            "Cerna Palacios, Mario"
+          ],
+          "date": "2026-12-21",
+          "abstract": "Introduction. Crowdfunding strategies for the nonprofit sector in Honduras have been challenging for a long time. This research evaluates barriers, motivations, and responses from Honduran organizations, using diffusion of innovations theory as a sensitizing analytical framework to interpret and evaluate nonprofit organization leaders’ perceptions of crowdfunding adoption. Methods. This study took a qualitative approach, developing a thematic analysis of in-depth interviews with 20 nonprofit organization leaders to identify cultural, contextual, and institutional factors that define and influence decision-making in crowdfunding strategies. Results. A total of eight major themes emerged from the thematic analysis that describe the motivations, barriers, and responses associated with the adoption and non-adoption of crowdfunding: 1) sustainability, 2) international donations, 3) country’s context, 4) institutional weaknesses, 5) emerging donating culture, 6) outreach, 7) fundraising policy, and 8) communications. Conclusion. The study suggests that Hondurans’ decisions about adopting crowdfunding are not simply a matter of expanding or utilizing technology or innovation, but rather a series of cultural, political, and social factors that influence perceptions of trust and visibility, both internally and externally with donors. Several limitations should be considered when interpreting the findings of this study. Nevertheless, the study has practical implications as it highlights the need for more sensitive and adaptive approaches to crowdfunding adoption in Honduras compared to the realities of countries in the Global North.",
+          "doi": "10.69845/tekn.v4i2.585",
+          "url": "https://revistas.unitec.edu/tekne/article/view/585",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/585/631"
+        },
+        {
+          "title": "De la oferta a la puja: retención de competencia y rebaja relativa en la subasta inversa ecuatoriana",
+          "authors": [
+            "Cevallos Carrillo, Ginger Daniela"
+          ],
+          "date": "2026-12-21",
+          "abstract": "Introducción. La competencia en contratación pública depende no solo de cuántos proveedores presentan oferta, sino de cuántos conservan capacidad de competir económicamente. Este estudio analiza esa trayectoria en la Subasta Inversa Electrónica (SIE) ecuatoriana. Métodos. Se reconstruyeron 90.740 SIE iniciadas entre 2022 y 2025 con microdatos oficiales del Open Contracting Data Standard (OCDS) publicados por el Servicio Nacional de Contratación Pública (SERCOP). Tras criterios de adjudicación, cobertura, consistencia y validación del valor adjudicado, la muestra incluyó 77.907 procedimientos; 62.528 comenzaron con múltiples oferentes. Se estimaron modelos lineales con efectos fijos de entidad, CPC (Clasificación Central de Productos), período y participación inicial. Resultados. El 22,6% de los procedimientos con pluralidad inicial llegó a la oferta económica inicial con un participante. La rebaja media fue 6,72%, frente a 18,73% al conservar al menos dos. Ajustado por controles, reducirse a uno se asoció con 9,99 puntos porcentuales menos de rebaja (IC95%: -10,63 a -9,35). Incluso excluyendo los casos de un participante, 10 puntos adicionales de retención se asociaron con 2,55 puntos más de rebaja. Análisis y discusión. La competencia debe observarse como trayectoria institucional: la fase previa a la puja condiciona la pluralidad que disciplina el precio. Conclusión. La retención puede complementar indicadores de desempeño y alerta temprana sin constituir evidencia automática de irregularidad o corrupción.",
+          "doi": "10.69845/tekn.v4i2.658",
+          "url": "https://revistas.unitec.edu/tekne/article/view/658",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/658/633"
+        },
+        {
+          "title": "Rules, Data, and Virtues: Ethics of Artificial Intelligence from Leonardo Polo and the Patristic Tradition",
+          "authors": [
+            "Hernández Argueta, Claudio Andrés",
+            "Hernández Argueta, Claudio Andrés"
+          ],
+          "date": "2026-12-21",
+          "abstract": "Introduction. Machine ethics is usually framed as a technical choice between two strategies: explicit rules programmed from the top down, or behavior learned from data from the bottom up. Both share an anthropological assumption that is seldom examined. Objective: to critically review both approaches and their hybrid versions, and to propose a reading grounded in Leonardo Polo’s transcendental anthropology and the patristic doctrine of the image of God. Methods. critical narrative review with a hermeneutic approach to four bodies of literature (machine ethics, normative frameworks and the Honduran context, Polo’s works, and patristic and magisterial texts), using a comparative matrix and an extended causal layered analysis. Development. the top-down approach reduces ethics to norms, while the bottom-up approach reduces it to goods estimated from preferences. Polo’s ethics integrates goods, norms, and virtues, and shows that virtue, understood as the growth of the agent itself, cannot be transferred to an artifact. The tradition of Irenaeus, Gregory of Nyssa, Augustine, and John of Damascus locates the image of God in personal intelligence and freedom, not in computational capacity. Conclusion. the debate between rules and data leaves out virtue, which only persons can acquire; the ethics of artificial intelligence is therefore ultimately the ethics of the persons who design, deploy, and use it. With Honduras as a case, criteria for university education and public policies are proposed.",
+          "doi": "10.69845/tekn.v4i2.677",
+          "url": "https://revistas.unitec.edu/tekne/article/view/677",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/677/628"
+        },
+        {
+          "title": "Analysis of the holistic wellbeing programs of employees in the Honduran banking sector, in Tegucigalpa 2026r, in Tegucigalpa 2026",
+          "authors": [
+            "Corea Cruz, Fany Marleny",
+            "Betancourth, Edas",
+            "Martínez-Valladares, María Fernanda",
+            "Hernández Martínez, Martha"
+          ],
+          "date": "2026-11-18",
+          "abstract": "Introduction. Holistic well-being has established itself as a strategic factor in Honduras’s financial sector, serving as a pillar for the sustainability of both individuals and organizations. The purpose of this study was to assess financial sector employees’ perceptions of the components of corporate wellness programs and how these programs influence their quality of life at work. Methods. The research was based on the theories of Herzberg, Maslow, and Gartner’s model, employing a quantitative design using a structured survey validated with the content validity coefficient (CVC) and Cronbach’s alpha, which demonstrated the instrument’s reliability. Results. The findings show that intrinsic motivation, a sense of belonging, and job security are the strongest aspects, while stress management and pay equity are critical areas for improvement. Conclusions. Holistic well-being extends beyond the individual sphere, becoming an essential element for competitiveness, stability, and organizational culture in the Honduran financial sector, which not only contributes to the strengthening of human talent but also to the country’s economic and social sustainability.",
+          "doi": "10.69845/tekn.v4i1.591",
+          "url": "https://revistas.unitec.edu/tekne/article/view/591",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/591/623"
+        },
+        {
+          "title": "Monogamia, estatus y régimen político: una aproximación evolutiva a la desigualdad y la cooperación en América Latina",
+          "authors": [
+            "Guadagno, Facundo"
+          ],
+          "date": "2026-11-16",
+          "abstract": "Introduction. Reproductive norms, such as monogamy and polygyny, have been structural factors in the evolution of human social and political behavior. This study explores how cultural monogamy may influence the distribution of status, cooperation, and the form of political regimes in Latin America. Methods. Drawing on evolutionary psychology, scientific anthropology, and institutionalist political science, this study posits that monogamy tends to reduce male intrasexual competition and foster norms of trust and reciprocity that underpin democratic institutions. The study combines empirical evidence from the World Values Survey, Latinobarómetro, Varieties of Democracy, and the World Inequality Database, covering nine Latin American countries with diverse political and cultural trajectories. Results. The results show a positive association between the cultural internalization of monogamy, interpersonal trust, and egalitarian democracy, as well as a negative relationship between economic inequality and social cooperation. It is argued that the evolutionary mechanisms that limited dominance and promoted prestige throughout the history of the species continue to operate within modern institutional structures. Conclusion. Cultural monogamy, understood as an internalized egalitarian norm, thus emerges as an adaptive component that contributes to political stability and the reduction of structural inequality.",
+          "doi": "10.69845/tekn.v4i2.551",
+          "url": "https://revistas.unitec.edu/tekne/article/view/551",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/551/616"
+        },
+        {
+          "title": "The Prompt as a Digital Discursive Genre: Foundations for Its Critical Teaching in Foreign Language Educationn Language",
+          "authors": [
+            "Moreno Villalobos, Dionelio Jesús"
+          ],
+          "date": "2026-11-16",
+          "abstract": "Introduction. The expansion of generative artificial intelligence has turned prompt formulation into an everyday practice of reading, writing, and negotiation of meaning. In language education, however, prompting is often treated as a technique for obtaining better outputs rather than as a discursive, critical, and ethical practice. Methods. A theoretical-conceptual integrative literature review was conducted on artificial intelligence literacy, prompt literacy, second language writing, discourse genres, and digital literacies. The final corpus comprised 46 references, prioritizing work published from 2020 to 2026 together with earlier foundational sources. Results. The article argues that the prompt can be understood as an emerging digital discourse genre and proposes the PIDEA framework, built by integrating prior scholarship into five dimensions: situated purpose, linguistic and rhetorical instruction, iterative dialogue, critical evaluation, and responsible authorship. A pedagogical sequence and process-oriented assessment criteria are also outlined. Conclusion. Teaching prompting in foreign language education may strengthen metalinguistic awareness, pragmatic appropriateness, and learner agency when combined with verification, reflection, and authorial accountability.",
+          "doi": "10.69845/tekn.v4i2.655",
+          "url": "https://revistas.unitec.edu/tekne/article/view/655",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/655/621"
+        },
+        {
+          "title": "Desfinanciamiento estructural de las universidades públicas colombianas: una lectura desde la Nueva Gestión Pública, 1992-2026 1992-2026",
+          "authors": [
+            "Forero Siabato, Maria Fernanda"
+          ],
+          "date": "2026-11-16",
+          "abstract": "Introducción. El desfinanciamiento de las universidades públicas colombianas suele atribuirse a la austeridad fiscal general, sin identificar el mecanismo institucional específico que lo produce. Métodos. Mediante análisis histórico-documental de la normativa universitaria (1992-2026), literatura reciente (2021-2026) sobre financiamiento universitario colombiano e indicadores del Sistema Universitario Estatal, se operacionaliza la Nueva Gestión Pública (NGP) en cuatro dimensiones verificables, autonomización institucional, control por desempeño, cuasi-mercado y disciplina fiscal automática, y se examina su funcionamiento entre 1993 y 2026. Resultados. La indexación de los aportes estatales al Índice de Precios al Consumidor (IPC), desconectada del crecimiento real de las necesidades institucionales, generó un déficit acumulado que ninguna medida complementaria (Impuesto sobre la Renta para la Equidad [CREE], estampilla, IVA educativo) resolvió de forma sostenida, hasta que la Ley 2568 de 2026 reemplazó ese mecanismo por el Índice de Costos de la Educación Superior. Conclusión. El desfinanciamiento no fue un problema coyuntural, sino la consecuencia previsible de un diseño institucional específico, cuya corrección tardía por el propio Estado corrobora la interpretación causal propuesta.",
+          "doi": "10.69845/tekn.v4i2.657",
+          "url": "https://revistas.unitec.edu/tekne/article/view/657",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/657/622"
+        },
+        {
+          "title": "Inteligencia artificial, discurso de odio y libertad de expresión: estándares comparados de la Corte IDH y el TEDH",
+          "authors": [
+            "Cubero González, Ines Yadira"
+          ],
+          "date": "2026-09-15",
+          "abstract": "Introduction. This paper analyzes the legal and foundational framework of algorithmic moderation based on the antinomic tension between freedom of expression and hate speech. The relevance of this analysis lies in the need to unravel, from a dogmatic perspective, the categorical disruption caused by generative artificial intelligence as a mere technical tool within international law. Methods. A critical and comparative review of recent case law from the Inter-American Court of Human Rights and the European Court of Human Rights was conducted. Results. The findings reveal a divergence in standards: while the European system consolidates a due diligence model that extends criminal liability to account holders and platforms, the Inter-American system maintains a structural resistance to any form of preventive censorship in debates of public interest. Conclusion. Based on the arguments put forth by Cotino Hueso and Llansó, it can be concluded that responsibility for this regulatory codification in the digital ecosystem lies directly with social media platform owners and with individual users who violate the rules, rather than with the capabilities of AI itself. Delegating judgment to a binary algorithm creates opacity and a form of “hygienic cleansing” that sacrifices democratic pluralism by subordinating fundamental rights to a logic of neutralizing linguistic harm, devoid of legal hermeneutics.",
+          "doi": "10.69845/tekn.v4i2.608",
+          "url": "https://revistas.unitec.edu/tekne/article/view/608",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/608/615"
+        },
+        {
+          "title": "Clickbait Structural Strategies in Honduras: Commodification of Attention and Information in Mass Media",
+          "authors": [
+            "Cerna Palacios, Mario",
+            "Sarmiento Moncada, Jose A."
+          ],
+          "date": "2026-06-30",
+          "abstract": "Abstract. Introduction. This study examines clickbait as a strategy for capturing audiences’ attention in the Honduran media system through the lens of the attention economy and the political economy of communication. Methods. This quantitative content analysis evaluated &nbsp;tweets published by eight Honduran media outlets between February 24 and March 2, 2023. Six variables were operationalized: headline structure, news type, audiovisual elements, engagement, views, and media outlet type. Results. From the tweets evaluated, 39.7% reported characteristics appealing to clickbait. The chi-square test revealed no association between clickbait and higher levels of interaction. However, 92.3% of clickbait posts used URLs. Among the most used clickbait appeals were incomplete information in headlines and emotional appeals. Conclusion. The study reveals that, although clickbait is not a predominant practice, it is significant and presents a structured architecture of commodification (92% used URLs and emotional appeals), suggesting the commodification of communication processes into exchangeable goods and, therefore, competing for visibility and attention. Unlike in the Global North, where clickbait is used as an expansion strategy, in Honduras, it appears to have emerged as a survival strategy in response to a limited peripheral and advertising market.",
+          "doi": "10.69845/tekn.v4i1.589",
+          "url": "https://revistas.unitec.edu/tekne/article/view/1-8",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/1-8/609"
+        },
+        {
+          "title": "Relationship Between Generational Cohorts and Leadership Styles of Managers in the Honduran Maquila Sector",
+          "authors": [
+            "Banegas Ortéz, Astrid Daniela",
+            "Posas Benites, Jessmy Natalia",
+            "Martínez Figueroa, Mia Michelle",
+            "Licona Rivera, Soledad Lorena",
+            "Padilla-Sánchez, Gisssel"
+          ],
+          "date": "2026-06-30",
+          "abstract": "Introduction. Leadership in multigenerational work environments poses a challenge for organizations due to differences in values, communication styles, and decision-making processes across generations. The objective of this study was to analyze the types of multigenerational leadership in organizations in the maquiladora sector in San Pedro Sula and Choloma. This topic is relevant due to the coexistence of different generations within the same workplace, which influences how leadership is exercised and teams are managed. Methodology. The research approach is quantitative, employing a non-experimental cross-sectional design with a descriptive-correlational scope. Data was collected through a structured survey administered to executive-level leaders in the maquiladora sector, yielding a sample of 103 respondents. On the one hand, the predominant leadership styles are described, and on the other, the relationship between these styles and the characteristics associated with the different generations is analyzed. Results. The coexistence of various leadership styles is evidenced, highlighting autocratic, democratic, and a neutral tendency, which reflects leaders' adaptation to multigenerational work contexts. Furthermore, using the chi-square test, a strong relationship was identified between generations and the main contributions to leadership (p = 0.0001***), indicating that characteristics such as agility in the face of change, hierarchical authority, participatory collaboration, and concrete results vary by generation. Conclusion. The study reveals that these organizations are influenced by generational diversity, highlighting the importance of adapting leadership styles to improve organizational management and team performance.",
+          "doi": "10.69845/tekn.v4i1.611",
+          "url": "https://revistas.unitec.edu/tekne/article/view/611",
+          "pdf_url": "https://revistas.unitec.edu/tekne/article/view/611/611"
+        }
+      ]
+    },
+    "SALUS": {
+      "window": "from=2024-01-01",
+      "total_in_window": 25,
+      "articles": [
+        {
+          "title": "Epilepsia con patrón catamenial: primer reporte de caso en Honduras",
+          "authors": [
+            "Calix Enamorado, Karla Isabel",
+            "Navarro Turcios, Steven Josue",
+            "Cruz, Cyntia Paola",
+            "del Cid Durón, Alejandra María"
+          ],
+          "date": "2026-12-15",
+          "abstract": "La epilepsia catamenial (EC) se define como el aumento cíclico de la frecuencia de crisis epilépticas en relación temporal con fases específicas del ciclo menstrual. En Estados Unidos, se estimó que 1.7 mi lones de mujeres viven con epilepsia y que aproximadamente 40% presentan un patrón catamenial. Su fisiopatología se relacionó en las fluctuaciones cíclicas de las hormonas ováricas, este caso específicamente del estrógeno y progesterona y sus efectos sobre la excitabilidad neuronal. Cabe señalar que la EC no constituyó una entidad nosológica distinta en la mayoría de los casos, sino un patrón reproducible de exacerbación de crisis dentro de síndromes epilépticos establecidos. Herzog y colaboradores clasificaron la EC en tres patrones según el ciclo ovárico: perimenstrual (C1), periovulatorio (C2) y lúteo o anovulatorio (C3), los cuales reflejaron periodos de retirada relativa de progesterona o predominio estrogénico asociado con mayor susceptibilidad a crisis (1). Presentamos el caso de una mujer procedente de Tegucigalpa, Honduras, con antecedente de VIH y epilepsia sintomática crónica secundaria a toxoplasmosis, con crisis recurrentes posteriores atribuidas a neurocisticercosis. La paciente refirió un aumento constante de la frecuencia de crisis antes y durante la menstruación, patrón corroborado e identificado mediante una anamnesis detalada y compatible con exacerbación de patrón catamenial. Este caso se alineó con la evidencia publicada que respaldó la modulación hormonal de la susceptibilidad a crisis a lo largo del ciclo ovárico, y reforzó la exacerbación catamenial como un fenotipo epiléptico clínicamente relevante y poco reconocido.",
+          "doi": "10.63975/sev.91",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/91",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/91/44"
+        },
+        {
+          "title": "Factors Influencing the Implementation of the National Human Papillomavirus Vaccination Strategy in Guatemala: A Qualitative Study",
+          "authors": [
+            "Hernandez, Beatriz"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Introducción: La vacunación contra el virus del papiloma humano (VPH) constituye la principal estrategia de prevención primaria del cáncer cervicouterino. En Guatemala, la implementación de la estrategia nacional de vacunación requiere la coordinación de múltiples instituciones y enfrenta desafíos relacionados con la organización de los servicios, la disponibilidad de recursos y la aceptación de la vacuna por parte de la población. Objetivo: Analizar los factores que favorecen y limitan la implementación de la estrategia nacional de vacunación contra el virus del papiloma humano en Guatemala desde la perspectiva de actores clave involucrados en su planificación e implementación. Métodos: Se realizó un estudio cualitativo con enfoque fenomenológico. Se efectuaron entrevistas semiestructuradas a 24 actores clave pertenecientes al Ministerio de Salud Pública y Asistencia Social, el Instituto Guatemalteco de Seguridad Social, el Ministerio de Educación y organismos de cooperación internacional. Los participantes fueron seleccionados mediante muestreo por bola de nieve hasta alcanzar la saturación de la información. Las entrevistas fueron transcritas textualmente y analizadas mediante análisis temático siguiendo la metodología de Braun y Clarke, utilizando el software ATLAS.ti versión 23. Resultados: El análisis permitió identificar tres dimensiones principales que condicionan la implementación de la estrategia nacional de vacunación contra el VPH: gobernanza institucional, capacidad operativa y aceptación comunitaria. La coordinación interinstitucional, el liderazgo del Ministerio de Salud Pública y la vacunación escolar fueron identificados como fortalezas del programa. Entre las principales limitaciones destacaron las restricciones de recursos humanos y financieros, las d",
+          "doi": "10.63975/sev.100",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/100",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/100/45"
+        },
+        {
+          "title": "Sobrevida de pacientes pediátricos con Linfoma de Hodgkin en Hospital Escuela, Tegucigalpa, 2010-2019",
+          "authors": [
+            "Aguilar Molina, Clarissa Lizeth",
+            "Mayorga Marín, Francisco"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Objetivo: Estimar la supervivencia global de los pacientes pediátricos con Linfoma de Hodgkin (LH) atendidos en el Hospital Escuela (HE) de Tegucigalpa, Honduras, entre 2010 y 2019, y describir sus características clínicas. Materiales y métodos: Estudio de cohorte retrospectivo de 120 pacientes de 0 a 18 años diagnosticados y tratados en el Servicio de Hemato-Oncología Pediátrica entre enero de 2010 y febrero de 2019, sin exclusiones. Los datos provienen del registro institucional, con cierre el 2 de abril de 2019. La supervivencia global se definió como el tiempo desde el diagnóstico hasta la muerte por cualquier causa y se estimó con el método de Kaplan-Meier (IC95%); los subgrupos se compararon con la prueba de log-rank. Resultados: La mediana de edad fue 11,5 años (RIC 7,3-14,5); 73,3% eran varones. El estadio III fue el más frecuente (35,0%), 48,3% presentó síntomas B y la celularidad mixta fue el subtipo más común (38,3%; histología sin dato en 15,0%). Se registraron 8 defunciones (6,7%) y 112 pacientes censurados, 46 de elos perdidos en el seguimiento o con abandono. La mediana de seguimiento fue de 32 meses. La supervivencia global a 5 años fue de 90,6% (IC95% 82,0 95,2). No hubo diferencias significativas según estadio (p=0,882) ni síntomas B (86,9% con síntomas B frente a 94,3% sin elos; p=0,147). Conclusiones: La supervivencia global estimada a 5 años fue de 90,6%, con un intervalo amplio por el número reducido de eventos y el seguimiento corto. El estudio es retrospectivo, unicéntrico y con pérdidas de seguimiento, y no permite evaluar la eficacia de los esquemas de tratamiento",
+          "doi": "10.63975/sev.109",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/109",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/109/46"
+        },
+        {
+          "title": "Determinantes Sociodemográficos y Percepción de la Violencia de Pareja en Puérperas del Hospital San Felipe",
+          "authors": [
+            "Ochoa Fletes, Carlos Alberto",
+            "Turcios Hernandez, Yessica Rubenia"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Objetivo: Analizar el impacto de las variables sociodemográficas en la percepción de la violencia de pareja en pacientes puérperas atendidas en el Hospital San Felipe de Tegucigalpa, Honduras.Metodología: Estudio cuantitativo, correlacional y transversal realizado en una muestra representativa de N=357 puérperas. Se recolectaron datos sociodemográficos y de reconocimiento del abuso mediante un cuestionario estructurado. El análisis bivariado y el contraste de hipótesis se realizaron utilizando la prueba de Chi-cuadrado de Pearson (X2), estableciendo un nivel de significancia estadística de p &lt; 0.05.Resultados: Se identificó una marcada brecha en la percepción del abuso: mientras el 96% reconoció la violencia física, solo el 18% identificó el control digital y psicológico como agresión. Existió una asociación estadísticamente significativa entre la baja escolaridad y la incapacidad de identificar el control (p = 0.0006), así como entre la edad adolescente (&lt;18 años) y la confusión de conductas de coacción con afecto (p = 0.0041). La paridad no mostró influencia significativa (p = 0.562). Las mujeres en unión libre normalizaron más el control (82%), pero paradójicamente mostraron la mayor apertura a recibir orientación profesional (60%, p = 0.0266).Conclusiones: La violencia psicológica se encuentra profundamente invisibilizada en la población del Hospital San Felipe, agravada por la juventud y la baja escolaridad. El periodo puerperal en unión libre representa una ventana de oportunidad única para la intervención hospitalaria primaria.",
+          "doi": "10.63975/sev.110",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/110",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/110/47"
+        },
+        {
+          "title": "Desenlaces Obstetricos en preeclampsia versus sindrome de HELLP: estudio comparativo en un hospital de referencia hondureño",
+          "authors": [
+            "Abrego Rodriguez, Astrid Nicole",
+            "Hernández Hernández, Saúl Osmán"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Introducción: La preeclampsia y el síndrome de HELLP se relacionan con complicaciones maternas y perinatales. Comparar sus desenlaces aporta información para la atención en hospitales de referencia. Objetivo: Comparar los desenlaces obstétricos y perinatales en pacientes con preeclampsia y síndrome de HELLP atendidas en el Hospital Nacional Dr. Mario Catarino Rivas, Honduras, durante 2023–2024. Materiales y métodos: Estudio observacional, retrospectivo y comparativo de 184 pacientes, 92 por grupo, seleccionadas mediante muestreo no probabilístico por conveniencia. Se revisaron expedientes clínicos. Se calcularon frecuencias y porcentajes sobre los registros válidos y se aplicaron chi cuadrado de Pearson o pruebas exactas, según correspondiera. Resultados: La distribución de la edad gestacional al parto difirió entre los grupos (p = 0,007); el parto pretérmino se registró en el 50,0 % de HELLP y el 29,3 % de preeclampsia. HELLP presentó mayores proporciones de cesárea (75,0 % frente a 28,3 %; p &lt; 0,001), hemorragia posparto (44,6 % frente a 25,0 %; p = 0,005), fala orgánica (16,5 % frente a 1,1 %; p &lt; 0,001) y coagulación intravascular diseminada (16,3 % frente a 3,3 %; p = 0,003). También se observaron diferencias en la distribución del peso al nacer (p = 0,014) y del APGAR al primer y quinto minuto (p = 0,005 y p = 0,004). No se detectaron diferencias estadísticamente significativas en eclampsia (p = 0,532) ni ingreso a UCI materna (p = 0,096). Conclusiones: En esta muestra, HELLP se asoció con mayores proporciones de cesárea y determinadas complicaciones maternas, así como con diferencias en los desenlaces perinatales. Las comparaciones fueron bivariadas y no permiten establecer causalidad",
+          "doi": "10.63975/sev.112",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/112",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/112/48"
+        },
+        {
+          "title": "Gasto en salud como una medida adicional en estudios de costo-efectividad en paises desiguales",
+          "authors": [
+            "Hernandez, Beatriz"
+          ],
+          "date": "2026-07-07",
+          "abstract": "La carta al editor plantea que, en países con alta desigualdad como Guatemala, el uso exclusivo del PIB per cápita como umbral en estudios de costo-efectividad puede no reflejar la verdadera capacidad del sistema de salud para financiar intervenciones. A partir de un análisis realizado en el marco de un estudio sobre la eficiencia de la vacunación contra el VPH, se evidencia una marcada brecha entre el PIB per cápita y el gasto real en salud por habitante. Con base en esta observación, se propone que el gasto en salud per cápita sea considerado como un indicador complementario en evaluaciones económicas, con el fin de ofrecer una aproximación más realista y contextualizada para la toma de decisiones en salud pública y la sostenibilidad de intervenciones preventivas en países de ingresos medios.",
+          "doi": "10.63975/sev.65",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/65",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/65/28"
+        },
+        {
+          "title": "Cuando Enseñar No Enseña: Límites de las Exposiciones Estudiantiles en Educación Médica",
+          "authors": [
+            "Solano, Jhiamluka",
+            "Henriquez, Genesis S.",
+            "Quiroz Pineda, Jerson Neil"
+          ],
+          "date": "2026-07-07",
+          "abstract": "En Honduras, la educación médica continúa marcada por una tensión entre prácticas tradicionales y enfoques basados en evidencia. Una de las estrategias más extendidas es la delegación de la enseñanza en los estudiantes mediante exposiciones orales, frecuentemente justificada por la premisa de que enseñar favorece el aprendizaje. Sin embargo, la evidencia disponible no respalda su uso como método central de enseñanza. A diferencia del aprendizaje activo estructurado, las exposiciones estudiantiles suelen carecer de guía experta, retroalimentación y alineación pedagógica, lo que limita su efectividad. Desde la teoría de la carga cognitiva, asignar funciones docentes a estudiantes novatos incrementa la carga extrínseca y compromete el aprendizaje significativo. Aunque existen beneficios contextuales para el estudiante expositor, no se ha demostrado una mejora consistente en el aprendizaje de la audiencia. En educación médica, esto implica riesgos relevantes, incluyendo la consolidación de errores conceptuales. Su uso debería restringirse a contextos estructurados y niveles avanzados de formación.",
+          "doi": "10.63975/sev.66",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/66",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/66/29"
+        },
+        {
+          "title": "Descompresión y curetaje como tratamiento del ameloblastoma convencional folicular en paciente pediátrico: reporte de caso.",
+          "authors": [
+            "Guifarro Sierra, Juan José",
+            "Flores, Selvin A.",
+            "Arambú, Claudette",
+            "Zapata Ochoa, Diego"
+          ],
+          "date": "2026-07-07",
+          "abstract": "El ameloblastoma convencional, patrón folicular, es una neoplasia odontogénica benigna de comportamiento localmente agresivo cuya presentación en pacientes pediátricos es infrecuente y representa un desafío terapéutico, dado el impacto potencial de los abordajes radicales sobre el crecimiento óseo y la dentición en desarrollo. Se reporta el caso de un paciente masculino de 10 años de edad que acudió a consulta por aumento de volumen y asimetría facial de seis meses de evolución, acompañado de dolor y parestesia del labio inferior derecho. El estudio imagenológico mediante radiografía panorámica y tomografía computarizada de haz cónico (CBCT) evidenció una lesión radiolúcida unilocular de 54.8 × 27.9 mm, de bordes definidos, con adelgazamiento cortical sin perforación franca, desplazamiento de los dientes 4.7 y 4.8, comprometiendo la rama y el cuerpo de la hemimandíbula derecha. El diagnóstico se estableció mediante biopsia incisional, confirmando un ameloblastoma convencional, patrón folicular. El abordaje terapéutico inició con la extracción de los órganos dentarios 4.6 y 4.7 y colocación de dispositivo de drenaje mediante sonda Foley calibre 16 French, manteniéndose durante ocho meses con controles clínicos y radiográficos mensuales, observándose reducción progresiva de la lesión estimada mediante radiografía panorámica. A los ocho meses de iniciada la descompresión, se realizó enucleación y curetaje con extracción del germen del 4.8, preservando la continuidad mandibular. Durante el seguimiento postoperatorio de 14 meses, el control radiográfico mostró neoformación ósea completa del lecho quirúrgico sin signos de recidiva, con resolución subjetiva de la parestesia y la asimetría facial. Este caso sugiere que la descompresión prolongada seguida de enucleación y cureta",
+          "doi": "10.63975/sev.67",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/67",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/67/31"
+        },
+        {
+          "title": "Pertinencia de las referencias obstétricas en embarazos de alto riesgo en un centro de primer nivel de atención en Honduras",
+          "authors": [
+            "Deras Valladares, Hector Manuel",
+            "Ruglas, Karen"
+          ],
+          "date": "2026-07-07",
+          "abstract": "Introducción: La adecuada referencia de embarazos de alto riesgo desde el primer nivel de atención es fundamental para reducir la morbimortalidad materna y perinatal. La pertinencia de la referencia constituye un indicador de calidad en la toma de decisiones clínicas, al reflejar la concordancia entre la condición clínica de la paciente y los criterios establecidos en normativas nacionales. Objetivo: Determinar la pertinencia de las referencias obstétricas en pacientes embarazadas atendidas en un centro de primer nivel de atención en Honduras. Materiales y métodos: Se realizó un estudio cuantitativo, observacional y transversal en la Sala Materno Infantil del Vale de Sesecapa, Honduras, durante el período diciembre de 2023 a diciembre de 2024. Se incluyeron 100 expedientes clínicos de pacientes embarazadas referidas. La pertinencia se definió según criterios de la normativa nacional para la atención materno-neonatal. Se realizó análisis descriptivo y bivariado. Se aplicaron la prueba exacta de Fisher, chi-cuadrado y el análisis de residuos estandarizados ajustados. Se consideró significancia estadística p &lt; 0.05. Resultados: El 58% de las referencias fueron clasificadas como pertinentes. Se evidenció asociación significativa entre la pertinencia y el diagnóstico obstétrico agrupado (Chi-cuadrado,p&lt;0.001). Se evidenció asociación significativa entre la pertinencia de la referencia y el diagnóstico obstétrico agrupado (p &lt; 0.001). Las alteraciones del líquido amniótico y las enfermedades maternas se asociaron con mayor frecuencia de notificaciones no pertinentes, mientras que la prematuridad/cérvix, el compromiso fetal y la gestación múltiple se asociaron con mayor pertinencia. Conclusiones: La mayoría de las referencias obstétricas fueron pertinentes según crite",
+          "doi": "10.63975/sev.69",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/69",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/69/32"
+        },
+        {
+          "title": "Factores de riesgo asociados a diabetes gestacional en pacientes embarazadas atendidas en el Hospital Mario Catarino Rivas durante el periodo 2024–2025.",
+          "authors": [
+            "Boquín Licona, Andrea Celeste",
+            "Hernández Hernández, Saúl Osmán",
+            "Ruglas, Karen"
+          ],
+          "date": "2026-07-07",
+          "abstract": "Resumen: Objetivo: Identificar los factores de riesgo asociados a diabetes gestacional en pacientes embarazadas atendidas en el Hospital Mario Catarino Rivas durante el periodo 2024–2025. Materiales y métodos: Estudio observacional, analítico, de corte transversal. Se incluyeron 370 pacientes embarazadas atendidas en el servicio de Ginecología y Obstetricia mediante muestreo no probabilístico consecutivo. Se recolectaron variables sociodemográficas, clínicas y obstétricas a partir de expedientes clínicos. Se realizó análisis descriptivo y bivariado para identificar asociaciones entre factores de riesgo y diabetes gestacional. Resultados: La prevalencia de diabetes gestacional fue de 44,6%. Seidentificaron como factores asociados estadísticamente significativos la obesidad (48,5% en el grupo con DG frente a 17,1%sin DG), la multiparidad (63,6% vs. 35,1%), el control prenatal inadecuado (70,9% vs. 12,2%) y los antecedentes familiares dediabetes melitus tipo 2 (82,4% vs. 28,3%). Las pacientes con diabetes gestacional presentaron mayor frecuencia decesárea (67,9%) y macrosomía fetal (52,1%) Conclusión: La elevada frecuencia de diabetes gestacional observada reflejauna importante carga de riesgo metabólico en las pacientes embarazadas atendidas en un hospital de referencia nacional.La identificación temprana de factores de riesgo y el fortalecimiento de la vigilancia prenatal podrían contribuir a disminuircomplicaciones maternas y neonatales",
+          "doi": "10.63975/sev.70",
+          "url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/70",
+          "pdf_url": "https://revistas.unicah.edu/index.php/salus-et-vita/article/view/70/30"
+        }
+      ]
+    },
+    "SAPIENTIA": {
+      "window": "from=2024-01-01",
+      "total_in_window": 21,
+      "articles": [
+        {
+          "title": "Análisis de brechas educativas entre la clase ideal del estudiante y la del docente: Una investigación sobre convergencias, divergencias y mecanismos para el alineamiento constructivo",
+          "authors": [
+            "Núñez Cálix, J. Jairo"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Objetivo. El estudio analizó las brechas entre la clase ideal descrita por estudiantes y por docentes de una universidad privada multicampus de Honduras, con el fin de identificar convergencias y divergencias en sus expectativas pedagógicas. Método. Se aplicó un diseño mixto secuencial a 166 estudiantes y 34 docentes; las respuestas abiertas a una pregunta objetivo espejada se sometieron a codificación de Gioia simétrica, a un joint display estudiante-docente y a un análisis de cuadrantes adaptado del Importance-Performance Analysis. Resultados. Ambos colectivos convergen únicamente en pedagogía activa (42.8% frente a 35.3%); los estudiantes demandan anclaje en la realidad profesional (42.2%) que los docentes apenas mencionan (5.9%), mientras que los docentes priorizan condiciones materiales (41.2%) y tecnología avanzada (20.6%) que los estudiantes rara vez evocan. La divergencia no es de oposición sino de lógica: el docente razona en términos de insumos de enseñanza y el estudiante en términos de productos significativos de aprendizaje. Conclusiones. La brecha constituye una fala de alineamiento constructivo que cinco mecanismos pedagógicos, jerarquizados por evidencia meta-analítica, permiten cerrar; además, los estudiantes de mayor edad demandan más anclaje y los docentes con más experiencia convergen con la lógica estudiantil, lo que revela una brecha intradocente entre etapas de la trayectoria.",
+          "doi": "10.63975/sp.93",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/93",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/93/39"
+        },
+        {
+          "title": "Psicoeducación y Formación Permanente del Clero: claves para fortalecer la dimensión humano-afectiva “Un corazón limpio, de una buena conciencia y una fe sincera” (1 Timoteo 1,5)",
+          "authors": [
+            "Padilla Tovar, Jesus Gerardo"
+          ],
+          "date": "2026-12-15",
+          "abstract": "La formación integral del clero requiere atender no solo la actualización teológica, sino también la dimensión humano-afectiva, considerada la base para un ejercicio sano y auténtico del ministerio sacerdotal. La psicoeducación se presenta como una herramienta valiosa para favorecer el autoconocimiento, la regulación emocional, la empatía y la prevención de conductas disfuncionales. Este trabajo propone integrar la psicoeducación en la formación permanente del clero para fortalecer la salud integral de los presbíteros y responder a los desafíos culturales, pastorales y personales de la actualidad. El texto destaca tres claves formativas: el acompañamiento, entendido como un proceso de escucha y cercanía que favorece el discernimiento; el crecimiento personal, orientado al desarrollo de la madurez humana y afectiva; y la renovación, que revitaliza la vocación y el sentido del ministerio. Estas dimensiones deben articularse mediante equipos interdisciplinarios que integren psicología, pastoral y espiritualidad. Asimismo, se subraya que la formación permanente es una necesidad pastoral y humana ante problemáticas como la soledad sacerdotal, el desgaste emocional, las crisis vocacionales y la pérdida de sentido. La incorporación de procesos psicoeducativos, acompañamiento y espacios de fraternidad puede contribuir a construir presbiterios más saludables, fortaleciendo tanto el bienestar del sacerdote como la credibilidad y misión evangelizadora de la Iglesia.",
+          "doi": "10.63975/sp.94",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/94",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/94/40"
+        },
+        {
+          "title": "De los studia generalia a la UNICAH: evolución histórica de las universidades católicas y su inserción en Honduras.",
+          "authors": [
+            "Villela , Gustavo"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Esta investigación analiza la evolución histórica de las universidades católicas desde el studium generale medieval hasta su concreción en Honduras mediante la UNICAH (1992), para comprender su papel en la educación superior latinoamericana y su inserción en el contexto hondureño. Mediante la revisión documental de fuentes primarias (bulas, cédulas, Ex Corde Ecclesiae, CELAM) y secundarias, el análisis se estructuró en etapas: surgimiento europeo, implantación colonial, tensiones con el liberalismo y el caso hondureño. La universidad católica nació vinculada al conocimiento y fe, consolidándose en América Latina como proyecto imperial y evangelizador. Honduras muestra una tradición previa (Colegio Tridentino de Comayagua), pero es la UNICAH —fundada por la Arquidiócesis de Tegucigalpa— la que materializa plenamente el modelo confesional en sintonía con la Doctrina Social de la Iglesia, ODUCAL y RUCAC, y representa la continuidad de una tradición eclesial que enfrenta los desafíos del pluralismo y la secularización como espacio de diálogo fe-cultura y formación ética.",
+          "doi": "10.63975/sp.97",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/97",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/97/42"
+        },
+        {
+          "title": "De distintos a indivisibles: transiciones igualitarias en la evolución hacia la complejidad biológica y sociotecnológica",
+          "authors": [
+            "Herrera-Paz, Edwin Francisco"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Major evolutionary transitions in individuality (METIs) explain the emergence of new levels of biological organization through the integration of previously autonomous entities. Traditionally, these transitions are classified as fraternal, involving initially similar units, or egalitarian, involving evolutionarily distinct entities. This article proposes that egalitarian transitions constitute a recurring principle in the evolution toward biological and sociotechnological complexity. Representative examples are examined, ranging from hypothetical prebiotic associations between peptides and nucleic acids, offering an alternative perspective to the exclusive RNA World model, to the endosymbiotic origin of the eukaryotic cell, holobionts, the domestication of plants and animals, and the emerging integration between humans and artificial intelligence. I argue that sustained cooperation among distinct entities promotes functional redistribution, specialization, component simplification, increasing interdependence, and the progressive loss of autonomy, ultimately enabling the emergence of new evolutionary individuals and expanding the evolutionary space available for subsequent transitions. Furthermore, I propose that cooperative relationships may arise from initially antagonistic interactions through gradual processes of coadaptation. Collectively, these observations suggest that egalitarian transitions represent a general mechanism by which evolution increases the complexity, efficiency, and energetic and informational processing capacity of biological and sociotechnological systems.",
+          "doi": "10.63975/sp.98",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/98",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/98/41"
+        },
+        {
+          "title": "Autopercepción de competencias en estudiantes de medicina durante el internado y servicio social en la Universidad Católica de Honduras en 2026.",
+          "authors": [
+            "Peñalva Matute, Dora Marina",
+            "Rodríguez Panteleeva , Sofia",
+            "Villalobos Raudales, Laura",
+            "Contreras Umanzor, Sandra Olimpia",
+            "Recinos Beltran, Roberto Antonio"
+          ],
+          "date": "2026-12-15",
+          "abstract": "El objetivo del estudio fue identificar la autopercepción de competencias en estudiantes de medicina durante internado y servicio social en la Universidad Católica de Honduras. El enfoque fue cuantitativo, alcance descriptivo, diseño no experimental tipo transversal, la muestra fue de 190 participantes del Campus San Pedro y San Pablo. El instrumento fue de elaboración propia, con 27 indicadores que midieron 3 competencias: conceptuales, procedimentales y actitudinales mediante escala Likert. El 66.8% correspondió al sexo femenino y 33.2% masculino; 56.3% realizaba servicio social y 43.7% internado rotatorio. En las competencias conceptuales, se obtuvo en la categoría \"totalmente de acuerdo\" el uso responsable de herramientas de inteligencia artificial (63.2%), capacidad para relacionar el conocimiento médico (63.7%), identificación de signos y síntomas (63.2%) y evaluación crítica de la información científica (60.0%). En las competencias procedimentales, los estudiantes reportaron altos niveles de confianza en elaboración adecuada de epicrisis (66.3%), ejecución de procedimientos con destreza (60.0%) y aplicación de normativas institucionales (58.9%); y; en las competencias actitudinales, señalaron estar \"totalmente de acuerdo\" con valorar el trabajo colaborativo (71.6%), reflexionar sobre áreas de mejora (70.0%), adaptar su comunicación a necesidades del paciente (68.9%), respetar la autonomía del paciente (68.4%), actualización profesional continua (68.4%) y principios de beneficencia y no maleficencia en toma de decisiones (67.9%). En conclusión, los estudiantes presentan una autopercepción favorable de competencias necesarias para el ejercicio médico. Empero, la identificación de áreas de mejora proporciona información para orientar ajustes curriculares y fortalece",
+          "doi": "10.63975/sp.107",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/107",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/107/43"
+        },
+        {
+          "title": "Estrategias de resiliencia empresarial en la pequeña y mediana empresa durante la pandemia de COVID-19 en Tegucigalpa",
+          "authors": [
+            "Solórzano Núñez, Tirza Maribel",
+            "Espinal Rodas, Ludwing Nelson",
+            "Raudales Godoy , Lidia Gabriela",
+            "González Reyes, Emily Stephania",
+            "Valladares Reyes, Edwin Camilo"
+          ],
+          "date": "2026-09-11",
+          "abstract": "Objetivo: Analizar las estrategias de resiliencia empresarial adoptadas por las pequeñas y medianas empresas (PYMES) en Tegucigalpa durante la pandemia de COVID-19. Método: Se empleó un enfoque cuantitativo, con alcance descriptivo correlacional y diseño no experimental transversal. La muestra estuvo conformada por 262 PYMES de Tegucigalpa. Se evaluaron cinco dimensiones de resiliencia: adaptabilidad y flexibilidad organizacional, capacidad de respuesta a crisis, innovación y aprendizaje organizacional, recursos financieros, y resiliencia personal del líder empresarial. Resultados: Los hallazgos indican asociaciones inversas débiles entre el sector y las dimensiones de resiliencia analizadas. Se identifican tendencias inversas significativas, aunque de magnitud limitada, específicamente en la capacidad de respuesta a crisis y los recursos financieros y estratégicos. Estos resultados sugieren la necesidad de profundizar en las interacciones entre las características del sector y las estrategias de resiliencia. Conclusiones: Los resultados obtenidos pueden orientar tanto al sector empresarial en el diseño de programas de fortalecimiento empresarial como a las instituciones gubernamentales en la formulación de políticas públicas para mejorar la resiliencia de las Pymes en Tegucigalpa, un sector clave para la economía hondureña.",
+          "doi": "10.63975/sp.30",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/30",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/30/34"
+        },
+        {
+          "title": "Hacia un marco contextualizado para la integración de inteligencia artificial en la educación superior hondureña: lecciones de la literatura internacional",
+          "authors": [
+            "Menjivar Montes de Oca, Carlo Marcello"
+          ],
+          "date": "2026-09-11",
+          "abstract": "Objetivo: Este artículo propone un marco conceptual preliminar para orientar la integración de inteligencia artificial generativa en la educación superior hondureña, fundamentado en una revisión narrativa de literatura internacional publicada entre 2020 y 2025. Método: La búsqueda se realizó de manera iterativa en bases académicas y repositorios institucionales, complementada con rastreo de referencias. Se analizaron veintitrés fuentes que documentan adopción institucional, percepciones docentes, marcos pedagógicos y experiencias regionales, distinguiendo entre estudios revisados por pares, reportes de organismos especializados y documentos de política pública. Hallazgos principales: Los hallazgos sugieren que la resistencia docente se asocia más con la ausencia de marcos pedagógicos claros y alfabetización conceptual que con un rechazo tecnológico; que los modelos de capacitación que priorizan la comprensión de cómo funciona la herramienta antes que su uso instrumental reportan mayor adopción sostenida; y que América Latina mantiene una respuesta institucional fragmentada. Conclusiones: Para Honduras, las experiencias internacionales ofrecen orientaciones adaptables, pero su implementación efectiva requiere investigación empírica local que actualmente no existe. Limitaciones: Este trabajo no incluye datos primarios sobre el contexto hondureño y debe entenderse como un marco conceptual preliminar sujeto a validación.",
+          "doi": "10.63975/sp.41",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/41",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/41/35"
+        },
+        {
+          "title": "De moléculas a sociedades complejas: las restricciones de escala en la evolución a la complejidad",
+          "authors": [
+            "Herrera-Paz, Edwin Francisco"
+          ],
+          "date": "2026-09-11",
+          "abstract": "Los sistemas biológicos y sociotecnológicos evolucionan de configuraciones simples a complejas. Este trabajo plantea que las transiciones evolutivas mayores en individualidad (TEMI) ocurren cuando los sistemas alcanzan restricciones de escala derivadas de relaciones alométricas y físicas, lo que limita la evolución de la complejidad dentro de un nivel organizacional. Mediante ejemplos que van desde moléculas hasta sociedades humanas, se analiza cómo variables relacionadas con el intercambio de materia y energía, el transporte interno y la coordinación funcional escalan de forma no lineal con el crecimiento del sistema, generando ventajas iniciales, pero también límites estructurales. La transición evolutiva de una simple población de elementos a un individuo de orden superior suele darse en tamaños intermedios, donde los sistemas comienzan a experimentar saturación funcional debido a restricciones alométricas. En lugar de detenerse el crecimiento, la complejidad se redistribuye a un nivel superior mediante integración, cooperación y división del trabajo, como ocurre en la transición de moléculas a células, de células a organismos multicelulares, de insectos a colonias eusociales, y de mamíferos a sociedades humanas complejas. Así, las restricciones de escala explican la aparición recurrente de nuevos niveles de organización en sistemas biológicos y sociotecnológicos.",
+          "doi": "10.63975/sp.81",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/81",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/81/36"
+        },
+        {
+          "title": "Nasoangiofibroma juvenil y protocolo EMGS-MURILLO",
+          "authors": [
+            "Guifarro Sierra, Juan José",
+            "Mendez Romero, Elmer Roberto"
+          ],
+          "date": "2026-09-11",
+          "abstract": "Objetivo: Describir las características clínicas, quirúrgicas y perioperatorias de una serie retrospectiva de pacientes con angiofibroma nasofaríngeo juvenil tratados mediante el Protocolo EMGS-MURILLO en un hospital público con recursos tecnológicos limitados. Materiales y métodos: Se realizó un estudio observacional, retrospectivo y descriptivo de 20 pacientes con diagnóstico histopatológico confirmado de angiofibroma nasofaríngeo juvenil, intervenidos en el Servicio de Cirugía Oral y Maxilofacial del Hospital Escuela, Tegucigalpa, Honduras, durante un período de cinco años. Todos los pacientes fueron tratados mediante el Protocolo EMGS-MURILLO, que integra ligadura de la arteria carótida externa ipsilateral e infiltración intratumoral de ácido tranexámico y peróxido de hidrógeno en proporción 1:1. Se incluyeron cuatro casos ilustrativos con registro fotográfico quirúrgico completo. Resultados: La edad media fue de 18,9 ± 3,9 años; 17/20 pacientes fueron del sexo masculino y 3/20 del sexo femenino. El abordaje Weber-Ferguson se empleó en 11/20 casos y otro abordaje transfacial en 9/20. El tiempo quirúrgico promedio fue de 116,3 ± 29,1 minutos y el sangrado intraoperatorio promedio fue de 138,8 ± 41,6 mL. Se documentaron complicaciones postoperatorias en 2/20 pacientes: una infección tardía y una exposición de material de osteosíntesis. No se registró necesidad de transfusión sanguínea ni recurrencia tumoral durante el seguimiento consignado. Conclusiones: El Protocolo EMGS-MURILLO mostró un perfil hemostático favorable y una baja frecuencia de complicaciones en el manejo quirúrgico abierto del angiofibroma nasofaríngeo juvenil.",
+          "doi": "10.63975/sp.85",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/85",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/85/38"
+        },
+        {
+          "title": "Más allá de la memorización: percepciones estudiantiles sobre aprendizaje significativo en la universidad",
+          "authors": [
+            "Núñez Cálix, J. Jairo"
+          ],
+          "date": "2026-09-11",
+          "abstract": "Pese a tres décadas de retórica sobre innovación educativa, la experiencia universitaria sigue tensionada entre la reproducción memorística y la promesa del aprendizaje significativo. Este estudio examina, desde la voz situada del estudiante, qué configuraciones pedagógicas activan el aprendizaje real en la universidad hondureña. Se aplicó una encuesta cualitativa con preguntas abiertas a 173 estudiantes universitarios de la Universidad Católica de Honduras (UNICAH), distribuidos en once campus y cinco departamentos del país, complementada con un análisis bibliométrico de 20 artículos indexados Q1–Q2 (2018–2026) sobre aprendizaje activo y significativo. El análisis siguió un diseño mixto secuencial exploratorio: codificación temática inductiva, frecuencia léxica y triangulación con literatura. Los resultados muestran que el 34.1 % de los estudiantes asocia el aprendizaje real con la aplicación práctica, el 17.3 % con dinámicas y participación, y el 9.8 % con ejemplos y casos reales; solo el 5.2 % menciona explicación docente o retroalimentación como vector primario. La memorización es reconocida como necesaria pero insuficiente cuando no se conecta con comprensión, aplicación o reflexión. Los ha lazgos convergen con la evidencia internacional sobre la superioridad pedagógica del aprendizaje activo y sugieren cinco principios de rediseño: experiencia situada, evaluación auténtica, ritmo metacognitivo, retroalimentación formativa y mediación docente como diseñador de significado. Se discuten implicaciones para la docencia universitaria y para el diseño de tecnologías educativas asistidas por inteligencia artificial.",
+          "doi": "10.63975/sp.90",
+          "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/90",
+          "pdf_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/article/view/90/37"
+        }
+      ]
+    },
+    "RVI": {
+      "window": "from=2024-01-01",
+      "total_in_window": 31,
+      "articles": [
+        {
+          "title": "Proyecto sociocultural «MÁS VIDA»: buenas prácticas educativas para un envejecimiento activo y saludable desde una cátedra universitaria cubana",
+          "authors": [
+            "Neyra Corales, Aleida",
+            "Nápoles Neyra, Nayalis",
+            "Nápoles Hechavarría, Pedro Iradis"
+          ],
+          "date": "2026-12-15",
+          "abstract": "Population ageing in Cuba, where 24.4% of inhabitants were aged 60 or over at the end of 2023, calls for educational responses that promote active and healthy ageing, especially in semi-rural settings with limited community provision. This study aimed to systematise the good educational practices developed by the “Màs Vida” Sociocultural Project, coordinated by the University Chair for Older Adults at the San Luis Municipal University Centre, and to assess its perceived contribution to participants’ active ageing. A qualitative approach was adopted, using a participatory action research design and the systematisation of experiences. Participants were 204 older adults enrolled in the chair, 15 teachers and 3 health specialists. Document review, participant observation, semi-structured interviews and focus groups were used; data were processed through thematic analysis and source triangulation. Four consolidated practices were identified: intersectoral coordination with local institutions, self-care education adapted to the COVID-19 pandemic, intergenerational actions with community outreach, and the integration of the project with university training and research. Participants reported greater social participation, a sense of usefulness and well-being, and local stakeholders took on specific commitments to the project. It is concluded that an outreach-based, participatory and intersectoral model, grounded in local needs, broadens learning opportunities for older adults in semi-rural settings, although its effect on health and quality of life needs to be assessed with standardised instruments.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/31",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/31/75"
+        },
+        {
+          "title": "Developing Competencies for the Ethical and Pedagogical Use of Artificial Intelligence in Physical Culture",
+          "authors": [
+            "Azucena Aguilera, Digna",
+            "Gutierrez Cruzata, Daylanis"
+          ],
+          "date": "2026-09-02",
+          "abstract": "Introducción: La inteligencia artificial (IA) amplía las posibilidades de personalización, análisis y apoyo a la toma de decisiones en la Cultura Física, pero su incorporación curricular exige preservar el juicio profesional, la corporeidad y la responsabilidad ética. Objetivo: construir un modelo formativo para el desarrollo de competencias éticas, pedagógicas, investigativas y digitales vinculadas con el uso de la IA en la formación del profesional de Cultura Física, mediante una demostración cualitativa contextualizada en universidades de Honduras y Cuba. Métodos: se adoptó una perspectiva interpretativa y un diseño de teoría fundamentada constructivista. El corpus demostrativo estuvo integrado por 16 entrevistas sintéticas, distribuidas entre estudiantes, docentes, egresados y directivos de la Universidad Nacional Autónoma de Honduras y la Universidad de Oriente. Se organizaron 144 unidades de respuesta y se realizó una codificación inicial, focalizada y comparativa con una lógica analítica compatible con ATLAS.ti 25. Resultados: se identificaron 12 códigos y seis categorías: agencia humana y responsabilidad profesional; ética, privacidad y gobernanza; integración curricular; alfabetización de datos y verificación científica; contextualización, equidad e infraestructura; y aplicaciones profesionales con límites definidos. La categoría central fue competencia profesional crítica y humanista para la mediación de la IA. El modelo resultante articula fundamentos éticos y científicos, práctica guiada, resolución de problemas profesionales, supervisión humana, evaluación auténtica y mejora institucional. Conclusiones: la competencia para utilizar IA en Cultura Física no puede reducirse al manejo instrumental. Requiere integrar conocimientos disciplinares, razonamiento ped",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/29",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/29/71"
+        },
+        {
+          "title": "Administrative training needs of microentrepreneurs in the coffee sector of El Paraíso department, Honduras",
+          "authors": [
+            "Elvir Vallecillo, Ery Jonathan"
+          ],
+          "date": "2026-09-02",
+          "abstract": "Objective: To examine a procedure for diagnosing administrative training needs among coffee-sector microentrepreneurs in El Paraíso, Honduras. Methods: A convergent, cross-sectional, descriptive and proposal-oriented mixed-methods design was outlined for 36 intentionally selected owners or administrative managers. We defined five domains: planning, finance and accounting, marketing, digital competencies, and strategic management and sustainability. Thirty-six synthetic profiles were generated solely to illustrate the analytical procedures; no questionnaires or interviews were administered to real participants. We calculated descriptive statistics, importance-minus-proficiency gaps, and exploratory Spearman correlations. Results: Within the simulated dataset, digital competencies had the lowest mean proficiency (2.39) and the largest training gap (2.06), followed by finance and accounting (proficiency 2.78; gap 1.92). Previous training showed a weak positive association with overall competence (rho = 0.31; p = 0.069), though not statistically significant. The qualitative integration matrix remains incomplete pending authentic interviews. Discussion: These discrepancies illustrate one possible way of prioritizing curriculum content, but sample size, self-reported skills, and the absence of field observations preclude territorial inference. Conclusions: The protocol provides a reproducible framework to assess administrative competencies and design context-sensitive training; it does not establish actual training needs or educational effects. Implementation requires instrument validation, informed consent, performance-based assessments, and triangulation using verifiable accounts. Use these results only as a methodological demonstration. Replace all artificial records with ",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/30",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/30/76"
+        },
+        {
+          "title": "Educación financiera y cultura cooperativa en clientes de la Cooperativa Esfuerzo Langueño, Honduras: evaluación y modelización matemática",
+          "authors": [
+            "Díaz Ortiz, Erik Orlando"
+          ],
+          "date": "2026-08-20",
+          "abstract": "La educación financiera constituye una responsabilidad formativa de las cooperativas, especialmente cuando sus servicios se desarrollan en territorios en los que las decisiones de ahorro, crédito y participación institucional inciden directamente en la estabilidad de los hogares. El objetivo fue diseñar y poner a prueba, mediante datos sintéticos, un modelo matemático para explicar la relación entre la educación financiera, el dominio de los principios cooperativos, la autoeficacia decisional y la participación cooperativa. Se estructuró un estudio cuantitativo, transversal, instrumental y explicativo con 348 registros que reflejan características plausibles de los clientes de la Cooperativa Esfuerzo Langueño, Honduras. La medición se basó en una prueba de desempeño con seis casos situacionales y una rúbrica analítica de cuatro niveles, complementada con indicadores conductuales. Se aplicaron análisis descriptivos, la teoría clásica de los tests, el modelo Rasch, el análisis factorial confirmatorio, las ecuaciones estructurales y los conglomerados. La confiabilidad fue satisfactoria (ω = .89) y el modelo de cuatro factores mostró un ajuste adecuado (CFI = .958; TLI = .951; RMSEA = .047; SRMR = .041). El modelo estructural explicó el 56.8 % de la varianza de la participación cooperativa. La competencia financiera ejerció un efecto directo sobre la autoeficacia (β = .58; p &lt; .001) y un efecto indirecto sobre la participación; la apropiación de principios cooperativos mostró el efecto directo más intenso sobre esta última (β = .41; p &lt; .001). El análisis de conglomerados distinguió tres perfiles: vulnerable, funcional y estratégico-cooperativo. Los hallazgos simulados muestran la utilidad potencial de sustituir los cuestionarios declarativos por tareas auténticas y m",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/28",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/28/69"
+        },
+        {
+          "title": "Competency-Based Curriculum Management to Strengthen the Relevance and Quality of a Master’s Degree in Physical Activity for Health",
+          "authors": [
+            "Laínez Bonilla, José Eliakin"
+          ],
+          "date": "2026-08-19",
+          "abstract": "La gestión curricular de los posgrados en actividad física para la salud debe responder al avance científico, a las necesidades sanitarias y a las demandas profesionales. El estudio tuvo como objetivo diseñar una propuesta de gestión curricular basada en competencias para fortalecer la pertinencia y la calidad de la Maestría en Actividad Física para la Salud de la Universidad Nacional Autónoma de Honduras. Se adoptó un enfoque cualitativo, descriptivo, evaluativo y propositivo, sustentado en el estudio de caso. Para probar la ruta analítica, se conformó un corpus de 24 entrevistas semiestructuradas con autoridades, docentes, estudiantes, egresados, empleadores y expertos. El procesamiento previsto en ATLAS.ti comprendió la codificación abierta, la depuración del libro de códigos, la agrupación en categorías, la comparación entre grupos y la construcción de redes semánticas. El ejercicio identificó cinco núcleos: pertinencia sociosanitaria, coherencia curricular, integración de teoría y práctica, investigación e innovación y gobernanza para la mejora continua. Las prioridades fueron definir competencias observables, fortalecer las prácticas en escenarios reales, articular la investigación con los problemas de salud, flexibilizar las trayectorias y crear un sistema participativo de seguimiento. Se propone un modelo cíclico de diagnóstico, planificación, implementación, evaluación y mejora. Se concluye que la calidad curricular depende de una gestión sistemática, participativa y respaldada por evidencias.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/27",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/27/67"
+        },
+        {
+          "title": "Intervenciones socioeducativas para fortalecer las competencias empresariales y la inclusión económica de las microempresas familiares en América Latina: revisión sistemática conforme a PRISMA 2020",
+          "authors": [
+            "Sequeira Robleto, Martha Yoselin"
+          ],
+          "date": "2026-08-18",
+          "abstract": "Family microenterprises are a major source of income generation, self-employment, and community cohesion in Latin America; however, limited financial literacy, managerial capabilities, innovation, networks, and institutional coordination often constrain their sustainability. This review examined how socio-educational interventions contribute to entrepreneurial competencies and the economic inclusion of family microenterprises, and identified mechanisms, implementation conditions, and evidence gaps. We conducted a systematic review informed by PRISMA 2020. Because the source manuscript contained a closed bibliographic corpus, identification consisted of an audit of its 29 references: one was the PRISMA methodological guideline and 28 were potentially eligible substantive sources. After applying thematic, temporal (2016–2026), population, and analytical-contribution criteria, we included 28 documents in a narrative and thematic synthesis. We organized evidence into six dimensions: entrepreneurial and financial education; experiential learning and mentoring; innovation and sustainability; social capital and networks; rights-based inclusion; and institutional ecosystem conditions. Findings indicate that the most promising interventions combine contextualized training, mentoring, workplace application, support networks, and connections to financial and digital resources. Stand-alone training can improve knowledge and entrepreneurial intention, but it does not ensure survival, formalization, or income growth without access to markets, capital, social protection, and follow-up. Economic inclusion emerges as a multidimensional outcome—agency, stability, participation, and resilience—rather than merely increased sales. Policies and programs should therefore move from standardize",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/26",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/26/65"
+        },
+        {
+          "title": "Diagnóstico prospectivo desde la consejería estudiantil para la formación en valores en la asignatura Educación Física",
+          "authors": [
+            "Laínez Bonilla, Aminadán"
+          ],
+          "date": "2026-08-17",
+          "abstract": "The aim was to prospectively assess values education in Physical Education through coordination with student counseling. A mixed-methods, non-experimental, cross-sectional, descriptive-prospective design was adopted. Participants were 210 students and 12 teachers. A 24-item Likert questionnaire covering six dimensions was administered; content validity reached Aiken’s V = .91 and internal consistency was adequate (ω = .89). Semi-structured interviews were processed in ATLAS.ti through thematic coding, co-occurrence analysis, and network building. Students rated respect (M = 3.86), cooperation (M = 3.78), and fair play (M = 3.72) favorably; lower scores were found for inclusion (M = 3.44) and conflict management (M = 3.18). The qualitative analysis identified five themes: teacher modeling, cooperative learning, conflict mediation, coordination with counseling, and attitudinal assessment. Mixed-method integration showed that values-oriented actions were frequent but depended on individual initiatives and lacked systematic monitoring. Prospectively, an institutional cycle of assessment, shared planning, observation, mediation, and evaluation is proposed. Physical Education has strong educational potential when motor experiences are intentionally connected with reflection, coexistence, and preventive intervention by student counseling.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/25",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/25/63"
+        },
+        {
+          "title": "Preparación metodológica docente mediada por tecnología en contextos rurales: estudio mixto en Valle, Honduras",
+          "authors": [
+            "García Carranza, Elty Fabiola",
+            "López García, Keren Alejandra"
+          ],
+          "date": "2026-08-15",
+          "abstract": "El propósito del estudio fue analizar la preparación metodológica mediada por la tecnología de los docentes de educación básica del departamento de Valle, Honduras, e identificar condiciones para un sistema de desarrollo profesional contextualizado. Se aplicó un diseño mixto de predominio cualitativo, descriptivo y no experimental. La población estuvo integrada por 368 docentes de 33 centros de los nueve municipios; el componente cualitativo incluyó 20 entrevistas semiestructuradas y dos grupos focales de 15 participantes cada uno, complementados con un cuestionario abierto y la observación del contexto. Los datos cuantitativos se analizaron mediante frecuencias y porcentajes, mientras que la información cualitativa se organizó temáticamente y se trianguló por fuentes. El 59,3 % no había recibido capacitación previa en tecnologías y el 51,1 % no había asistido a talleres, aunque el 76,0 % mostró una motivación alta o moderada. Se identificó una brecha entre el manejo instrumental de mensajería, presentaciones, videos y formularios y su integración en la planificación, la evaluación y la creación de contenidos. Las barreras principales fueron la conectividad inestable, el acceso desigual a dispositivos, los costos, la sobrecarga laboral y el seguimiento insuficiente. Como respuesta, se estructuró el SPMD-TIC Valle, articulado en diagnóstico, nivelación, formación modular, aplicación acompañada, comunidad de práctica y evaluación. Se concluye que la transformación sostenible requiere integrar competencia tecnológica y decisión pedagógica, con accesibilidad, apoyo institucional y soluciones de bajo consumo de datos adaptadas a contextos rurales y semiurbanos.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/24",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/24/61"
+        },
+        {
+          "title": "Nivel de ansiedad y carga académica percibida por estudiantes universitarios de enfermería de El Salvador",
+          "authors": [
+            "Flores Martínez, Yesenia Ivette"
+          ],
+          "date": "2026-08-13",
+          "abstract": "Introducción: La ansiedad y la carga académica pueden comprometer el bienestar y el desempeño de los estudiantes de enfermería. Objetivo: Comprobar la relación entre el nivel de ansiedad y la carga académica percibida por estudiantes de la Licenciatura en Enfermería de la Universidad de El Salvador durante el periodo febrero-septiembre de 2024. Materiales y métodos: Estudio cuantitativo, descriptivo-correlacional y transversal. De una población de 169 estudiantes se seleccionó, mediante muestreo aleatorio estratificado proporcional, una muestra de 121. Se aplicaron la Escala de Ansiedad de Hamilton y un cuestionario de carga académica diseñado para carreras de la salud. Las asociaciones se examinaron mediante pruebas de chi-cuadrado, con un nivel de significación de 0,05. Resultados: El 88 % presentó ansiedad psíquica leve, el 9 % moderada, el 2 % ausencia de ansiedad y el 1 % ansiedad grave; el 87 % presentó ansiedad somática leve. La carga académica fue percibida como normal por el 63 %, alta por el 31 % y excesiva por el 6 %. Se identificó una asociación entre la ansiedad leve y la carga académica vinculada a las horas no presenciales (χ² = 18,92; p &lt; 0,001), pero no con las horas presenciales (χ² = 3,80; p = 0,270). Tampoco se observaron asociaciones significativas para la ansiedad moderada, en modalidad presencial o no presencial, ni para la ansiedad grave en las horas presenciales. Conclusiones: Aunque predominaron niveles leves de ansiedad y una carga académica normal, más de un tercio percibió una carga alta o excesiva. La asociación hallada con el trabajo no presencial indica la necesidad de revisar la planificación de tareas autónomas y de fortalecer el acompañamiento psicoeducativo.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/23",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/23/59"
+        },
+        {
+          "title": "Factores generadores de estrés durante las prácticas clínicas en estudiantes de la escuela de enfermería.",
+          "authors": [
+            "Díaz Jurado, Lady Carolina",
+            "Padilla Tavera, Bryner David",
+            "Ramírez Pérez, Taycia",
+            "Sarango Farias, Bertha Amalia",
+            "Abad De Vite, Blanca Victoria",
+            "Eche Palacios, Fanny Marina"
+          ],
+          "date": "2026-08-11",
+          "abstract": "Objective: To describe the factors that are most stressful for second-, third-, and fourth-year nursing students during the development of clinical practice, as well as to establish their relationship with certain sociodemographic characteristics. Material and method: A cross-sectional, descriptive, comparative, and correlational study was conducted with 70 nursing students enrolled during 2022–2023 at the National University of Piura. The KEZKAK questionnaire was used as the measurement instrument; it assesses stress-causing factors during the clinical practice of nursing students. This questionnaire showed a high level of validity and reliability. Data collected were statistically analyzed using the SPSS 20.0 software, applying Fisher’s Exact Test. Results: Two factors were found to be significantly related (Sig. &lt; 0.05) to certain sociodemographic characteristics. The stress-generating factor related to faculty members was significantly associated with years of study, while emotional involvement was significantly associated with student age (0.011 and 0.010), both values being lower than the theoretical value of 0.05. Conclusions: Students aged 17–18 years and those aged 22 years and older showed greater emotional involvement. Higher dissatisfaction was evident in the factor related to interactions with faculty across all years of study. However, second-year students were the most dissatisfied, as indicated by the significance tests, with both cases below the theoretical value of 0.05.",
+          "doi": "",
+          "url": "https://revain.plusidsa.com/index.php/RVI/article/view/22",
+          "pdf_url": "https://revain.plusidsa.com/index.php/RVI/article/view/22/57"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "region": "Honduras",
+  "region": "Honduras (CAMJOL + Portales Independientes)",
   "verified_via": "CAMJOL OAI-PMH Identify — 86/86 live slugs scanned (2026-12-23)",
   "journals": [
     {
@@ -9,7 +9,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RCT",
-      "oai_url": "https://camjol.info/index.php/RCT/oai"
+      "oai_url": "https://camjol.info/index.php/RCT/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "PC",
@@ -17,7 +18,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/PC",
-      "oai_url": "https://camjol.info/index.php/PC/oai"
+      "oai_url": "https://camjol.info/index.php/PC/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "EyA",
@@ -25,7 +27,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/EyA",
-      "oai_url": "https://camjol.info/index.php/EyA/oai"
+      "oai_url": "https://camjol.info/index.php/EyA/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "PDAC",
@@ -33,7 +36,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/PDAC",
-      "oai_url": "https://camjol.info/index.php/PDAC/oai"
+      "oai_url": "https://camjol.info/index.php/PDAC/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RCEUCS",
@@ -41,7 +45,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RCEUCS",
-      "oai_url": "https://camjol.info/index.php/RCEUCS/oai"
+      "oai_url": "https://camjol.info/index.php/RCEUCS/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "PEDIATRICA",
@@ -49,7 +54,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/PEDIATRICA",
-      "oai_url": "https://camjol.info/index.php/PEDIATRICA/oai"
+      "oai_url": "https://camjol.info/index.php/PEDIATRICA/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RCFH",
@@ -57,7 +63,8 @@
       "institution": "Honduras (CAMJOL)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RCFH",
-      "oai_url": "https://camjol.info/index.php/RCFH/oai"
+      "oai_url": "https://camjol.info/index.php/RCFH/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RMH",
@@ -65,7 +72,8 @@
       "institution": "Colegio Médico de Honduras",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RMH",
-      "oai_url": "https://camjol.info/index.php/RMH/oai"
+      "oai_url": "https://camjol.info/index.php/RMH/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RHP",
@@ -73,7 +81,8 @@
       "institution": "Asociación Pediátrica Hondureña",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RHP",
-      "oai_url": "https://camjol.info/index.php/RHP/oai"
+      "oai_url": "https://camjol.info/index.php/RHP/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "INNOVARE",
@@ -81,7 +90,8 @@
       "institution": "UNITEC Honduras",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/INNOVARE",
-      "oai_url": "https://camjol.info/index.php/INNOVARE/oai"
+      "oai_url": "https://camjol.info/index.php/INNOVARE/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "CEIBA",
@@ -89,7 +99,8 @@
       "institution": "Escuela Agrícola Panamericana Zamorano",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/CEIBA",
-      "oai_url": "https://camjol.info/index.php/CEIBA/oai"
+      "oai_url": "https://camjol.info/index.php/CEIBA/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "PARADIGMA",
@@ -97,7 +108,8 @@
       "institution": "Universidad Pedagógica Nacional Francisco Morazán (UPNFM)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/PARADIGMA",
-      "oai_url": "https://camjol.info/index.php/PARADIGMA/oai"
+      "oai_url": "https://camjol.info/index.php/PARADIGMA/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "CE",
@@ -105,7 +117,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/CE",
-      "oai_url": "https://camjol.info/index.php/CE/oai"
+      "oai_url": "https://camjol.info/index.php/CE/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "LRD",
@@ -113,7 +126,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/LRD",
-      "oai_url": "https://camjol.info/index.php/LRD/oai"
+      "oai_url": "https://camjol.info/index.php/LRD/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RPDD",
@@ -121,7 +135,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RPDD",
-      "oai_url": "https://camjol.info/index.php/RPDD/oai"
+      "oai_url": "https://camjol.info/index.php/RPDD/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RU",
@@ -129,7 +144,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RU",
-      "oai_url": "https://camjol.info/index.php/RU/oai"
+      "oai_url": "https://camjol.info/index.php/RU/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "ReLaPaC",
@@ -137,7 +153,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/ReLaPaC",
-      "oai_url": "https://camjol.info/index.php/ReLaPaC/oai"
+      "oai_url": "https://camjol.info/index.php/ReLaPaC/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "UNAHINNOV",
@@ -145,7 +162,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/UNAHINNOV",
-      "oai_url": "https://camjol.info/index.php/UNAHINNOV/oai"
+      "oai_url": "https://camjol.info/index.php/UNAHINNOV/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "UNAHSOCIEDAD",
@@ -153,7 +171,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/UNAHSOCIEDAD",
-      "oai_url": "https://camjol.info/index.php/UNAHSOCIEDAD/oai"
+      "oai_url": "https://camjol.info/index.php/UNAHSOCIEDAD/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "fisica",
@@ -161,7 +180,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/fisica",
-      "oai_url": "https://camjol.info/index.php/fisica/oai"
+      "oai_url": "https://camjol.info/index.php/fisica/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "rcs",
@@ -169,7 +189,8 @@
       "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/rcs",
-      "oai_url": "https://camjol.info/index.php/rcs/oai"
+      "oai_url": "https://camjol.info/index.php/rcs/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "RC",
@@ -177,7 +198,8 @@
       "institution": "Secretaría de Educación de Honduras",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/RC",
-      "oai_url": "https://camjol.info/index.php/RC/oai"
+      "oai_url": "https://camjol.info/index.php/RC/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "TATASCAN",
@@ -185,7 +207,8 @@
       "institution": "UNACIFOR Honduras",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/TATASCAN",
-      "oai_url": "https://camjol.info/index.php/TATASCAN/oai"
+      "oai_url": "https://camjol.info/index.php/TATASCAN/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "UMH-S",
@@ -193,7 +216,8 @@
       "institution": "Universidad Metropolitana de Honduras (UMH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/UMH-S",
-      "oai_url": "https://camjol.info/index.php/UMH-S/oai"
+      "oai_url": "https://camjol.info/index.php/UMH-S/oai",
+      "host_type": "camjol"
     },
     {
       "slug": "rl",
@@ -201,7 +225,48 @@
       "institution": "Universidad Nacional de la Policía de Honduras (UNPH)",
       "country_code": "HN",
       "url": "https://camjol.info/index.php/rl",
-      "oai_url": "https://camjol.info/index.php/rl/oai"
+      "oai_url": "https://camjol.info/index.php/rl/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "TEKNE",
+      "name": "TEKNÉ: Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Tecnológica Centroamericana (UNITEC)",
+      "country_code": "HN",
+      "issn": "2959-6629",
+      "url": "https://revistas.unitec.edu/index.php/tekne",
+      "oai_url": "https://revistas.unitec.edu/index.php/tekne/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "SALUS",
+      "name": "Salus et Vita",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5103",
+      "url": "https://revistas.unicah.edu/index.php/salus-et-vita",
+      "oai_url": "https://revistas.unicah.edu/index.php/salus-et-vita/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "SAPIENTIA",
+      "name": "Sapientia Postgraduate",
+      "institution": "Universidad Católica de Honduras (UNICAH)",
+      "country_code": "HN",
+      "issn": "3104-5111",
+      "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate",
+      "oai_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "RVI",
+      "name": "Revista Científica Vanguardia Interdisciplinaria Educativa",
+      "institution": "PlusIDSA (Honduras)",
+      "country_code": "HN",
+      "issn": "3107-2429",
+      "url": "https://revain.plusidsa.com/index.php/RVI",
+      "oai_url": "https://revain.plusidsa.com/index.php/RVI/oai",
+      "host_type": "independent"
     }
   ]
 }

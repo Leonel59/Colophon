@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://camjol.info https://*.camjol.info data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://camjol.info https://*.camjol.info https://revistas.unitec.edu https://revistas.unicah.edu https://revain.plusidsa.com data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
   <title>Colophon — Open Journal Health Index (Honduras)</title>
   <meta name="description" content="Observatorio abierto y reproducible de salud técnica de revistas científicas OJS en Honduras." />
   <link rel="icon" type="image/svg+xml" href="../assets/colophon-logo.svg" />
@@ -1243,6 +1243,8 @@
       <button class="chip" data-f="baja" type="button" id="fBaja">Baja (&lt;65)</button>
       <button class="chip" data-f="unah" type="button" id="fUnah">Solo UNAH</button>
       <button class="chip" data-f="other" type="button" id="fOther">Otras HN</button>
+      <button class="chip" data-f="camjol" type="button" id="fCamjol">CAMJOL</button>
+      <button class="chip" data-f="independent" type="button" id="fIndep">Independientes</button>
     </div>
     <button class="cmd-trigger" id="cmdOpenBtn" type="button" aria-label="Buscar revistas o artículos">
       <span class="cmd-lbl">
@@ -1584,7 +1586,7 @@
         find_tag: "Hallazgo ORCID · 3 Capas",
         find_p: "El XML <code>oai_dc</code> produce falsos negativos. Al auditar HTML y Crossref aparece la brecha real de depósito.",
         orcid_xml: "ORCID XML",
-        f_all: "Todas", f_alta: "Alta (≥85)", f_media: "Media (65–84)", f_baja: "Baja (<65)", f_unah: "Solo UNAH", f_other: "Otras HN",
+        f_all: "Todas", f_alta: "Alta (≥85)", f_media: "Media (65–84)", f_baja: "Baja (<65)", f_unah: "Solo UNAH", f_other: "Otras HN", f_camjol: "CAMJOL", f_indep: "Independientes",
         card_cta: (s) => `Auditoría verificada · ${s} · Clic para ver revista`,
         table_h: "Matriz Forense de Cumplimiento",
         table_m: "Haz clic en cualquier fila para abrir revista y evidencia técnica",
@@ -1599,7 +1601,7 @@
         r_plat: "Plataforma origen", r_lic: "Licencia detectada", r_pres: "Preservación digital",
         r_pdf: "Alojamiento de PDFs", r_pdf_val: "Solo enlace al portal oficial",
         r_note: "Colophon no clona ni re-aloja PDFs de terceros: indexa metadatos abiertos vía OAI-PMH y dirige al lector directamente al artículo oficial con atribución institucional.",
-        m_foot: "Portada y artículos reales enlazados desde camjol.info",
+        m_foot: "Portadas y artículos reales enlazados desde sus portales oficiales (CAMJOL y .edu.hn)",
         portal_btn: "Portal OJS ↗",
         st_ok: "✓ OK", st_warn: "! PARCIAL", st_bad: "✕ FALTA", short_ok: "OK", short_warn: "PARC.", short_bad: "NO",
         ab_title: "¿Qué es Colophon?",
@@ -1624,7 +1626,7 @@
         find_tag: "ORCID Finding · 3 Layers",
         find_p: "CAMJOL's <code>oai_dc</code> XML creates false negatives. Auditing HTML and Crossref reveals the real deposit gap.",
         orcid_xml: "ORCID XML",
-        f_all: "All", f_alta: "High (≥85)", f_media: "Medium (65–84)", f_baja: "Low (<65)", f_unah: "UNAH Only", f_other: "Other HN",
+        f_all: "All", f_alta: "High (≥85)", f_media: "Medium (65–84)", f_baja: "Low (<65)", f_unah: "UNAH Only", f_other: "Other HN", f_camjol: "CAMJOL", f_indep: "Independent",
         card_cta: (s) => `Verified audit · ${s} · Click to open journal`,
         table_h: "Forensic Compliance Matrix",
         table_m: "Click any row to open the journal and technical evidence",
@@ -1639,7 +1641,7 @@
         r_plat: "Source platform", r_lic: "Detected license", r_pres: "Digital preservation",
         r_pdf: "PDF hosting", r_pdf_val: "Official portal link only",
         r_note: "Colophon does not clone or re-host third-party PDFs: it indexes open OAI-PMH metadata and links readers directly to the official article with institutional attribution.",
-        m_foot: "Cover and live articles linked from camjol.info",
+        m_foot: "Covers and live articles linked from official portals (CAMJOL & .edu.hn)",
         portal_btn: "OJS Portal ↗",
         st_ok: "✓ OK", st_warn: "! PARTIAL", st_bad: "✕ MISSING", short_ok: "OK", short_warn: "PART.", short_bad: "NO",
         ab_title: "What is Colophon?",
@@ -1662,6 +1664,7 @@
 
     const stText = (v) => v === "ok" ? tr().st_ok : v === "warn" ? tr().st_warn : tr().st_bad;
     const stCls = (v) => v === "ok" ? "st-ok" : v === "warn" ? "st-warn" : "st-bad";
+    const localCovFor = (j) => `../assets/covers/${encodeURIComponent(j.slug)}.webp`;
     const isUnah = (j) => (j.institution || "").toUpperCase().includes("UNAH");
 
     let SNAP = null;
@@ -1687,6 +1690,8 @@
       document.getElementById("fBaja").textContent = t.f_baja;
       document.getElementById("fUnah").textContent = t.f_unah;
       document.getElementById("fOther").textContent = t.f_other;
+      document.getElementById("fCamjol").textContent = t.f_camjol;
+      document.getElementById("fIndep").textContent = t.f_indep;
       document.getElementById("tableHeading").textContent = t.table_h;
       document.getElementById("tableMeta").textContent = t.table_m;
       document.getElementById("thJournal").textContent = t.th_j;
@@ -1756,6 +1761,8 @@
       if (activeFilter === "baja") return list.filter((j) => j.score < 65);
       if (activeFilter === "unah") return list.filter(isUnah);
       if (activeFilter === "other") return list.filter((j) => !isUnah(j));
+      if (activeFilter === "camjol") return list.filter((j) => (j.host_type || "camjol") === "camjol");
+      if (activeFilter === "independent") return list.filter((j) => j.host_type === "independent");
       return list;
     }
 
@@ -1868,11 +1875,11 @@
       document.getElementById("revistas").innerHTML = list.map((j, idx) => {
         const ev = j.evidence || {};
         const bgLayer = j.cover_url
-          ? `<img class="ambient-bg" src="${esc(safeUrl(j.cover_url, ""))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
+          ? `<img class="ambient-bg" src="${esc(localCovFor(j))}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
           : `${ARTS[idx % ARTS.length]}<div class="ambient-overlay"></div>`;
         const floatDelay = `${(idx % 5) * -1.1}s`;
         const book3dHtml = j.cover_url
-          ? `<div class="book-stage"><div class="book-float" style="animation-delay:${floatDelay};"><div class="book3d"><img src="${esc(safeUrl(j.cover_url, ""))}" alt="Portada ${esc(j.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.book-stage').style.display='none'" /></div></div></div>`
+          ? `<div class="book-stage"><div class="book-float" style="animation-delay:${floatDelay};"><div class="book3d"><img src="${esc(localCovFor(j))}" alt="Portada ${esc(j.name)}" loading="lazy" onerror="this.closest('.book-stage').style.display='none'" /></div></div></div>`
           : "";
         const presLbl = (ev.preservation_signals || [])[0] || "PRES";
         const hudItems = [
@@ -1919,7 +1926,7 @@
         <tr data-slug="${esc(j.slug)}">
           <td>
             <div class="j-cell">
-              ${j.cover_url ? `<img class="mini-cov" src="${esc(safeUrl(j.cover_url, ""))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'" />` : ""}
+              ${j.cover_url ? `<img class="mini-cov" src="${esc(localCovFor(j))}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" />` : ""}
               <div>
                 <strong>${esc(j.name)}</strong>
                 <div style="font-size:11px;color:var(--muted);">${esc(j.slug)} · ${esc(j.issn ? `ISSN ${j.issn}` : j.institution)}</div>
@@ -1996,8 +2003,8 @@
       const mCovWrap = document.getElementById("mCovWrap");
       const mCov = document.getElementById("mCov");
       if (j.cover_url) {
-        mBg.src = j.cover_url; mBg.style.display = "block";
-        mCov.src = j.cover_url; mCov.alt = `Portada ${j.name}`; mCovWrap.style.display = "block";
+        mBg.src = localCovFor(j); mBg.style.display = "block";
+        mCov.src = localCovFor(j); mCov.alt = `Portada ${j.name}`; mCovWrap.style.display = "block";
       } else {
         mBg.style.display = "none"; mCovWrap.style.display = "none";
       }
@@ -2432,7 +2439,7 @@
         html += jMatches.slice(0, 6).map((j) => `
           <button class="cmd-row" type="button" data-cmd-j="${esc(j.slug)}">
             <div class="cmd-row-main">
-              ${j.cover_url ? `<img class="cmd-cov" src="${esc(safeUrl(j.cover_url, ""))}" alt="" referrerpolicy="no-referrer" onerror="this.style.display='none'" />` : ""}
+              ${j.cover_url ? `<img class="cmd-cov" src="${esc(localCovFor(j))}" alt="" onerror="this.style.display='none'" />` : ""}
               <div style="min-width:0;">
                 <div class="cmd-title">${esc(j.name)}</div>
                 <div class="cmd-sub">${esc(j.slug)} · ${esc(j.institution || "")}${j.issn ? ` · ISSN ${esc(j.issn)}` : ""}</div>
