@@ -410,7 +410,7 @@
     }
     .stack-card {
       position: sticky;
-      top: 74px;
+      top: 76px;
       height: 68vh;
       min-height: 450px;
       border-radius: 22px 22px 0 0;
@@ -422,20 +422,16 @@
       padding: 26px 38px 28px;
       cursor: pointer;
       border: 1px solid rgba(255, 255, 255, 0.14);
-      /* Clean subtle top separation — eliminates the heavy 25x stacked side halo */
-      box-shadow: 0 -8px 20px -12px rgba(0, 0, 0, 0.42);
+      box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.08);
       isolation: isolate;
-      contain: layout style paint;
-      transform: translateZ(0);
     }
     .ambient-bg {
       position: absolute;
-      top: -12%; left: -12%;
-      width: 124%; height: 124%;
+      top: -8%; left: -8%;
+      width: 116%; height: 116%;
       object-fit: cover;
-      filter: blur(26px) saturate(145%) brightness(0.46);
+      filter: blur(22px) saturate(140%) brightness(0.44);
       z-index: 0; pointer-events: none;
-      transform: translate3d(0, 0, 0);
     }
     .ambient-overlay {
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
@@ -483,8 +479,8 @@
       font-family: var(--mono); letter-spacing: 0.14em; text-transform: uppercase;
     }
 
-    /* Interactive Animated 3D Floating Book Cover — only animates when visible */
-    .book-stage { perspective: 1100px; display: grid; place-items: center; padding: 10px 0; }
+    /* Interactive Animated 3D Floating Book Cover — clean GPU-safe 3D tilt */
+    .book-stage { perspective: 1100px; display: grid; place-items: center; padding: 10px 0; overflow: visible; }
     .book-float { transform-style: preserve-3d; }
     .stack-card.in-view .book-float { animation: coverFloat 6.2s ease-in-out infinite; }
     @keyframes coverFloat {
@@ -1418,7 +1414,6 @@
 
       const list = filteredJournals();
       document.getElementById("revistas").innerHTML = list.map((j, idx) => {
-        const topOffset = 74 + Math.min(idx, 3) * 10;
         const ev = j.evidence || {};
         const bgLayer = j.cover_url
           ? `<img class="ambient-bg" src="${esc(j.cover_url)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
@@ -1437,7 +1432,7 @@
           { txt: `${presLbl} · ${j.checks.preservation === "ok" ? "OK" : "NO"}`, st: j.checks.preservation }
         ];
         return `
-        <article class="stack-card" style="background:${PALETTES[idx % PALETTES.length]};top:${topOffset}px;" data-slug="${esc(j.slug)}">
+        <article class="stack-card" style="background:${PALETTES[idx % PALETTES.length]};z-index:${idx + 1};" data-slug="${esc(j.slug)}">
           ${bgLayer}
           <div class="card-meta">
             <span>${esc(j.institution || j.slug)}</span>
