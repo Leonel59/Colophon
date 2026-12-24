@@ -1487,13 +1487,219 @@
       .f1-bottom { padding: 14px 20px 18px; }
     }
 
+    /* === E1.4 · PORTADAS OPENING CURTAIN (DOUBLE SPLIT EXIT) === */
+    body.intro-open { overflow: hidden; }
+    .intro-curtain {
+      position: fixed; inset: 0; z-index: 200;
+      display: grid; grid-template-columns: 1.04fr 0.96fr;
+      pointer-events: auto;
+    }
+    .intro-curtain.is-hidden { display: none; }
+    .intro-curtain.is-leaving { pointer-events: none; }
+    .intro-left {
+      position: relative;
+      background: var(--bg); color: var(--ink);
+      border-right: 1px solid var(--rule);
+      padding: clamp(32px, 5vw, 56px) clamp(28px, 5.5vw, 76px) clamp(28px, 4vw, 42px);
+      display: flex; flex-direction: column; justify-content: space-between;
+      min-width: 0;
+      transition: transform 0.85s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.65s ease;
+    }
+    .intro-right {
+      position: relative; overflow: hidden;
+      background: var(--surface-2);
+      transition: transform 0.85s cubic-bezier(0.76, 0, 0.24, 1), opacity 0.65s ease;
+    }
+    body.dark .intro-right { background: #12151e; }
+    .intro-curtain.is-leaving .intro-left { transform: translateY(-102%); }
+    .intro-curtain.is-leaving .intro-right { transform: translateY(102%); }
+    .intro-curtain.is-leaving .intro-theme-btn { opacity: 0; }
+    .intro-theme-btn {
+      position: fixed; top: 20px; right: 22px; z-index: 205;
+      padding: 7px 13px; border-radius: 999px;
+      border: 1px solid var(--rule);
+      background: rgba(255, 255, 255, 0.72); color: var(--ink);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em;
+      text-transform: uppercase; cursor: pointer;
+      transition: border-color 0.2s, color 0.2s, opacity 0.3s;
+    }
+    body.dark .intro-theme-btn { background: rgba(17, 20, 27, 0.68); }
+    .intro-theme-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .intro-owl {
+      width: 100%; height: 100%; object-fit: cover; object-position: 74% center;
+      mix-blend-mode: multiply; opacity: 0.88;
+      transition: transform 6s ease;
+    }
+    body.dark .intro-owl { mix-blend-mode: screen; opacity: 0.62; }
+    .intro-right:hover .intro-owl { transform: scale(1.03); }
+    .intro-logo { display: inline-flex; align-items: center; gap: 12px; }
+    .intro-logo svg { width: 28px; height: 28px; flex-shrink: 0; }
+    .intro-eye {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.17em;
+      text-transform: uppercase; color: var(--accent); font-weight: 700;
+    }
+    .intro-title {
+      font-size: clamp(56px, 7.2vw, 114px);
+      font-weight: 700; letter-spacing: -0.055em; line-height: 0.9;
+      margin: 18px 0 20px;
+    }
+    .intro-title span { color: var(--accent); }
+    .intro-lead {
+      font-family: var(--serif); font-size: clamp(16px, 1.45vw, 20px);
+      line-height: 1.5; color: var(--lead-ink); max-width: 520px;
+    }
+    .intro-actions { margin-top: 26px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .intro-enter-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 24px; border-radius: 999px;
+      border: 1px solid var(--ink); background: var(--ink); color: var(--bg);
+      font-family: var(--mono); font-size: 11.5px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      cursor: pointer; transition: all 0.22s ease;
+    }
+    .intro-enter-btn:hover {
+      background: var(--accent); border-color: var(--accent); color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(166, 87, 18, 0.28);
+    }
+    .intro-ghost-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 20px; border-radius: 999px;
+      border: 1px solid var(--rule); background: transparent; color: var(--ink);
+      font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+      cursor: pointer; transition: border-color 0.2s, color 0.2s;
+    }
+    .intro-ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .intro-ticker {
+      margin-top: 22px; overflow: hidden;
+      border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+      padding: 10px 0; max-width: 540px;
+    }
+    .intro-ticker-track {
+      display: flex; gap: 26px; width: max-content;
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted);
+      animation: introTicker 24s linear infinite;
+    }
+    .intro-ticker-track b { color: var(--accent); }
+    @keyframes introTicker {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+    .intro-stats {
+      display: flex; gap: 28px; flex-wrap: wrap;
+      padding-top: 18px; border-top: 1px solid var(--rule);
+      font-family: var(--mono);
+    }
+    .intro-stats strong { display: block; font-size: 24px; color: var(--ink); }
+    .intro-stats span { font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    .intro-fan {
+      position: absolute; bottom: 34px; left: 36px; z-index: 4;
+      display: flex; align-items: flex-end;
+    }
+    .intro-cf {
+      width: 96px; aspect-ratio: 3/4; border-radius: 5px 10px 10px 5px;
+      object-fit: cover; border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: -8px 16px 32px rgba(0, 0, 0, 0.46), -3px 0 0 #d8d0c0;
+      margin-right: -26px; transition: transform 0.28s ease;
+    }
+    .intro-cf:nth-child(1) { transform: rotate(-9deg) translateY(6px); }
+    .intro-cf:nth-child(2) { transform: rotate(0deg) translateY(-6px); z-index: 2; }
+    .intro-cf:nth-child(3) { transform: rotate(9deg) translateY(6px); }
+    .intro-fan:hover .intro-cf:nth-child(1) { transform: rotate(-14deg) translateX(-8px); }
+    .intro-fan:hover .intro-cf:nth-child(3) { transform: rotate(14deg) translateX(10px); }
+    .intro-cf-cap {
+      margin-left: 42px; font-family: var(--mono); font-size: 10px; color: var(--ink);
+      background: rgba(255, 255, 255, 0.72); border: 1px solid var(--rule);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      padding: 8px 12px; border-radius: 10px; line-height: 1.45;
+    }
+    body.dark .intro-cf-cap { background: rgba(14, 17, 24, 0.72); }
+    .intro-cf-cap span { display: block; font-size: 9px; color: var(--muted); }
+    .intro-fan-mobile { display: none; }
+    @media (max-width: 920px) {
+      .intro-curtain { grid-template-columns: 1fr; }
+      .intro-right { display: none; }
+      .intro-left { border-right: none; padding: 68px 22px 26px; }
+      .intro-title { font-size: clamp(46px, 14vw, 72px); margin: 14px 0; }
+      .intro-lead { font-size: 15px; }
+      .intro-ticker { max-width: 100%; }
+      .intro-fan-mobile {
+        display: flex; align-items: flex-end; justify-content: flex-start;
+        margin: 18px 0 6px;
+      }
+      .intro-fan-mobile .intro-cf { width: 64px; margin-right: -18px; }
+      .intro-fan-mobile .intro-cf-cap { margin-left: 30px; }
+      .intro-stats { gap: 20px; }
+      .intro-stats strong { font-size: 20px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      .ambient-bg, .book-float, .hero-lockup, .giant .t1-ch, .engraving-bg { animation: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
-      .book3d, .domino rect { transition: none !important; }
+      .ambient-bg, .book-float, .hero-lockup, .giant .t1-ch, .engraving-bg, .intro-ticker-track { animation: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
+      .book3d, .domino rect, .intro-left, .intro-right { transition: none !important; }
     }
   </style>
 </head>
 <body>
+  <!-- E1.4 · Portadas Opening Curtain (auto-skips on direct #slug links & repeat session loads) -->
+  <div class="intro-curtain is-hidden" id="introCurtain" role="dialog" aria-modal="true" aria-label="Portada de Colophon">
+    <button class="intro-theme-btn" id="introThemeBtn" type="button">Oscuro</button>
+    <div class="intro-left">
+      <div>
+        <div class="intro-logo">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="26" y="24" width="16" height="72" rx="4" fill="currentColor"/>
+            <rect x="52" y="24" width="16" height="72" rx="4" fill="currentColor" opacity="0.45"/>
+            <rect x="78" y="26" width="16" height="68" rx="4" transform="rotate(14 86 60)" fill="#e8983e"/>
+          </svg>
+          <span class="intro-eye">COLOFON.ME · OPEN JOURNAL HEALTH INDEX</span>
+        </div>
+        <h1 class="intro-title">Coloph<span>on</span></h1>
+        <p class="intro-lead" id="introLead">Portal unificado y auditoría técnica abierta de revistas científicas OJS. Datos objetivos, portadas reales y guía de mejora accionable.</p>
+        <div class="intro-actions">
+          <button class="intro-enter-btn" id="introEnterBtn" type="button">Entrar al índice →</button>
+          <button class="intro-ghost-btn" id="introMethodBtn" type="button">Ver metodología</button>
+        </div>
+        <div class="intro-ticker" aria-hidden="true">
+          <div class="intro-ticker-track">
+            <span><b>TLS/SSL</b> 29/29</span><span>·</span>
+            <span><b>OAI-PMH 2.0</b> 28/29</span><span>·</span>
+            <span><b>CROSSREF DOI</b> 24/29</span><span>·</span>
+            <span><b>ORCID iD</b> 3-LAYER</span><span>·</span>
+            <span><b>CREATIVE COMMONS</b> 13/29</span><span>·</span>
+            <span><b>PKP PN · LOCKSS</b> 16/29</span><span>·</span>
+            <span><b>TLS/SSL</b> 29/29</span><span>·</span>
+            <span><b>OAI-PMH 2.0</b> 28/29</span><span>·</span>
+            <span><b>CROSSREF DOI</b> 24/29</span><span>·</span>
+            <span><b>ORCID iD</b> 3-LAYER</span><span>·</span>
+            <span><b>CREATIVE COMMONS</b> 13/29</span><span>·</span>
+            <span><b>PKP PN · LOCKSS</b> 16/29</span><span>·</span>
+          </div>
+        </div>
+        <div class="intro-fan-mobile" aria-hidden="true">
+          <img class="intro-cf" src="../assets/covers/CEIBA.webp" alt="" />
+          <img class="intro-cf" src="../assets/covers/PDAC.webp" alt="" />
+          <img class="intro-cf" src="../assets/covers/RU.webp" alt="" />
+          <div class="intro-cf-cap"><strong>Top 100 / 100</strong><span>CEIBA · PDAC · RU</span></div>
+        </div>
+      </div>
+      <div class="intro-stats">
+        <div><strong id="introStatN">29</strong><span id="introStatNLbl">Revistas verificadas</span></div>
+        <div><strong id="introStatAvg">80.9</strong><span id="introStatAvgLbl">Salud promedio</span></div>
+        <div><strong id="introStatArts">271</strong><span id="introStatArtsLbl">Artículos OAI-PMH</span></div>
+      </div>
+    </div>
+    <div class="intro-right">
+      <img class="intro-owl" id="introOwl" src="../assets/engraving-owl.jpg" alt="Búho de Minerva" />
+      <div class="intro-fan">
+        <img class="intro-cf" src="../assets/covers/CEIBA.webp" alt="CEIBA" />
+        <img class="intro-cf" src="../assets/covers/PDAC.webp" alt="PDAC" />
+        <img class="intro-cf" src="../assets/covers/RU.webp" alt="RU" />
+        <div class="intro-cf-cap"><strong>Top 100 / 100</strong><span>CEIBA · PDAC · RU</span></div>
+      </div>
+    </div>
+  </div>
   <div class="scroll-prog" aria-hidden="true"><i id="pageProg"></i></div>
   <nav class="pill-nav" aria-label="Navegación principal">
     <a class="pill-brand" href="#top">
@@ -3529,12 +3735,54 @@
       const isDark = mode === "dark";
       document.body.classList.toggle("dark", isDark);
       const owlSrc = isDark ? "../assets/engraving-owl-dark.jpg" : "../assets/engraving-owl.jpg";
-      document.querySelectorAll(".engraving-bg, .fc3-owl").forEach((img) => {
+      document.querySelectorAll(".engraving-bg, .fc3-owl, #introOwl").forEach((img) => {
         if (img.getAttribute("src") !== owlSrc) img.setAttribute("src", owlSrc);
       });
       themeBtn.textContent = isDark ? tr().light : tr().dark;
+      const introThemeBtn = document.getElementById("introThemeBtn");
+      if (introThemeBtn) introThemeBtn.textContent = isDark ? tr().light : tr().dark;
       try { localStorage.setItem("colophon_theme", mode); } catch {}
     }
+
+    // E1.4 · Portadas Opening Curtain (double split transition)
+    const introCurtain = document.getElementById("introCurtain");
+    const syncIntroLang = () => {
+      const isEn = LANG === "en";
+      document.getElementById("introLead").textContent = isEn
+        ? "Unified portal and open technical audit of OJS scientific journals. Objective data, real covers, and an actionable remediation guide."
+        : "Portal unificado y auditoría técnica abierta de revistas científicas OJS. Datos objetivos, portadas reales y guía de mejora accionable.";
+      document.getElementById("introEnterBtn").textContent = isEn ? "Enter index →" : "Entrar al índice →";
+      document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
+      document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas verificadas";
+      document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Salud promedio";
+      document.getElementById("introStatArtsLbl").textContent = isEn ? "OAI-PMH articles" : "Artículos OAI-PMH";
+    };
+    const dismissIntro = (openAboutAfter = false) => {
+      if (!introCurtain || introCurtain.classList.contains("is-leaving")) return;
+      try { sessionStorage.setItem("colophon_entered", "1"); } catch {}
+      introCurtain.classList.add("is-leaving");
+      document.body.classList.remove("intro-open");
+      if (openAboutAfter) {
+        setTimeout(() => document.getElementById("aboutBg").classList.add("open"), 420);
+      }
+      setTimeout(() => introCurtain.classList.add("is-hidden"), 900);
+    };
+    const initIntro = () => {
+      let alreadyEntered = false;
+      try { alreadyEntered = sessionStorage.getItem("colophon_entered") === "1"; } catch {}
+      const hasHash = Boolean((location.hash || "").replace(/^#/, "").trim());
+      if (!alreadyEntered && !hasHash) {
+        syncIntroLang();
+        introCurtain.classList.remove("is-hidden");
+        document.body.classList.add("intro-open");
+      }
+    };
+    document.getElementById("introEnterBtn").addEventListener("click", () => dismissIntro(false));
+    document.getElementById("introMethodBtn").addEventListener("click", () => dismissIntro(true));
+    document.getElementById("introThemeBtn").addEventListener("click", () => {
+      applyTheme(document.body.classList.contains("dark") ? "light" : "dark");
+    });
+    initIntro();
     let savedTheme = "light";
     try { savedTheme = localStorage.getItem("colophon_theme") || "light"; } catch {}
     applyTheme(savedTheme);
