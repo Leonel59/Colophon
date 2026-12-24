@@ -1635,9 +1635,105 @@
       .intro-stats strong { font-size: 20px; }
     }
 
+    /* === A1 · FULL-SCREEN SPLIT ABOUT / METHODOLOGY VIEW === */
+    .about-screen {
+      position: fixed; inset: 0; z-index: 110;
+      display: grid; grid-template-columns: 1.02fr 0.98fr;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    .about-screen.open { opacity: 1; pointer-events: auto; }
+    .about-left {
+      position: relative;
+      background: var(--bg); color: var(--ink);
+      border-right: 1px solid var(--rule);
+      padding: clamp(44px, 6vw, 76px) clamp(28px, 5.5vw, 72px) 38px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      overflow-y: auto; scrollbar-width: none;
+      transform: translateY(-24px);
+      transition: transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .about-left::-webkit-scrollbar { display: none; }
+    .about-right {
+      position: relative; overflow: hidden;
+      background: var(--surface-2);
+      padding: clamp(44px, 6vw, 76px) clamp(24px, 4vw, 52px) 38px;
+      display: flex; flex-direction: column; justify-content: center; gap: 16px;
+      overflow-y: auto; scrollbar-width: none;
+      transform: translateY(24px);
+      transition: transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .about-right::-webkit-scrollbar { display: none; }
+    body.dark .about-right { background: #12151e; }
+    .about-screen.open .about-left,
+    .about-screen.open .about-right { transform: translateY(0); }
+    .about-close {
+      position: fixed; top: 20px; right: 22px; z-index: 115;
+      width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid var(--rule);
+      background: rgba(255, 255, 255, 0.72); color: var(--ink);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      cursor: pointer; font-size: 15px; display: grid; place-items: center;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.25s ease, border-color 0.2s, color 0.2s;
+    }
+    body.dark .about-close { background: rgba(17, 20, 27, 0.72); }
+    .about-screen.open .about-close { opacity: 1; pointer-events: auto; }
+    .about-close:hover { border-color: var(--accent); color: var(--accent); }
+    .about-owl {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: 78% center;
+      mix-blend-mode: multiply; opacity: 0.16; pointer-events: none;
+    }
+    body.dark .about-owl { mix-blend-mode: screen; opacity: 0.24; }
+    .about-title {
+      font-size: clamp(40px, 5.2vw, 76px); font-weight: 700;
+      letter-spacing: -0.045em; line-height: 0.96; margin: 16px 0 18px;
+    }
+    .about-title span { color: var(--accent); }
+    .about-lead {
+      font-family: var(--serif); font-size: clamp(16px, 1.35vw, 19px);
+      line-height: 1.54; color: var(--lead-ink); max-width: 520px;
+    }
+    .about-why {
+      margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--rule);
+      max-width: 520px;
+    }
+    .about-why p { font-size: 14px; line-height: 1.6; color: var(--muted); margin-top: 8px; }
+    .about-actions { margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .about-foot {
+      margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule);
+      font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.6;
+    }
+    .about-foot strong { color: var(--ink); }
+    .about-foot a { color: var(--accent); text-decoration: none; }
+    .about-foot a:hover { text-decoration: underline; }
+    .about-card {
+      position: relative; z-index: 2;
+      background: rgba(255, 255, 255, 0.72); border: 1px solid var(--rule);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-radius: 18px; padding: 22px 24px;
+    }
+    body.dark .about-card { background: rgba(14, 17, 24, 0.72); }
+    .about-card p { font-size: 13.5px; line-height: 1.58; color: var(--lead-ink); margin-top: 8px; }
+    .ab-r-row {
+      display: grid; grid-template-columns: 126px 1fr 48px; gap: 12px;
+      align-items: center; padding: 8px 0;
+      font-family: var(--mono); font-size: 11.5px;
+    }
+    .ab-r-track { height: 7px; border-radius: 99px; background: var(--bar-track); overflow: hidden; }
+    .ab-r-track i { display: block; height: 100%; border-radius: 99px; }
+    .ab-r-pts { text-align: right; font-weight: 700; color: var(--ink); }
+    @media (max-width: 900px) {
+      .about-screen { grid-template-columns: 1fr; overflow-y: auto; }
+      .about-left { border-right: none; border-bottom: 1px solid var(--rule); overflow: visible; padding: 62px 22px 28px; transform: none; }
+      .about-right { overflow: visible; padding: 24px 20px 36px; transform: none; }
+      .ab-r-row { grid-template-columns: 110px 1fr 44px; font-size: 11px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .ambient-bg, .book-float, .hero-lockup, .giant .t1-ch, .engraving-bg, .intro-ticker-track { animation: none !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
-      .book3d, .domino rect, .intro-left, .intro-right { transition: none !important; }
+      .book3d, .domino rect, .intro-left, .intro-right, .about-left, .about-right { transition: none !important; }
     }
   </style>
 </head>
@@ -2052,56 +2148,53 @@
     </div>
   </div>
 
-  <!-- About / Acerca Presentation Modal -->
-  <div class="modal-bg" id="aboutBg">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="aboutTitle" style="max-width:860px;">
-      <div class="m-hero" style="grid-template-columns:1fr;padding:30px 32px 24px;background:radial-gradient(ellipse 70% 90% at 85% 20%,rgba(232,152,62,0.28),#0f1218 68%);">
-        <button class="m-close" id="aboutClose" type="button" aria-label="Cerrar">✕</button>
-        <div class="m-meta" style="padding-right:42px;">
-          <div class="m-eye" id="aboutEye">OPEN JOURNAL HEALTH INDEX · HONDURAS</div>
-          <h2 id="aboutTitle">¿Qué es Colophon?</h2>
-          <p id="aboutLead">Portal unificado y observatorio abierto para descubrir, explorar y auditar en un solo lugar las revistas científicas OJS de Honduras, con datos reales verificables y acceso directo a sus artículos oficiales.</p>
+  <!-- A1 · Full-Screen Split About / Methodology View -->
+  <section class="about-screen" id="aboutBg" role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+    <button class="about-close" id="aboutClose" type="button" aria-label="Cerrar">✕</button>
+    <div class="about-left">
+      <div>
+        <div class="intro-logo">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <rect x="26" y="24" width="16" height="72" rx="4" fill="currentColor"/>
+            <rect x="52" y="24" width="16" height="72" rx="4" fill="currentColor" opacity="0.45"/>
+            <rect x="78" y="26" width="16" height="68" rx="4" transform="rotate(14 86 60)" fill="#e8983e"/>
+          </svg>
+          <span class="intro-eye" id="aboutEye">OPEN JOURNAL HEALTH INDEX · HONDURAS → LATAM</span>
+        </div>
+        <h2 class="about-title" id="aboutTitle">¿Qué es <span>Colophon</span>?</h2>
+        <p class="about-lead" id="aboutLead">Portal unificado y observatorio abierto para descubrir, explorar y auditar en un solo lugar las revistas científicas OJS, con datos reales verificables y acceso directo a sus artículos oficiales.</p>
+        <div class="about-why">
+          <div class="intro-eye" id="abWhyH">¿POR QUÉ IMPORTA?</div>
+          <p id="abWhyP">Muchas revistas latinoamericanas publican ciencia valiosa, pero sufren fallas invisibles de infraestructura (DOIs rotos, falta de preservación o ORCID ausente en Crossref). Colophon convierte esas señales en evidencia clara y guías paso a paso.</p>
+        </div>
+        <div class="about-actions">
+          <button class="intro-enter-btn" id="aboutBackBtn" type="button">← Volver al índice</button>
+          <a class="intro-ghost-btn" href="https://camjol.info" target="_blank" rel="noopener noreferrer">CAMJOL ↗</a>
+          <a class="intro-ghost-btn" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
         </div>
       </div>
-      <div class="m-prog-rail" aria-hidden="true"><i id="aboutProg"></i></div>
-      <div class="m-body no-sb" id="aboutBody">
-        <div class="grid-2">
-          <div class="box">
-            <h3 id="abRubricH">Rúbrica Abierta (0–100 pts)</h3>
-            <div class="bar-row"><span>DOI Crossref</span><div class="bar-bg"><i style="width:100%;background:var(--ok);"></i></div><span style="text-align:right;font-weight:700;">25 pts</span></div>
-            <div class="bar-row"><span>OAI-PMH</span><div class="bar-bg"><i style="width:80%;background:var(--ok);"></i></div><span style="text-align:right;font-weight:700;">20 pts</span></div>
-            <div class="bar-row"><span>HTTPS / SSL</span><div class="bar-bg"><i style="width:60%;background:var(--accent);"></i></div><span style="text-align:right;font-weight:700;">15 pts</span></div>
-            <div class="bar-row"><span>ORCID (3 capas)</span><div class="bar-bg"><i style="width:60%;background:var(--accent);"></i></div><span style="text-align:right;font-weight:700;">15 pts</span></div>
-            <div class="bar-row"><span>Licencia CC</span><div class="bar-bg"><i style="width:60%;background:var(--accent);"></i></div><span style="text-align:right;font-weight:700;">15 pts</span></div>
-            <div class="bar-row"><span>Preservación</span><div class="bar-bg"><i style="width:40%;background:var(--warn);"></i></div><span style="text-align:right;font-weight:700;">10 pts</span></div>
-          </div>
-          <div class="box">
-            <h3 id="abWhyH">¿Por qué importa?</h3>
-            <p id="abWhyP" style="font-size:13.5px;line-height:1.58;color:var(--lead-ink);">
-              Muchas revistas latinoamericanas publican ciencia valiosa, pero sufren fallas invisibles de infraestructura (DOIs rotos, falta de preservación o ORCID ausente en Crossref). Colophon audita cada revista con evidencia técnica verificable y enlaza directamente a sus artículos oficiales.
-            </p>
-            <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--rule);font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.6;" id="abAuthor">
-              Creado por <strong style="color:var(--ink);">Luis Leonel Mejía Romero</strong> · Tegucigalpa, Honduras<br>
-              ORCID: <a href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;">0009-0002-4199-7460 ↗</a>
-            </div>
-          </div>
-        </div>
-        <div class="box" style="margin-top:16px;">
-          <h3 id="abMethodH">Hallazgo Metodológico: Auditoría ORCID de 3 Capas</h3>
-          <p id="abMethodP" style="font-size:13.5px;line-height:1.58;color:var(--lead-ink);">
-            Revisar únicamente el feed <code>oai_dc</code> genera falsos negativos en el 100% de las revistas (CAMJOL e independientes). Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.
-          </p>
-        </div>
-      </div>
-      <div class="m-foot">
-        <span style="font-family:var(--mono);font-size:10.5px;color:var(--muted);" id="abLicense">Licencia MIT · Datos y código reproducibles</span>
-        <div class="m-foot-btns">
-          <a class="cta ghost" href="https://camjol.info" target="_blank" rel="noopener noreferrer">CAMJOL ↗</a>
-          <a class="cta pri" href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
-        </div>
+      <div class="about-foot" id="abAuthor">
+        Creado por <strong>Luis Leonel Mejía Romero</strong> · Tegucigalpa, Honduras<br>
+        ORCID: <a href="https://orcid.org/0009-0002-4199-7460" target="_blank" rel="noopener noreferrer">0009-0002-4199-7460 ↗</a> · <span id="abLicense">Licencia MIT</span>
       </div>
     </div>
-  </div>
+    <div class="about-right">
+      <img class="about-owl" id="aboutOwl" src="../assets/engraving-owl.jpg" alt="" aria-hidden="true" />
+      <div class="about-card">
+        <div class="intro-eye" id="abRubricH" style="margin-bottom:10px;">RÚBRICA ABIERTA (0–100 PTS)</div>
+        <div class="ab-r-row"><span>DOI Crossref</span><div class="ab-r-track"><i style="width:100%;background:var(--ok);"></i></div><span class="ab-r-pts">25 pts</span></div>
+        <div class="ab-r-row"><span>OAI-PMH 2.0</span><div class="ab-r-track"><i style="width:80%;background:var(--ok);"></i></div><span class="ab-r-pts">20 pts</span></div>
+        <div class="ab-r-row"><span>HTTPS / SSL</span><div class="ab-r-track"><i style="width:60%;background:var(--accent);"></i></div><span class="ab-r-pts">15 pts</span></div>
+        <div class="ab-r-row"><span>ORCID (3 capas)</span><div class="ab-r-track"><i style="width:60%;background:var(--accent);"></i></div><span class="ab-r-pts">15 pts</span></div>
+        <div class="ab-r-row"><span>Licencia CC</span><div class="ab-r-track"><i style="width:60%;background:var(--accent);"></i></div><span class="ab-r-pts">15 pts</span></div>
+        <div class="ab-r-row"><span>Preservación</span><div class="ab-r-track"><i style="width:40%;background:var(--warn);"></i></div><span class="ab-r-pts">10 pts</span></div>
+      </div>
+      <div class="about-card">
+        <div class="intro-eye" id="abMethodH">HALLAZGO METODOLÓGICO · AUDITORÍA ORCID DE 3 CAPAS</div>
+        <p id="abMethodP">Revisar únicamente el feed <code>oai_dc</code> genera falsos negativos en el 100% de las revistas (CAMJOL e independientes). Por eso Colophon cruza <strong>3 capas independientes</strong>: (1) registros Crossref, (2) HTML real de los artículos y (3) metadatos XML OAI-PMH.</p>
+      </div>
+    </div>
+  </section>
 
   <script>
     const SNAPSHOT_URL = "../data/snapshots/journals_hn.json";
@@ -3527,7 +3620,18 @@
       document.getElementById("modalBg").classList.remove("open");
       try { if (location.hash) history.replaceState(null, "", location.pathname + location.search); } catch {}
     };
-    const closeAbout = () => document.getElementById("aboutBg").classList.remove("open");
+    const openAbout = () => {
+      document.getElementById("aboutBg").classList.add("open");
+      document.body.classList.add("intro-open");
+      const btn = document.getElementById("aboutBackBtn");
+      if (btn) btn.textContent = LANG === "en" ? "← Back to index" : "← Volver al índice";
+    };
+    const closeAbout = () => {
+      document.getElementById("aboutBg").classList.remove("open");
+      if (!introCurtain || introCurtain.classList.contains("is-hidden")) {
+        document.body.classList.remove("intro-open");
+      }
+    };
     const cmdBg = document.getElementById("cmdBg");
     const cmdInput = document.getElementById("cmdInput");
     const closeCmd = () => cmdBg.classList.remove("open");
@@ -3622,10 +3726,10 @@
 
     document.getElementById("mClose").addEventListener("click", closeModal);
     document.getElementById("modalBg").addEventListener("click", (e) => { if (e.target.id === "modalBg") closeModal(); });
-    document.getElementById("aboutBtn").addEventListener("click", () => document.getElementById("aboutBg").classList.add("open"));
-    document.getElementById("fLinkAbt").addEventListener("click", () => document.getElementById("aboutBg").classList.add("open"));
+    document.getElementById("aboutBtn").addEventListener("click", openAbout);
+    document.getElementById("fLinkAbt").addEventListener("click", openAbout);
     document.getElementById("aboutClose").addEventListener("click", closeAbout);
-    document.getElementById("aboutBg").addEventListener("click", (e) => { if (e.target.id === "aboutBg") closeAbout(); });
+    document.getElementById("aboutBackBtn").addEventListener("click", closeAbout);
     // Cinematic 3D Cover Lightbox — true damped lerp physics (60fps silk-smooth)
     const cineBg = document.getElementById("cineBg");
     const cineBook = document.getElementById("cineBook");
@@ -3736,7 +3840,7 @@
       const isDark = mode === "dark";
       document.body.classList.toggle("dark", isDark);
       const owlSrc = isDark ? "../assets/engraving-owl-dark.jpg" : "../assets/engraving-owl.jpg";
-      document.querySelectorAll(".engraving-bg, .fc3-owl, #introOwl").forEach((img) => {
+      document.querySelectorAll(".engraving-bg, .fc3-owl, #introOwl, #aboutOwl").forEach((img) => {
         if (img.getAttribute("src") !== owlSrc) img.setAttribute("src", owlSrc);
       });
       themeBtn.textContent = isDark ? tr().light : tr().dark;
@@ -3764,7 +3868,7 @@
       introCurtain.classList.add("is-leaving");
       document.body.classList.remove("intro-open");
       if (openAboutAfter) {
-        setTimeout(() => document.getElementById("aboutBg").classList.add("open"), 420);
+        setTimeout(() => openAbout(), 420);
       }
       setTimeout(() => introCurtain.classList.add("is-hidden"), 900);
     };
