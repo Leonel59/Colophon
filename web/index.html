@@ -152,8 +152,8 @@
       border-radius: 999px;
       background: var(--pill-bg);
       color: var(--pill-fg);
-      backdrop-filter: blur(18px) saturate(140%);
-      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      backdrop-filter: blur(10px) saturate(130%);
+      -webkit-backdrop-filter: blur(10px) saturate(130%);
       border: 1px solid var(--pill-border);
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
       font-size: 12.5px; letter-spacing: 0.02em;
@@ -331,6 +331,7 @@
     /* === K3 · Editorial Stat Hero + Barras 3 Capas === */
     .k3-section {
       max-width: 1400px; margin: 0 auto; padding: 0 32px 26px;
+      min-height: 224px;
     }
     .k3-wrap {
       display: grid; grid-template-columns: minmax(250px, 310px) 1fr; gap: 16px;
@@ -516,9 +517,11 @@
       top: -8%; left: -8%;
       width: 116%; height: 116%;
       object-fit: cover;
-      filter: blur(22px) saturate(140%) brightness(0.44);
+      filter: blur(10px) saturate(120%) brightness(0.46);
       z-index: 0; pointer-events: none;
     }
+    /* Keep GPU blur textures active ONLY for cards near/in the viewport */
+    .stack-card:not(.in-view) .ambient-bg { opacity: 0; visibility: hidden; }
     .ambient-overlay {
       position: absolute; inset: 0; z-index: 1; pointer-events: none;
       background:
@@ -1890,7 +1893,7 @@
           <button class="intro-enter-btn" id="introEnterBtn" type="button">Entrar a Honduras →</button>
           <button class="intro-ghost-btn" id="introMethodBtn" type="button">Ver metodología</button>
         </div>
-        <div class="intro-country-strip" id="introCountries" role="tablist" aria-label="Países de Centroamérica"></div>
+        <div class="intro-country-strip" id="introCountries" role="group" aria-label="Países de Centroamérica"></div>
         <div class="intro-ticker" aria-hidden="true">
           <div class="intro-ticker-track">
             <span><b>TLS/SSL</b> 29/29</span><span>·</span>
@@ -1948,9 +1951,10 @@
     <button class="theme-btn" id="themeBtn" type="button" aria-label="Cambiar tema">Oscuro</button>
   </nav>
 
+  <main id="mainContent">
   <div class="engraving-hero-wrap">
     <div class="paper-grain" aria-hidden="true"></div>
-    <img class="engraving-bg" src="../assets/engraving-owl.jpg" alt="" aria-hidden="true" decoding="async" />
+    <img class="engraving-bg" src="../assets/engraving-owl.jpg" alt="" aria-hidden="true" decoding="async" fetchpriority="high" />
 
     <header class="hero" id="top">
       <div class="hero-top">
@@ -2074,6 +2078,7 @@
       </div>
     </footer>
   </div>
+  </main>
 
   <!-- Full Interactive Journal Modal -->
   <div class="modal-bg" id="modalBg">
@@ -2095,11 +2100,11 @@
       </div>
 
       <div class="tabs no-sb" role="tablist">
-        <button class="tab active" data-t="articulos" type="button" id="tabArtLabel">Ver Revista</button>
-        <button class="tab" data-t="resumen" type="button" id="tabResLabel">Resumen &amp; Salud</button>
-        <button class="tab" data-t="tecnica" type="button" id="tabTecLabel">Evidencia Técnica</button>
-        <button class="tab" data-t="derechos" type="button" id="tabDerLabel">Derechos &amp; Acceso</button>
-        <button class="tab" data-t="compartir" type="button" id="tabShareLabel">Compartir</button>
+        <button class="tab active" data-t="articulos" type="button" id="tabArtLabel" role="tab" aria-selected="true">Ver Revista</button>
+        <button class="tab" data-t="resumen" type="button" id="tabResLabel" role="tab" aria-selected="false">Resumen &amp; Salud</button>
+        <button class="tab" data-t="tecnica" type="button" id="tabTecLabel" role="tab" aria-selected="false">Evidencia Técnica</button>
+        <button class="tab" data-t="derechos" type="button" id="tabDerLabel" role="tab" aria-selected="false">Derechos &amp; Acceso</button>
+        <button class="tab" data-t="compartir" type="button" id="tabShareLabel" role="tab" aria-selected="false">Compartir</button>
       </div>
       <div class="m-prog-rail" aria-hidden="true"><i id="modalProg"></i></div>
 
@@ -2590,22 +2595,24 @@
       scroll3DRaf = 0;
       if (prefersReducedMotion() || window.innerWidth <= 680) return;
       const vh = window.innerHeight || 1;
+      // Batch DOM reads first to eliminate forced reflows
+      const updates = [];
       document.querySelectorAll(".stack-card.in-view").forEach((card) => {
         if (card.classList.contains("is-tilting")) return;
         const book = card.querySelector(".book3d");
         if (!book) return;
         const rect = card.getBoundingClientRect();
-        // -1 when card is entering from bottom, 0 when centered/sticky, +1 when passed top
-        const norm = Math.max(-1, Math.min(1, ((rect.top + rect.height * 0.5) - vh * 0.5) / (vh * 0.65)));
-        const ry = (-18 + norm * 14).toFixed(1);
-        const rx = (4 - norm * 10).toFixed(1);
-        const gx = (32 + norm * 22).toFixed(0);
-        const gy = (28 - norm * 14).toFixed(0);
-        book.style.setProperty("--ry", `${ry}deg`);
-        book.style.setProperty("--rx", `${rx}deg`);
-        book.style.setProperty("--gx", `${gx}%`);
-        book.style.setProperty("--gy", `${gy}%`);
+        updates.push({ book, top: rect.top, height: rect.height });
       });
+      // Then batch CSS variable writes
+      for (let i = 0; i < updates.length; i++) {
+        const u = updates[i];
+        const norm = Math.max(-1, Math.min(1, ((u.top + u.height * 0.5) - vh * 0.5) / (vh * 0.65)));
+        u.book.style.setProperty("--ry", `${(-18 + norm * 14).toFixed(1)}deg`);
+        u.book.style.setProperty("--rx", `${(4 - norm * 10).toFixed(1)}deg`);
+        u.book.style.setProperty("--gx", `${(32 + norm * 22).toFixed(0)}%`);
+        u.book.style.setProperty("--gy", `${(28 - norm * 14).toFixed(0)}%`);
+      }
     };
     const scheduleScroll3D = () => {
       if (!scroll3DRaf) scroll3DRaf = requestAnimationFrame(updateScroll3D);
@@ -2892,7 +2899,11 @@
     }
 
     function switchTab(tabKey) {
-      document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("active", x.dataset.t === tabKey));
+      document.querySelectorAll(".tab").forEach((x) => {
+        const isAct = x.dataset.t === tabKey;
+        x.classList.toggle("active", isAct);
+        x.setAttribute("aria-selected", String(isAct));
+      });
       document.querySelectorAll(".pane").forEach((x) => x.classList.toggle("active", x.id === `pane-${tabKey}`));
       const mb = document.getElementById("modalBody");
       if (mb) { mb.scrollTop = 0; }
