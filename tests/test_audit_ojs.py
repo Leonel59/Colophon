@@ -7,6 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from pipeline import audit_aggregated as aa  # noqa: E402
 from pipeline import audit_ojs as ao  # noqa: E402
 from pipeline import history  # noqa: E402
 from pipeline import scoring  # noqa: E402
@@ -93,6 +94,21 @@ class TestParsers(unittest.TestCase):
         self.assertEqual(ao.parse_oai_metadata_formats(xml), ["jats", "marcxml", "oai_dc"])
         self.assertEqual(ao.parse_oai_metadata_formats("<!DOCTYPE x><OAI-PMH/>"), [])
         self.assertEqual(ao.parse_oai_metadata_formats("<broken xml"), [])
+
+    def test_build_oai_list_records_url_with_set(self) -> None:
+        self.assertEqual(
+            ao.build_oai_list_records_url("https://example.org/oai", "oai_dc"),
+            "https://example.org/oai?verb=ListRecords&metadataPrefix=oai_dc",
+        )
+        self.assertEqual(
+            ao.build_oai_list_records_url(
+                "https://www.revistas.una.ac.cr/index.php/index/oai",
+                "marcxml",
+                oai_set="economia",
+                from_date="2023-01-01",
+            ),
+            "https://www.revistas.una.ac.cr/index.php/index/oai?verb=ListRecords&metadataPrefix=marcxml&set=economia&from=2023-01-01",
+        )
 
     def test_parse_oai_sample_records(self) -> None:
         xml = """<?xml version="1.0" encoding="UTF-8"?>
@@ -327,6 +343,136 @@ class TestHistory(unittest.TestCase):
         self.assertEqual(salus["delta"], 10)
         self.assertEqual(salus["improved_checks"], ["preservation"])
         self.assertEqual(salus["regressed_checks"], [])
+
+
+class TestCostaRicaSnapshotIntegrity(unittest.TestCase):
+    """Integrity, rubric math, HTTPS, and WAF-exclusion checks for Costa Rica (UCR + TEC)."""
+
+    def test_cr_snapshot_matches_config_and_scoring(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        cfg = json.loads((root / "config" / "journals_cr.json").read_text(encoding="utf-8"))
+        snap = json.loads((root / "data" / "snapshots" / "journals_cr.json").read_text(encoding="utf-8"))
+        journals = snap["journals"]
+
+        # Exact unique slug coverage
+        cfg_slugs = {j["slug"] for j in cfg["journals"]}
+        snap_slugs = [j["slug"] for j in journals]
+        self.assertEqual(len(snap_slugs), len(set(snap_slugs)), "Duplicate slugs in CR snapshot")
+        self.assertEqual(set(snap_slugs), cfg_slugs, "CR snapshot slugs differ from config")
+        self.assertEqual(len(journals), 62)
+
+        # Host-type breakdown (49 UCR + 13 TEC)
+        ucr_cnt = sum(1 for j in journals if j.get("host_type") == "ucr")
+        tec_cnt = sum(1 for j in journals if j.get("host_type") == "tec")
+        self.assertEqual(ucr_cnt, 49)
+        self.assertEqual(tec_cnt, 13)
+
+        # Transparent WAF exclusions documented
+        excluded = [e["portal"] for e in (cfg.get("notes", {}).get("excluded_portals") or [])]
+        self.assertTrue(any("UNA" in p for p in excluded))
+        self.assertTrue(any("UNED" in p for p in excluded))
+
+        # Rubric math, strictly HTTPS, valid check enums, descending sort
+        valid_states = {"ok", "warn", "bad"}
+        scores = []
+        for j in journals:
+            self.assertEqual(j.get("country_code"), "CR")
+            self.assertTrue(j["url"].startswith("https://"), f"Non-HTTPS URL: {j['slug']}")
+            self.assertTrue(j["oai_url"].startswith("https://"), f"Non-HTTPS OAI URL: {j['slug']}")
+            self.assertEqual(set(j["checks"].keys()), set(scoring.WEIGHTS.keys()))
+            for k, v in j["checks"].items():
+                self.assertIn(v, valid_states, f"Invalid state {k}={v} on {j['slug']}")
+            exp_score = scoring.compute_score(j["checks"])
+            self.assertEqual(j["score"], exp_score, f"Score mismatch on {j['slug']}")
+            self.assertEqual(j["grade"], scoring.grade_from_score(exp_score))
+            scores.append(j["score"])
+
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        s = snap["summary"]
+        self.assertEqual(s["journals_audited"], len(journals))
+        self.assertAlmostEqual(s["average_score"], round(sum(scores) / len(scores), 1), places=1)
+        for key in ("ssl", "oai", "doi", "orcid", "license", "preservation"):
+            self.assertEqual(s[f"{key}_ok"], sum(1 for j in journals if j["checks"][key] == "ok"))
+
+        # Verify every declared cover_url has a real local WebP asset
+        for j in journals:
+            if j.get("cover_url"):
+                self.assertTrue(j["cover_url"].startswith("https://"), f"Non-HTTPS cover_url: {j['slug']}")
+                cov = root / "assets" / "covers" / f"{j['slug']}.webp"
+                self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing CR WebP cover: {j['slug']}")
+
+    def test_cr_articles_alignment(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        cfg = json.loads((root / "config" / "journals_cr.json").read_text(encoding="utf-8"))
+        arts = json.loads((root / "data" / "snapshots" / "articles_cr.json").read_text(encoding="utf-8"))
+        by_slug = arts["by_slug"]
+        cfg_slugs = {j["slug"] for j in cfg["journals"]}
+        self.assertEqual(set(by_slug.keys()), cfg_slugs)
+        counted = 0
+        for slug, bucket in by_slug.items():
+            for a in bucket.get("articles", []):
+                self.assertTrue(a.get("title", "").strip(), f"Blank article title in {slug}")
+                for key in ("url", "pdf_url"):
+                    val = a.get(key)
+                    if val:
+                        self.assertTrue(val.startswith("https://"), f"Non-HTTPS article URL {slug}.{key}={val}")
+                counted += 1
+        self.assertEqual(arts["articles_saved"], counted)
+        self.assertGreaterEqual(counted, 500)
+
+
+class TestAggregatedAuditor(unittest.TestCase):
+    """Offline unit tests for open-API aggregated auditing (Crossref, DOAJ, OpenAlex)."""
+
+    def test_parse_crossref_works(self) -> None:
+        payload = {
+            "message": {
+                "items": [
+                    {
+                        "DOI": "10.22458/urj.v16i1.1234",
+                        "author": [{"ORCID": "https://orcid.org/0000-0002-1825-0097"}],
+                        "license": [{"URL": "https://creativecommons.org/licenses/by/4.0/"}],
+                    },
+                    {"DOI": "10.22458/urj.v16i1.1235", "author": [{"given": "Ana"}]},
+                ]
+            }
+        }
+        parsed = aa.parse_crossref_works(payload)
+        self.assertEqual(parsed["works_sampled"], 2)
+        self.assertEqual(parsed["works_with_orcid"], 1)
+        self.assertEqual(parsed["works_with_license"], 1)
+        self.assertEqual(parsed["license_urls"], ["https://creativecommons.org/licenses/by/4.0/"])
+
+    def test_parse_doaj_response(self) -> None:
+        payload = {
+            "results": [
+                {
+                    "bibjson": {
+                        "title": "Cuadernos de Investigación UNED",
+                        "license": [{"type": "CC BY"}],
+                        "preservation": {"service": ["LOCKSS", "PKP PN"]},
+                        "publisher": {"name": "UNED"},
+                    }
+                }
+            ]
+        }
+        parsed = aa.parse_doaj_response(payload)
+        self.assertTrue(parsed["indexed"])
+        self.assertEqual(parsed["licenses"], ["CC BY"])
+        self.assertEqual(parsed["preservation_services"], ["LOCKSS", "PKP PN"])
+        self.assertFalse(aa.parse_doaj_response({"results": []})["indexed"])
+
+    def test_parse_openalex_source(self) -> None:
+        parsed = aa.parse_openalex_source(
+            {"id": "https://openalex.org/S123", "works_count": 500, "is_oa": True, "is_in_doaj": True}
+        )
+        self.assertTrue(parsed["indexed"])
+        self.assertEqual(parsed["works_count"], 500)
+        self.assertFalse(aa.parse_openalex_source({})["indexed"])
 
 
 if __name__ == "__main__":

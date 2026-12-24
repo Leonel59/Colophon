@@ -709,7 +709,8 @@
       display: grid; grid-template-columns: 112px 1fr auto; gap: 22px; align-items: center;
       flex-shrink: 0; background: #101218; color: #f6f4ee;
     }
-    @media (max-width: 720px) { .m-hero { grid-template-columns: 74px 1fr; padding: 22px 18px; } .m-score-box { display: none; } }
+    .m-hero.no-cov { grid-template-columns: 1fr auto; }
+    @media (max-width: 720px) { .m-hero { grid-template-columns: 74px 1fr; padding: 22px 18px; } .m-hero.no-cov { grid-template-columns: 1fr; } .m-score-box { display: none; } }
     .m-bg {
       position: absolute; inset: -34px; width: calc(100% + 68px); height: calc(100% + 68px);
       object-fit: cover; filter: blur(36px) saturate(155%) brightness(0.42); z-index: 0;
@@ -1895,20 +1896,7 @@
         </div>
         <div class="intro-country-strip" id="introCountries" role="group" aria-label="Países de Centroamérica"></div>
         <div class="intro-ticker" aria-hidden="true">
-          <div class="intro-ticker-track">
-            <span><b>TLS/SSL</b> 29/29</span><span>·</span>
-            <span><b>OAI-PMH 2.0</b> 28/29</span><span>·</span>
-            <span><b>CROSSREF DOI</b> 24/29</span><span>·</span>
-            <span><b>ORCID iD</b> 3-LAYER</span><span>·</span>
-            <span><b>CREATIVE COMMONS</b> 13/29</span><span>·</span>
-            <span><b>PKP PN · LOCKSS</b> 16/29</span><span>·</span>
-            <span><b>TLS/SSL</b> 29/29</span><span>·</span>
-            <span><b>OAI-PMH 2.0</b> 28/29</span><span>·</span>
-            <span><b>CROSSREF DOI</b> 24/29</span><span>·</span>
-            <span><b>ORCID iD</b> 3-LAYER</span><span>·</span>
-            <span><b>CREATIVE COMMONS</b> 13/29</span><span>·</span>
-            <span><b>PKP PN · LOCKSS</b> 16/29</span><span>·</span>
-          </div>
+          <div class="intro-ticker-track" id="introTickerTrack"></div>
         </div>
         <div class="intro-fan-mobile" aria-hidden="true">
           <img class="intro-cf" src="../assets/covers/CEIBA.webp" alt="" />
@@ -1959,7 +1947,14 @@
     <header class="hero" id="top">
       <div class="hero-top">
         <span>Open Journal Health Index · Datos Reales en Vivo</span>
-        <span id="snapStamp">Cargando snapshot...</span>
+        <span style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <span id="snapStamp">Cargando snapshot...</span>
+          <span class="hero-country-sw" aria-label="Cambiar país">
+            <a href="./" id="swHN" style="color:inherit;text-decoration:none;opacity:0.65;">HN</a>
+            <span aria-hidden="true" style="opacity:0.4;">·</span>
+            <a href="?country=cr" id="swCR" style="color:inherit;text-decoration:none;opacity:0.65;">CR</a>
+          </span>
+        </span>
       </div>
       <div class="hero-lockup">
         <svg class="hero-mark domino" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Twin Spines + Slash">
@@ -1993,6 +1988,8 @@
       <button class="chip" data-f="other" type="button" id="fOther">Otras HN</button>
       <button class="chip" data-f="camjol" type="button" id="fCamjol">CAMJOL</button>
       <button class="chip" data-f="independent" type="button" id="fIndep">Independientes</button>
+      <button class="chip" data-f="ucr" type="button" id="fUcr" style="display:none;">UCR</button>
+      <button class="chip" data-f="tec" type="button" id="fTec" style="display:none;">TEC</button>
     </div>
     <button class="cmd-trigger" id="cmdOpenBtn" type="button" aria-label="Buscar revistas o artículos">
       <span class="cmd-lbl">
@@ -2032,6 +2029,37 @@
       </table>
     </div>
     <div class="pager" id="tablePager"></div>
+  </section>
+
+  <!-- Separate transparent section for WAF-gated journals audited via open APIs (never mixed with live scores) -->
+  <section class="table-section" id="aggSection" style="display:none;margin-top:34px;">
+    <div class="table-head">
+      <div>
+        <h2 id="aggHeading">Auditadas vía APIs abiertas · UNA y UNED</h2>
+        <div class="meta" id="aggMeta">Snapshot separado (<code>audit_mode: aggregated_api</code>) · Sin peticiones directas a portales protegidos por WAF.</div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th id="aggThJ">Revista / ISSN</th>
+            <th>Institución</th>
+            <th>SSL / OAI</th>
+            <th>Crossref DOI</th>
+            <th>ORCID CR</th>
+            <th>DOAJ</th>
+            <th>Licencia</th>
+            <th>Preserv. DOAJ</th>
+            <th>OpenAlex</th>
+          </tr>
+        </thead>
+        <tbody id="aggBody"></tbody>
+      </table>
+    </div>
+    <p id="aggNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:10px 4px 0;line-height:1.6;">
+      UNA (F5 BIG-IP /TSPD/) y UNED (Radware Bot Manager) no se auditan en vivo para respetar sus WAF y evitar falsos negativos. Sus señales provienen exclusivamente de Crossref REST API, DOAJ API y OpenAlex API.
+    </p>
   </section>
 
     <footer class="f1-footer">
@@ -2336,9 +2364,42 @@
   </section>
 
   <script>
-    const SNAPSHOT_URL = "../data/snapshots/journals_hn.json";
-    const ARTICLES_URL = "../data/snapshots/articles_hn.json";
-    const HISTORY_URL = "../data/snapshots/history/index.json";
+    const COUNTRIES_CFG = {
+      hn: {
+        code: "HN",
+        name: "Honduras",
+        snapshotUrl: "../data/snapshots/journals_hn.json",
+        articlesUrl: "../data/snapshots/articles_hn.json",
+        historyUrl: "../data/snapshots/history/index.json",
+        sourceLabel: "CAMJOL",
+        sourceUrl: "https://camjol.info"
+      },
+      cr: {
+        code: "CR",
+        name: "Costa Rica",
+        snapshotUrl: "../data/snapshots/journals_cr.json",
+        articlesUrl: "../data/snapshots/articles_cr.json",
+        historyUrl: null,
+        aggregatedUrl: "../data/snapshots/journals_cr_aggregated.json",
+        sourceLabel: "UCR · TEC",
+        sourceUrl: "https://revistas.ucr.ac.cr"
+      }
+    };
+    const ACTIVE_COUNTRY = (() => {
+      try {
+        const raw = (new URLSearchParams(location.search).get("country") || "hn").toLowerCase();
+        return COUNTRIES_CFG[raw] ? raw : "hn";
+      } catch {
+        return "hn";
+      }
+    })();
+    const COUNTRY_INFO = COUNTRIES_CFG[ACTIVE_COUNTRY];
+    const SNAPSHOT_URL = COUNTRY_INFO.snapshotUrl;
+    const ARTICLES_URL = COUNTRY_INFO.articlesUrl;
+    const HISTORY_URL = COUNTRY_INFO.historyUrl;
+    const AGGREGATED_URL = COUNTRY_INFO.aggregatedUrl || null;
+    const COUNTRY_SUMMARIES = {};
+    let AGGREGATED = null;
     const PALETTES = [
       "linear-gradient(155deg,#1d2e27,#0c1411)",
       "linear-gradient(155deg,#2a2118,#0f0c09)",
@@ -2493,7 +2554,20 @@
       });
       document.getElementById("langBtn").textContent = LANG === "es" ? "EN" : "ES";
       document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? t.light : t.dark;
-      document.getElementById("heroLead").innerHTML = t.hero_lead;
+      const isCR = ACTIVE_COUNTRY === "cr";
+      const swHN = document.getElementById("swHN");
+      const swCR = document.getElementById("swCR");
+      if (swHN && swCR) {
+        swHN.style.opacity = isCR ? "0.55" : "1";
+        swHN.style.fontWeight = isCR ? "500" : "700";
+        swCR.style.opacity = isCR ? "1" : "0.55";
+        swCR.style.fontWeight = isCR ? "700" : "500";
+      }
+      document.getElementById("heroLead").innerHTML = isCR
+        ? (LANG === "en"
+          ? `Open technical audit of <strong>Costa Rica</strong> university OJS journals (UCR &amp; TEC): reproducible evidence for SSL, OAI-PMH, Crossref DOIs, ORCID (including <code>marcxml</code>), Creative Commons, and digital preservation. UNA and UNED are transparently excluded due to WAF bot challenges.`
+          : `Auditoría técnica abierta de revistas científicas OJS de <strong>Costa Rica</strong> (UCR y TEC): evidencia reproducible de SSL, OAI-PMH, DOI Crossref, ORCID (incluido <code>marcxml</code>), Creative Commons y preservación digital. UNA y UNED se excluyen de forma transparente por retos WAF.`)
+        : t.hero_lead;
       document.getElementById("heroHint").textContent = t.hero_hint;
       document.getElementById("fAll").textContent = t.f_all;
       document.getElementById("fAlta").textContent = t.f_alta;
@@ -2503,6 +2577,14 @@
       document.getElementById("fOther").textContent = t.f_other;
       document.getElementById("fCamjol").textContent = t.f_camjol;
       document.getElementById("fIndep").textContent = t.f_indep;
+      ["fUnah", "fOther", "fCamjol", "fIndep"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = isCR ? "none" : "";
+      });
+      ["fUcr", "fTec"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.style.display = isCR ? "" : "none";
+      });
       document.getElementById("tableHeading").textContent = t.table_h;
       document.getElementById("tableMeta").textContent = t.table_m;
       document.getElementById("thJournal").textContent = t.th_j;
@@ -2517,9 +2599,13 @@
       document.getElementById("hLinkBox").textContent = LANG === "en" ? "Direct Link" : "Enlace Directo";
       document.getElementById("dlCardBtn").textContent = LANG === "en" ? "Download PNG (16:9)" : "Descargar PNG (16:9)";
       document.getElementById("copyShareBtn").textContent = LANG === "en" ? "Copy link" : "Copiar enlace";
-      document.getElementById("fc3Top").textContent = LANG === "en"
-        ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
-        : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS";
+      document.getElementById("fc3Top").textContent = isCR
+        ? (LANG === "en"
+          ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · COSTA RICA"
+          : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · COSTA RICA")
+        : (LANG === "en"
+          ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
+          : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS");
       document.getElementById("artSearch").placeholder = t.search_ph;
       document.getElementById("hOrcidBox").textContent = t.h_orcid;
       document.getElementById("hChecksBox").textContent = t.h_checks;
@@ -2532,7 +2618,11 @@
       document.getElementById("rPdf").textContent = t.r_pdf;
       document.getElementById("rPdfVal").textContent = t.r_pdf_val;
       document.getElementById("rNote").textContent = t.r_note;
-      document.getElementById("mFootNote").textContent = t.m_foot;
+      document.getElementById("mFootNote").textContent = isCR
+        ? (LANG === "en"
+          ? "Covers and live articles linked from official portals (UCR & TEC)"
+          : "Portadas y artículos reales enlazados desde sus portales oficiales (UCR y TEC)")
+        : t.m_foot;
       document.getElementById("aboutTitle").textContent = t.ab_title;
       document.getElementById("aboutLead").textContent = t.ab_lead;
       document.getElementById("abRubricH").textContent = t.ab_rubric;
@@ -2541,16 +2631,21 @@
       document.getElementById("abMethodH").textContent = t.ab_method;
       document.getElementById("abMethodP").innerHTML = t.ab_method_p;
       document.getElementById("abLicense").textContent = t.ab_lic;
-      document.getElementById("fDesc").textContent = LANG === "en"
-        ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 29} Honduran OJS scientific journals (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independent portals).`
-        : `Portal unificado y auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 29} revistas científicas OJS de Honduras (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independientes).`;
+      document.getElementById("fDesc").textContent = isCR
+        ? (LANG === "en"
+          ? `Open technical audit of ${SNAP?.summary?.journals_audited ?? 62} Costa Rican university OJS journals (UCR & TEC).`
+          : `Auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 62} revistas científicas OJS universitarias de Costa Rica (UCR y TEC).`)
+        : (LANG === "en"
+          ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 29} Honduran OJS scientific journals (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independent portals).`
+          : `Portal unificado y auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 29} revistas científicas OJS de Honduras (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independientes).`);
       document.getElementById("fColNav").textContent = LANG === "en" ? "Navigation" : "Navegación";
       document.getElementById("fLinkRev").textContent = LANG === "en" ? `Journals (${SNAP?.summary?.journals_audited ?? 25})` : `Revistas (${SNAP?.summary?.journals_audited ?? 25})`;
       document.getElementById("fLinkIdx").textContent = LANG === "en" ? "National Index" : "Índice Nacional";
       document.getElementById("fLinkTbl").textContent = LANG === "en" ? "Forensic Matrix" : "Matriz Forense";
       document.getElementById("fLinkAbt").textContent = LANG === "en" ? "About the Project" : "Acerca del Proyecto";
       document.getElementById("fColSrc").textContent = LANG === "en" ? "Resources" : "Recursos";
-      document.getElementById("fLinkCam").textContent = LANG === "en" ? "Source: CAMJOL ↗" : "Fuente: CAMJOL ↗";
+      document.getElementById("fLinkCam").textContent = LANG === "en" ? `Source: ${COUNTRY_INFO.sourceLabel} ↗` : `Fuente: ${COUNTRY_INFO.sourceLabel} ↗`;
+      document.getElementById("fLinkCam").href = COUNTRY_INFO.sourceUrl;
       document.getElementById("fLinkOrc").textContent = LANG === "en" ? "Author ORCID ↗" : "ORCID del Autor ↗";
       document.getElementById("fLinkLogo").textContent = LANG === "en" ? "Download Logo SVG ↓" : "Descargar Logo SVG ↓";
       document.getElementById("fColRig").textContent = LANG === "en" ? "Authorship & Rights" : "Autoría & Derechos";
@@ -2574,14 +2669,37 @@
       if (activeFilter === "other") return list.filter((j) => !isUnah(j));
       if (activeFilter === "camjol") return list.filter((j) => (j.host_type || "camjol") === "camjol");
       if (activeFilter === "independent") return list.filter((j) => j.host_type === "independent");
+      if (activeFilter === "ucr") return list.filter((j) => j.host_type === "ucr");
+      if (activeFilter === "tec") return list.filter((j) => j.host_type === "tec");
       return list;
+    }
+
+    function orcidLabelFor(j) {
+      const ev = j.evidence || {};
+      if ((ev.orcids_crossref_tested ?? 0) > 0) {
+        return `${ev.orcids_crossref_hits ?? 0}/${ev.orcids_crossref_tested} ORCID Crossref`;
+      }
+      if (ev.oai_alt_format_with_orcid) {
+        return `${ev.orcids_detected_oai_alt ?? 0} ORCID (${ev.oai_alt_format_with_orcid})`;
+      }
+      if ((ev.orcids_detected_oai ?? 0) > 0) {
+        return `${ev.orcids_detected_oai} ORCID (OAI)`;
+      }
+      return `${ev.orcids_detected_html ?? 0} ORCID`;
+    }
+
+    function hostLabelFor(j) {
+      if (j.host_type === "ucr") return "UCR (OJS)";
+      if (j.host_type === "tec") return "TEC (OJS)";
+      if (j.host_type === "independent") return "Portal Independiente (OJS)";
+      return "CAMJOL (OJS)";
     }
 
     function buildSummaryLine(j) {
       const ev = j.evidence || {};
       const parts = [
         `${ev.dois_resolved_crossref ?? 0}/${ev.dois_tested ?? 0} DOIs en Crossref`,
-        `${ev.orcids_crossref_hits ?? 0}/${ev.orcids_crossref_tested ?? 0} ORCID Crossref`,
+        orcidLabelFor(j),
         (ev.preservation_signals || []).length ? `Preservación ${ev.preservation_signals.join("/")}` : "Sin preservación detectada"
       ];
       if (ev.license_label) parts.push(ev.license_label.replace(" (vía OAI-PMH)", "").replace(" (vía /about)", ""));
@@ -2744,8 +2862,10 @@
       const sum = SNAP.summary || {};
       const n = sum.journals_audited || 0;
       const stamp = String(SNAP.generated_at || "").slice(0, 10);
-      const htmlAny = (SNAP.journals || []).filter((j) => (j.evidence?.orcids_article_html_hits || 0) > 0).length;
+      const htmlAny = (SNAP.journals || []).filter((j) => (j.evidence?.orcids_article_html_hits || j.evidence?.orcids_detected_html || 0) > 0).length;
+      const oaiAltAny = (SNAP.journals || []).filter((j) => (j.evidence?.orcids_detected_oai_alt || 0) > 0).length;
       const crOk = sum.orcid_ok ?? 0;
+      const isCR = ACTIVE_COUNTRY === "cr";
 
       document.getElementById("snapStamp").textContent = `${SNAP.region} · Corte ${stamp} UTC`;
 
@@ -2767,12 +2887,19 @@
             </div>
             <div class="k3-find">
               <div>
-                <div class="ftag">${t.find_tag}</div>
-                <p>${t.find_p}</p>
+                <div class="ftag">${isCR ? (LANG === "en" ? "Key Finding · UCR vs TEC & OAI Formats" : "Hallazgo clave · UCR vs TEC y formatos OAI") : t.find_tag}</div>
+                <p>${isCR
+                  ? (LANG === "en"
+                    ? `<code>oai_dc</code> exposes <strong>0/${n}</strong> ORCIDs, yet <strong>${oaiAltAny}/${n}</strong> journals expose them in <code>marcxml</code>. UCR drives 100% of verified ORCID and preservation coverage.`
+                    : `<code>oai_dc</code> expone <strong>0/${n}</strong> ORCIDs, pero <strong>${oaiAltAny}/${n}</strong> revistas sí los exponen en <code>marcxml</code>. UCR concentra el 100% de ORCID y preservación detectada.`)
+                  : t.find_p}</p>
               </div>
               <div class="k3-bars">
-                <div class="k3-br"><span>Art. HTML</span><div class="k3-bg"><i style="background:var(--ok);" data-w="${n ? Math.round((htmlAny / n) * 100) : 0}"></i></div><span>${htmlAny}/${n}</span></div>
-                <div class="k3-br"><span>Crossref</span><div class="k3-bg"><i style="background:var(--warn);" data-w="${n ? Math.round((crOk / n) * 100) : 0}"></i></div><span>${crOk}/${n}</span></div>
+                ${isCR
+                  ? `<div class="k3-br"><span>marcxml</span><div class="k3-bg"><i style="background:var(--ok);" data-w="${n ? Math.round((oaiAltAny / n) * 100) : 0}"></i></div><span>${oaiAltAny}/${n}</span></div>
+                     <div class="k3-br"><span>Preserv.</span><div class="k3-bg"><i style="background:var(--warn);" data-w="${n ? Math.round(((sum.preservation_ok ?? 0) / n) * 100) : 0}"></i></div><span>${sum.preservation_ok ?? 0}/${n}</span></div>`
+                  : `<div class="k3-br"><span>Art. HTML</span><div class="k3-bg"><i style="background:var(--ok);" data-w="${n ? Math.round((htmlAny / n) * 100) : 0}"></i></div><span>${htmlAny}/${n}</span></div>
+                     <div class="k3-br"><span>Crossref</span><div class="k3-bg"><i style="background:var(--warn);" data-w="${n ? Math.round((crOk / n) * 100) : 0}"></i></div><span>${crOk}/${n}</span></div>`}
                 <div class="k3-br is-muted"><span>${t.orcid_xml}</span><div class="k3-bg is-omitted" title="${esc(t.oai_omit_tip || "")}"></div><span class="k3-omit-tag">${t.oai_omit_lbl ? t.oai_omit_lbl(n) : `0/${n}`}</span></div>
               </div>
             </div>
@@ -2798,7 +2925,7 @@
           { txt: `SSL · ${j.checks.ssl === "ok" ? "OK" : j.checks.ssl === "warn" ? "PARCIAL" : "NO"}`, st: j.checks.ssl },
           { txt: `OAI · ${j.checks.oai === "ok" ? "OK" : j.checks.oai === "warn" ? "PARCIAL" : "NO"}`, st: j.checks.oai },
           { txt: `DOI · ${ev.dois_resolved_crossref ?? 0}/${ev.dois_tested ?? 0}`, st: j.checks.doi },
-          { txt: `ORCID · ${ev.orcids_crossref_hits ?? 0}/${ev.orcids_crossref_tested ?? 0}`, st: j.checks.orcid },
+          { txt: (ev.orcids_crossref_tested ?? 0) > 0 ? `ORCID · ${ev.orcids_crossref_hits ?? 0}/${ev.orcids_crossref_tested}` : (ev.oai_alt_format_with_orcid ? `ORCID · ${ev.orcids_detected_oai_alt ?? 0} ${ev.oai_alt_format_with_orcid}` : `ORCID · ${ev.orcids_detected_oai ?? ev.orcids_detected_html ?? 0}`), st: j.checks.orcid },
           { txt: `CC · ${j.checks.license === "ok" ? "OK" : j.checks.license === "warn" ? "PARCIAL" : "NO"}`, st: j.checks.license },
           { txt: `${presLbl} · ${j.checks.preservation === "ok" ? "OK" : "NO"}`, st: j.checks.preservation }
         ];
@@ -2919,11 +3046,14 @@
       const mBg = document.getElementById("mBg");
       const mCovWrap = document.getElementById("mCovWrap");
       const mCov = document.getElementById("mCov");
+      const mHero = mCovWrap.closest(".m-hero");
       if (j.cover_url) {
         mBg.src = localCovFor(j); mBg.style.display = "block";
         mCov.src = localCovFor(j); mCov.alt = `Portada ${j.name}`; mCovWrap.style.display = "block";
+        if (mHero) mHero.classList.remove("no-cov");
       } else {
         mBg.style.display = "none"; mCovWrap.style.display = "none";
+        if (mHero) mHero.classList.add("no-cov");
       }
 
       document.getElementById("mEye").textContent = `${j.institution} · ISSN ${j.issn || "—"} · ${j.country_code}`;
@@ -2931,10 +3061,10 @@
       document.getElementById("mTitle").textContent = j.name;
       const hNote = historySummaryNote(j.slug);
       document.getElementById("mSub").textContent = LANG === "en"
-        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${j.host_type === "independent" ? "Independent OJS Portal" : "Official CAMJOL Source"}`
-        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${j.host_type === "independent" ? "Portal OJS Independiente" : "Fuente oficial CAMJOL"}`;
+        ? `Audited technical health · Snapshot ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${hostLabelFor(j)}`
+        : `Salud técnica auditada · Corte ${String(SNAP.generated_at || "").slice(0, 10)}${hNote ? ` · ${hNote}` : ""} · ${hostLabelFor(j)}`;
       const rpVal = document.getElementById("rPlatformVal");
-      if (rpVal) rpVal.textContent = j.host_type === "independent" ? "Portal Independiente (OJS)" : "CAMJOL (OJS)";
+      if (rpVal) rpVal.textContent = hostLabelFor(j);
       document.getElementById("mScore").textContent = j.score;
       const gEl = document.getElementById("mGrade");
       gEl.textContent = `${j.grade} / 100`;
@@ -3966,6 +4096,7 @@
       try { localStorage.setItem("colophon_lang", LANG); } catch {}
       applyStaticI18n();
       render();
+      renderAggregated();
     });
 
     // Filters
@@ -3996,30 +4127,36 @@
 
     // E1.4 · Portadas Opening Curtain + Minimalist Central America Country Selector
     const INTRO_COUNTRIES = [
-      { code: "HN", name: "Honduras", live: true },
+      { code: "HN", name: "Honduras", live: true, query: "./" },
+      { code: "CR", name: "Costa Rica", live: true, query: "?country=cr" },
       { code: "GT", name: "Guatemala", live: false },
       { code: "SV", name: "El Salvador", live: false },
       { code: "NI", name: "Nicaragua", live: false },
-      { code: "CR", name: "Costa Rica", live: false },
       { code: "PA", name: "Panamá", live: false }
     ];
-    let introCountry = "HN";
+    let introCountry = ACTIVE_COUNTRY.toUpperCase();
     const introCurtain = document.getElementById("introCurtain");
     const syncIntroLang = () => {
       const isEn = LANG === "en";
       const c = INTRO_COUNTRIES.find((x) => x.code === introCountry) || INTRO_COUNTRIES[0];
+      const cs = COUNTRY_SUMMARIES[c.code] || null;
       const titleEl = document.getElementById("introTitle");
       titleEl.textContent = c.name;
       titleEl.className = `intro-title c-${c.code}`;
       const pillEl = document.getElementById("introLivePill");
       pillEl.className = `intro-live-pill${c.live ? "" : " soon"}`;
+      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : "2026-12-23");
       pillEl.innerHTML = `<i class="intro-live-dot"></i> ${c.live
-        ? (isEn ? "Active index · Snapshot 2026-12-23" : "Índice activo · Corte 2026-12-23")
+        ? (isEn ? `Active index · Snapshot ${snapDate}` : `Índice activo · Corte ${snapDate}`)
         : (isEn ? "Coming soon · In preparation" : "Próximamente · En preparación")}`;
       document.getElementById("introLead").textContent = c.live
-        ? (isEn
-          ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
-          : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora.")
+        ? (c.code === "CR"
+          ? (isEn
+            ? "Open technical audit of Costa Rica university OJS journals (UCR & TEC). Reproducible evidence including alternative OAI-PMH formats (marcxml). UNA and UNED excluded due to WAF."
+            : "Auditoría técnica abierta de revistas científicas OJS universitarias de Costa Rica (UCR y TEC). Evidencia reproducible incluyendo marcxml. UNA y UNED excluidas por WAF.")
+          : (isEn
+            ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
+            : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
         : (isEn
           ? `Reserved chapter for OJS scientific journals in ${c.name}. No scores or counts are published until audited live.`
           : `Capítulo reservado para revistas científicas OJS de ${c.name}. No se publican puntajes ni conteos hasta auditar en vivo.`);
@@ -4027,15 +4164,47 @@
         ? (isEn ? `Enter ${c.name} →` : `Entrar a ${c.name} →`)
         : (isEn ? `Propose ${c.code} journal →` : `Proponer revista ${c.code} →`);
       document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
-      document.getElementById("introStatN").textContent = c.live ? "29" : "—";
-      document.getElementById("introStatAvg").textContent = c.live ? "80.9" : "—";
-      document.getElementById("introStatArts").textContent = c.live ? "271" : "—";
+      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : 29)) : "—";
+      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : "80.9")) : "—";
+      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : String(cs?.arts ?? 271)) : "—";
       document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas OJS";
       document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Promedio / 100";
-      document.getElementById("introStatArtsLbl").textContent = isEn ? "OAI-PMH articles" : "Artículos en vivo";
+      document.getElementById("introStatArtsLbl").textContent = c.code === "CR"
+        ? (isEn ? "UCR + TEC portals" : "Portales UCR + TEC")
+        : (isEn ? "OAI-PMH articles" : "Artículos en vivo");
+      const tickerTrack = document.getElementById("introTickerTrack");
+      if (tickerTrack) {
+        let items;
+        if (!c.live) {
+          items = isEn
+            ? ["<span><b>IN PREPARATION</b></span>", "<span>·</span>", "<span>NO SCORES PUBLISHED UNTIL LIVE AUDIT</span>", "<span>·</span>", "<span>OAI-PMH 2.0</span>", "<span>·</span>", "<span>CROSSREF DOI</span>", "<span>·</span>", "<span>ORCID iD</span>", "<span>·</span>"]
+            : ["<span><b>EN PREPARACIÓN</b></span>", "<span>·</span>", "<span>SIN PUNTAJES HASTA AUDITAR EN VIVO</span>", "<span>·</span>", "<span>OAI-PMH 2.0</span>", "<span>·</span>", "<span>CROSSREF DOI</span>", "<span>·</span>", "<span>ORCID iD</span>", "<span>·</span>"];
+        } else if (c.code === "CR") {
+          const nCr = cs?.n ?? 62;
+          items = [
+            `<span><b>TLS/SSL</b> ${cs?.ssl ?? 62}/${nCr}</span>`, "<span>·</span>",
+            `<span><b>OAI-PMH 2.0</b> ${cs?.oai ?? 62}/${nCr}</span>`, "<span>·</span>",
+            `<span><b>CROSSREF DOI</b> ${cs?.doi ?? 47}/${nCr}</span>`, "<span>·</span>",
+            `<span><b>ORCID marcxml</b> ${cs?.orcid ?? 46}/${nCr}</span>`, "<span>·</span>",
+            `<span><b>CREATIVE COMMONS</b> ${cs?.lic ?? 35}/${nCr}</span>`, "<span>·</span>",
+            `<span><b>PKP PN · LOCKSS</b> ${cs?.pres ?? 31}/${nCr}</span>`, "<span>·</span>"
+          ];
+        } else {
+          const nHn = cs?.n ?? 29;
+          items = [
+            `<span><b>TLS/SSL</b> ${cs?.ssl ?? 29}/${nHn}</span>`, "<span>·</span>",
+            `<span><b>OAI-PMH 2.0</b> ${cs?.oai ?? 28}/${nHn}</span>`, "<span>·</span>",
+            `<span><b>CROSSREF DOI</b> ${cs?.doi ?? 24}/${nHn}</span>`, "<span>·</span>",
+            `<span><b>ORCID iD</b> 3-LAYER</span>`, "<span>·</span>",
+            `<span><b>CREATIVE COMMONS</b> ${cs?.lic ?? 13}/${nHn}</span>`, "<span>·</span>",
+            `<span><b>PKP PN · LOCKSS</b> ${cs?.pres ?? 16}/${nHn}</span>`, "<span>·</span>"
+          ];
+        }
+        tickerTrack.innerHTML = items.join("") + items.join("");
+      }
       const fanDesktop = introCurtain.querySelector(".intro-fan");
       const fanMob = introCurtain.querySelector(".intro-fan-mobile");
-      if (fanDesktop) fanDesktop.style.display = c.live ? "flex" : "none";
+      if (fanDesktop) fanDesktop.style.display = (c.live && c.code === "HN") ? "flex" : "none";
       if (fanMob) fanMob.style.display = "none";
 
       const strip = document.getElementById("introCountries");
@@ -4077,6 +4246,11 @@
         window.open("https://github.com/Leonel59/Colophon/issues", "_blank", "noopener,noreferrer");
         return;
       }
+      if (c && c.code.toLowerCase() !== ACTIVE_COUNTRY) {
+        try { sessionStorage.setItem("colophon_entered", "1"); } catch {}
+        location.href = c.query || "./";
+        return;
+      }
       dismissIntro(false);
     });
     document.getElementById("introMethodBtn").addEventListener("click", () => dismissIntro(true));
@@ -4092,18 +4266,76 @@
       applyTheme(document.body.classList.contains("dark") ? "light" : "dark");
     });
 
-    // Load real snapshots (journals, articles, optional historical index) in parallel
+    function renderAggregated() {
+      const sec = document.getElementById("aggSection");
+      const tbody = document.getElementById("aggBody");
+      if (!sec || !tbody) return;
+      const list = AGGREGATED?.journals || [];
+      if (!list.length) { sec.style.display = "none"; return; }
+      sec.style.display = "";
+      const isEn = LANG === "en";
+      document.getElementById("aggHeading").textContent = isEn
+        ? "Audited via Open APIs · UNA & UNED"
+        : "Auditadas vía APIs abiertas · UNA y UNED";
+      document.getElementById("aggMeta").innerHTML = isEn
+        ? `Separate snapshot (<code>audit_mode: aggregated_api</code> · ${String(AGGREGATED.generated_at || "").slice(0, 10)}) · No direct requests to WAF-gated portals.`
+        : `Snapshot separado (<code>audit_mode: aggregated_api</code> · ${String(AGGREGATED.generated_at || "").slice(0, 10)}) · Sin peticiones directas a portales protegidos por WAF.`;
+      document.getElementById("aggNote").textContent = isEn
+        ? "UNA (F5 BIG-IP /TSPD/) and UNED (Radware Bot Manager) are excluded from live HTML/SSL/OAI-PMH probing to respect their WAF policies and avoid false negatives. Signals below come exclusively from Crossref REST API, DOAJ API, and OpenAlex API."
+        : "UNA (F5 BIG-IP /TSPD/) y UNED (Radware Bot Manager) no se auditan en vivo para respetar sus WAF y evitar falsos negativos. Estas señales provienen exclusivamente de Crossref REST API, DOAJ API y OpenAlex API.";
+      const badge = (st, txt) => `<span class="${st === "ok" ? "st-ok" : st === "warn" ? "st-warn" : st === "bad" ? "st-bad" : ""}" style="font-family:var(--mono);font-size:11px;font-weight:700;${st === "unverified" ? "color:var(--muted);" : ""}">${esc(txt)}</span>`;
+      tbody.innerHTML = list.map((j) => {
+        const ca = j.checks_aggregated || {};
+        const cr = j.sources?.crossref || {};
+        const doaj = j.sources?.doaj || {};
+        const oa = j.sources?.openalex || {};
+        const licLbl = doaj.licenses?.length ? doaj.licenses[0] : (ca.license === "ok" ? "CC" : "—");
+        const presLbl = doaj.preservation_services?.length ? doaj.preservation_services.join(", ") : (isEn ? "Unverified" : "Sin verificar");
+        return `
+        <tr style="cursor:default;">
+          <td><strong>${esc(j.name)}</strong><div style="font-size:11px;color:var(--muted);font-family:var(--mono);">ISSN ${esc(j.issn || "—")} · aggregated_api</div></td>
+          <td style="font-size:12px;">${esc((j.host_type || "").toUpperCase())}</td>
+          <td>${badge("unverified", "—")}</td>
+          <td>${badge(ca.doi, `${cr.works_sampled ?? 0}`)}</td>
+          <td>${badge(ca.orcid, `${cr.works_with_orcid ?? 0}/${cr.works_sampled ?? 0}`)}</td>
+          <td>${badge(doaj.indexed ? "ok" : "bad", doaj.indexed ? "✓" : "✕")}</td>
+          <td>${badge(ca.license, licLbl)}</td>
+          <td>${badge(ca.preservation, presLbl)}</td>
+          <td>${badge(oa.indexed ? "ok" : "bad", oa.indexed ? "✓" : "✕")}</td>
+        </tr>`;
+      }).join("");
+    }
+
+    // Load real snapshots (journals, optional articles, optional historical index, optional aggregated API snapshot) in parallel
     Promise.all([
       fetch(SNAPSHOT_URL).then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }),
-      fetch(ARTICLES_URL).then((r) => r.ok ? r.json() : { by_slug: {} }).catch(() => ({ by_slug: {} })),
-      fetch(HISTORY_URL).then((r) => r.ok ? r.json() : null).catch(() => null)
+      ARTICLES_URL ? fetch(ARTICLES_URL).then((r) => r.ok ? r.json() : { by_slug: {} }).catch(() => ({ by_slug: {} })) : Promise.resolve({ by_slug: {} }),
+      HISTORY_URL ? fetch(HISTORY_URL).then((r) => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null),
+      AGGREGATED_URL ? fetch(AGGREGATED_URL).then((r) => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null)
     ])
-      .then(([snap, arts, hist]) => {
+      .then(([snap, arts, hist, agg]) => {
         SNAP = snap;
         ARTICLES = arts || { by_slug: {} };
         HISTORY = hist || null;
+        AGGREGATED = agg || null;
+        if (snap?.summary) {
+          COUNTRY_SUMMARIES[COUNTRY_INFO.code] = {
+            date: String(snap.generated_at || "").slice(0, 10),
+            n: snap.summary.journals_audited,
+            avg: snap.summary.average_score,
+            ssl: snap.summary.ssl_ok,
+            oai: snap.summary.oai_ok,
+            doi: snap.summary.doi_ok,
+            orcid: snap.summary.orcid_ok,
+            lic: snap.summary.license_ok,
+            pres: snap.summary.preservation_ok,
+            arts: arts?.articles_saved ?? 0
+          };
+          syncIntroLang();
+        }
         applyStaticI18n();
         render();
+        renderAggregated();
         // Auto-open journal modal when visiting a shareable link (#PDAC, #CEIBA, etc.)
         const slugHash = decodeURIComponent((location.hash || "").replace(/^#/, ""));
         if (slugHash) {

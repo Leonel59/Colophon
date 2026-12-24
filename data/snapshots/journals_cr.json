@@ -1,0 +1,3549 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "region": "Costa Rica (UCR + TEC)",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "summary": {
+    "journals_audited": 62,
+    "average_score": 83.0,
+    "ssl_ok": 62,
+    "oai_ok": 62,
+    "doi_ok": 47,
+    "orcid_ok": 46,
+    "license_ok": 35,
+    "preservation_ok": 31
+  },
+  "journals": [
+    {
+      "slug": "ucr-ap",
+      "name": "Actualidades en Psicología",
+      "repository_name_oai": "Actualidades en Psicología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-3535",
+      "url": "https://revistas.ucr.ac.cr/index.php/ap",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ap/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-14T16:31:39Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/ap.v39i138.58266",
+          "10.15517/ap.v39i138",
+          "10.15517/ap.v39i138.56328",
+          "10.15517/ap.v39i138.59292",
+          "10.15517/ap.v39i138.57794"
+        ],
+        "orcids_detected_oai": 76,
+        "orcids_detected_oai_alt": 76,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-raie",
+      "name": "Actualidades Investigativas en Educación",
+      "repository_name_oai": "Actualidades Investigativas en Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1409-4703",
+      "url": "https://revistas.ucr.ac.cr/index.php/raie",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/raie/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-05T20:52:39Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/ycm8nc25",
+          "10.15517/ht3sq620",
+          "10.15517/czfm2w10",
+          "10.15517/45hp8304",
+          "10.15517/ca190235"
+        ],
+        "orcids_detected_oai": 51,
+        "orcids_detected_oai_alt": 51,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/2/cover_issue_891_es.png"
+    },
+    {
+      "slug": "ucr-ragrocost",
+      "name": "Agronomía Costarricense",
+      "repository_name_oai": "Agronomía Costarricense",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0377-9424",
+      "url": "https://revistas.ucr.ac.cr/index.php/ragrocost",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ragrocost/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/mpk3jk32",
+          "10.15517/dy98q498",
+          "10.15517/08p7gj67",
+          "10.15517/vf5xpa16",
+          "10.15517/e0cqsz43"
+        ],
+        "orcids_detected_oai": 57,
+        "orcids_detected_oai_alt": 57,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "CLOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/3/cover_issue_318_es.jpg"
+    },
+    {
+      "slug": "ucr-rintercambio",
+      "name": "Cuadernos Inter.c.a.mbio sobre Centroamérica y el Caribe",
+      "repository_name_oai": "Cuadernos Inter.c.a.mbio sobre Centroamérica y el Caribe",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-4940",
+      "url": "https://revistas.ucr.ac.cr/index.php/rintercambio",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rintercambio/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:49:23Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/r6ptpz46",
+          "10.15517/4c524q78",
+          "10.15517/t5s3xz91",
+          "10.15517/ca.v22i1.64885",
+          "10.15517/ca.v22i1.63783"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/18/cover_issue_712_es.png"
+    },
+    {
+      "slug": "ucr-rdialogos",
+      "name": "Diálogos Revista Electrónica",
+      "repository_name_oai": "Diálogos Revista Electrónica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1409-469X",
+      "url": "https://revistas.ucr.ac.cr/index.php/rdialogos",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rdialogos/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-04-16T20:22:57Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/dre.v26i1.57782",
+          "10.15517/dre.v26i1.59145",
+          "10.15517/dre.v26i1.58876",
+          "10.15517/dre.v25i2.57622",
+          "10.15517/dre.v25i2.58272"
+        ],
+        "orcids_detected_oai": 27,
+        "orcids_detected_oai_alt": 27,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/20/cover_issue_721_es.png"
+    },
+    {
+      "slug": "ucr-reciencias",
+      "name": "e-Ciencias de la Información",
+      "repository_name_oai": "e-Ciencias de la Información",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-4142",
+      "url": "https://revistas.ucr.ac.cr/index.php/reciencias",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reciencias/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:53:33Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/dafjn433",
+          "10.15517/1whb0w10",
+          "10.15517/3npxt231",
+          "10.15517/9dgwyf14",
+          "10.15517/70k20745"
+        ],
+        "orcids_detected_oai": 46,
+        "orcids_detected_oai_alt": 46,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ringenieria",
+      "name": "Ingeniería",
+      "repository_name_oai": "Ingeniería",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1409-2441",
+      "url": "https://revistas.ucr.ac.cr/index.php/ringenieria",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ringenieria/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/12w1mz84",
+          "10.15517/9x801063",
+          "10.15517/d7qpzq18",
+          "10.15517/qxey9f36",
+          "10.15517/akz5sc87"
+        ],
+        "orcids_detected_oai": 44,
+        "orcids_detected_oai_alt": 44,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/33/cover_issue_607_es.jpg"
+    },
+    {
+      "slug": "ucr-rmateriales",
+      "name": "Métodos y Materiales",
+      "repository_name_oai": "Métodos y Materiales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-4558",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmateriales",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmateriales/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/mym.v1i1.8390",
+          "10.15517/mym.v1i1.8391",
+          "10.15517/mym.v1i1.8392",
+          "10.15517/mym.v1i1.8393",
+          "10.15517/bgdcz023"
+        ],
+        "orcids_detected_oai": 3,
+        "orcids_detected_oai_alt": 3,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rpem",
+      "name": "Pensar en Movimiento: Revista de Ciencias del Ejercicio y la Salud",
+      "repository_name_oai": "Pensar en Movimiento: Revista de Ciencias del Ejercicio y la Salud",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-4436",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpem",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpem/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/dd8tcs76",
+          "10.15517/sz5fr852",
+          "10.15517/q5n73t71",
+          "10.15517/rnh6xs55",
+          "10.15517/w4883691"
+        ],
+        "orcids_detected_oai": 98,
+        "orcids_detected_oai_alt": 98,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/45/cover_issue_576_es.png"
+    },
+    {
+      "slug": "ucr-rrehmlac",
+      "name": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
+      "repository_name_oai": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1792-1797",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrehmlac",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrehmlac/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:19:08Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 44,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/13y1gv85",
+          "10.15517/av39vv68",
+          "10.15517/x3v14m03",
+          "10.15517/a68sgy44",
+          "10.15517/f634xj54"
+        ],
+        "orcids_detected_oai": 7,
+        "orcids_detected_oai_alt": 7,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/43/cover_issue_446_es.png"
+    },
+    {
+      "slug": "ucr-rfilyling",
+      "name": "Revista de Filología y Lingüística de la Universidad de Costa Rica",
+      "repository_name_oai": "Revista de Filología y Lingüística de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0377-628X",
+      "url": "https://revistas.ucr.ac.cr/index.php/rfilyling",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rfilyling/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:24:06Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/e8b92a19",
+          "10.15517/krfamq85",
+          "10.15517/18qx8877",
+          "10.15517/bmx35a83",
+          "10.15517/4gk1me94"
+        ],
+        "orcids_detected_oai": 22,
+        "orcids_detected_oai_alt": 22,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rfilosofia",
+      "name": "Revista de Filosofía de la Universidad de Costa Rica",
+      "repository_name_oai": "Revista de Filosofía de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0034-8252",
+      "url": "https://revistas.ucr.ac.cr/index.php/rfilosofia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rfilosofia/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:23:09Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/revfil.2025.65236",
+          "10.15517/agv7yw43",
+          "10.15517/revfil.2025.63230",
+          "10.15517/revfil.2025.65005",
+          "10.15517/revfil.2025.63453"
+        ],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/29/cover_issue_727_es.jpg"
+    },
+    {
+      "slug": "ucr-rmatematica",
+      "name": "Revista de Matemática: Teoría y Aplicaciones",
+      "repository_name_oai": "Revista de Matemática: Teoría y Aplicaciones",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1409-2433",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmatematica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmatematica/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:24:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 13,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/9na6rv61",
+          "10.15517/3fczkg02",
+          "10.15517/qzgztp39",
+          "10.15517/bdphz044",
+          "10.15517/ye7cpy41"
+        ],
+        "orcids_detected_oai": 4,
+        "orcids_detected_oai_alt": 4,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rgeologica",
+      "name": "Revista Geológica de América central",
+      "repository_name_oai": "Revista Geológica de América central",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0256-7024",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgeologica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgeologica/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-03-09T19:58:50Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/wne8rx61",
+          "10.15517/ytzr8902",
+          "10.15517/dzxh7t08",
+          "10.15517/yh90ce40",
+          "10.15517/9f9akn62"
+        ],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/13/submission_10286_10357_coverImage_es.png"
+    },
+    {
+      "slug": "ucr-rwimblu",
+      "name": "Wimb Lu",
+      "repository_name_oai": "Wimb Lu",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-2107",
+      "url": "https://revistas.ucr.ac.cr/index.php/rwimblu",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rwimblu/oai",
+      "http_status": 200,
+      "score": 100,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:27:26Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 27,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/7g6h2b10",
+          "10.15517/8kgwsg86",
+          "10.15517/3ged7s59",
+          "10.15517/sxsyaf61",
+          "10.15517/5ya1pf40"
+        ],
+        "orcids_detected_oai": 24,
+        "orcids_detected_oai_alt": 24,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/4/cover_issue_550_es.png"
+    },
+    {
+      "slug": "ucr-rkanina",
+      "name": "Káñina",
+      "repository_name_oai": "Káñina",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-2636",
+      "url": "https://revistas.ucr.ac.cr/index.php/rkanina",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rkanina/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:55:29Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/rk.v49i2.65350",
+          "10.15517/rk.v49i2.65049",
+          "10.15517/ta5b0g66",
+          "10.15517/cbdtbm02",
+          "10.15517/kn217660"
+        ],
+        "orcids_detected_oai": 26,
+        "orcids_detected_oai_alt": 26,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rnutrianimal",
+      "name": "Nutrición Animal Tropical",
+      "repository_name_oai": "Nutrición Animal Tropical",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-3527",
+      "url": "https://revistas.ucr.ac.cr/index.php/rnutrianimal",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rnutrianimal/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-26T19:42:08Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 22,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/nat.v19i1.63731",
+          "10.15517/nat.v19i1.64049",
+          "10.15517/nat.v19i1.64713",
+          "10.15517/nat.v19i1.65028",
+          "10.15517/1qrw6g94"
+        ],
+        "orcids_detected_oai": 54,
+        "orcids_detected_oai_alt": 54,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 1,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/48/homepageImage_es.png"
+    },
+    {
+      "slug": "ucr-rodontos",
+      "name": "Odovtos - International Journal of Dental Sciences",
+      "repository_name_oai": "Odovtos - International Journal of Dental Sciences",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2023-2024",
+      "url": "https://revistas.ucr.ac.cr/index.php/rOdontos",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rOdontos/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-12T15:30:26Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/abyanm18",
+          "10.15517/q2c1s711",
+          "10.15517/xk018552",
+          "10.15517/735pvp51",
+          "10.15517/resqjc21"
+        ],
+        "orcids_detected_oai": 100,
+        "orcids_detected_oai_alt": 100,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/47/cover_issue_1159_en.jpg"
+    },
+    {
+      "slug": "ucr-rpensamiento-actual",
+      "name": "Pensamiento Actual",
+      "repository_name_oai": "Pensamiento Actual",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1936-2024",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpensamiento-actual",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpensamiento-actual/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:57:20Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 44,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/pa.v25i45.65291",
+          "10.15517/pa.v25i44",
+          "10.15517/pa.v25i45.65293",
+          "10.15517/pa.v25i45.65290",
+          "10.15517/pa.v25i45.65295"
+        ],
+        "orcids_detected_oai": 42,
+        "orcids_detected_oai_alt": 42,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/46/cover_issue_940_es.jpg"
+    },
+    {
+      "slug": "ucr-rpsm",
+      "name": "Población y Salud en Mesoamérica",
+      "repository_name_oai": "Población y Salud en Mesoamérica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2010-2022",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpsm",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpsm/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-03-26T14:54:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/gep7ye81",
+          "10.15517/1krp6v38",
+          "10.15517/9nq75y88",
+          "10.15517/z6bb0540",
+          "10.15517/b0tt4464"
+        ],
+        "orcids_detected_oai": 92,
+        "orcids_detected_oai_alt": 92,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/44/cover_issue_686_en.jpg"
+    },
+    {
+      "slug": "ucr-reconomicas",
+      "name": "Revista de Ciencias Económicas",
+      "repository_name_oai": "Revista de Ciencias Económicas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2010-2024",
+      "url": "https://revistas.ucr.ac.cr/index.php/reconomicas",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reconomicas/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-04-08T18:43:48Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/tbd12g65",
+          "10.15517/ym53gdtb",
+          "10.15517/io20bht1",
+          "10.15517/89menqde",
+          "10.15517/f0n88519"
+        ],
+        "orcids_detected_oai": 33,
+        "orcids_detected_oai_alt": 33,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rjuridicas",
+      "name": "Revista de Ciencias Jurídicas",
+      "repository_name_oai": "Revista de Ciencias Jurídicas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0034-7787",
+      "url": "https://revistas.ucr.ac.cr/index.php/rjuridicas",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rjuridicas/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:21:31Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/qxtf6k92",
+          "10.15517/yb0dbv38",
+          "10.15517/42s0a282",
+          "10.15517/y1zzww57",
+          "10.15517/jgsw2w45"
+        ],
+        "orcids_detected_oai": 7,
+        "orcids_detected_oai_alt": 7,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/37/cover_issue_864_es.png"
+    },
+    {
+      "slug": "ucr-rsociales",
+      "name": "Revista de Ciencias Sociales",
+      "repository_name_oai": "Revista de Ciencias Sociales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2010-2024",
+      "url": "https://revistas.ucr.ac.cr/index.php/rsociales",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rsociales/oai",
+      "http_status": 200,
+      "score": 92,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:21:14Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/9v67my47",
+          "10.15517/jrs2w052",
+          "10.15517/qscd7275",
+          "10.15517/c2gvh327",
+          "10.15517/8jqd7f84"
+        ],
+        "orcids_detected_oai": 41,
+        "orcids_detected_oai_alt": 41,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/35/cover_issue_1134_es.jpg"
+    },
+    {
+      "slug": "ucr-ciep",
+      "name": "Anuario Centro de Investigación y Estudios Políticos",
+      "repository_name_oai": "Anuario Centro de Investigación y Estudios Políticos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-2873",
+      "url": "https://revistas.ucr.ac.cr/index.php/ciep",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ciep/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:48:39Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/9e02y285",
+          "10.15517/2ed41c71",
+          "10.15517/aciep.i16.309",
+          "10.15517/aciep.i16.310",
+          "10.15517/aciep.i16.312"
+        ],
+        "orcids_detected_oai": 30,
+        "orcids_detected_oai_alt": 30,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rcifem",
+      "name": "Cuadernos de Investigación y Formación en Educación Matemática",
+      "repository_name_oai": "Cuadernos de Investigación y Formación en Educación Matemática",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-2573",
+      "url": "https://revistas.ucr.ac.cr/index.php/rcifem",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rcifem/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:49:00Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/kggmhv06",
+          "10.15517/bttqee62",
+          "10.15517/bh306f78",
+          "10.15517/114s8a13",
+          "10.15517/hstdrs64"
+        ],
+        "orcids_detected_oai": 32,
+        "orcids_detected_oai_alt": 32,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/16/cover_issue_723_es.jpg"
+    },
+    {
+      "slug": "ucr-rescena",
+      "name": "ESCENA. Revista de las artes",
+      "repository_name_oai": "ESCENA. Revista de las artes",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-4906",
+      "url": "https://revistas.ucr.ac.cr/index.php/rescena",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rescena/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:53:57Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 48,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/es.v85i1.61664",
+          "10.15517/pwccgs20",
+          "10.15517/es.v85i1.61689",
+          "10.15517/es.v85i1.62909",
+          "10.15517/es.v85i1.64081"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-restudios",
+      "name": "Estudios",
+      "repository_name_oai": "Estudios",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1897-1949",
+      "url": "https://revistas.ucr.ac.cr/index.php/restudios",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/restudios/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:25:22Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/ht65w438",
+          "10.15517/sjwhvm07",
+          "10.15517/nanxq189",
+          "10.15517/jp7p8q55",
+          "10.15517/wb50jh14"
+        ],
+        "orcids_detected_oai": 26,
+        "orcids_detected_oai_alt": 26,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ralp",
+      "name": "Revista Científica Administrar lo Público",
+      "repository_name_oai": "Revista Científica Administrar lo Público",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-6909",
+      "url": "https://revistas.ucr.ac.cr/index.php/ralp",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ralp/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 19,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/alp.2025.63017",
+          "10.15517/33wbkb69",
+          "10.15517/aw1h6743",
+          "10.15517/alp.2024.56797",
+          "10.15517/alp.2024.57736"
+        ],
+        "orcids_detected_oai": 24,
+        "orcids_detected_oai_alt": 24,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/34/cover_issue_353_es.png"
+    },
+    {
+      "slug": "ucr-rhumanidades",
+      "name": "Revista humanidades",
+      "repository_name_oai": "Revista humanidades",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-3934",
+      "url": "https://revistas.ucr.ac.cr/index.php/rhumanidades",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rhumanidades/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-26T21:11:06Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/h.v15i2.61868",
+          "10.15517/h.v15i2.61295",
+          "10.15517/h.v15i2.62730",
+          "10.15517/h.v15i2.59780",
+          "10.15517/h.v15i2.61870"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rintersedes",
+      "name": "InterSedes",
+      "repository_name_oai": "InterSedes",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-2458",
+      "url": "https://revistas.ucr.ac.cr/index.php/rintersedes",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rintersedes/oai",
+      "http_status": 200,
+      "score": 88,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-04-09T20:46:07Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 1,
+        "dois_sample": [
+          "10.15517/h7thhh48",
+          "10.15517/kp824x35",
+          "10.15517/pcab7g89",
+          "10.15517/nswv6798",
+          "10.15517/v8pq3r31"
+        ],
+        "orcids_detected_oai": 33,
+        "orcids_detected_oai_alt": 33,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/36/cover_issue_274_es.png"
+    },
+    {
+      "slug": "ucr-rreflexiones",
+      "name": "Revista Reflexiones",
+      "repository_name_oai": "Revista Reflexiones",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-2859",
+      "url": "https://revistas.ucr.ac.cr/index.php/rreflexiones",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rreflexiones/oai",
+      "http_status": 200,
+      "score": 88,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-27T19:49:08Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 3,
+        "dois_sample": [
+          "10.15517/agj9dy83",
+          "10.15517/gr47fd81",
+          "10.15517/rr.v107i1.00001",
+          "10.15517/yg6r8508",
+          "10.15517/ry8sqg36"
+        ],
+        "orcids_detected_oai": 43,
+        "orcids_detected_oai_alt": 43,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrevistarquis",
+      "name": "Revistarquis",
+      "repository_name_oai": "Revistarquis",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-275X",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis/oai",
+      "http_status": 200,
+      "score": 88,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 2,
+        "dois_sample": [
+          "10.15517/h33vdn55",
+          "10.15517/zwh8mc65",
+          "10.15517/a6qw9645",
+          "10.15517/bc6h8y55",
+          "10.15517/dbdrw021"
+        ],
+        "orcids_detected_oai": 47,
+        "orcids_detected_oai_alt": 47,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/7/cover_issue_1112_es.jpg"
+    },
+    {
+      "slug": "ucr-ragromeso",
+      "name": "Agronomía Mesoamericana",
+      "repository_name_oai": "Agronomía Mesoamericana",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-3608",
+      "url": "https://revistas.ucr.ac.cr/index.php/ragromeso",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ragromeso/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:46:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/am.2025.63041",
+          "10.15517/am.2025.63242",
+          "10.15517/am.2025.61825",
+          "10.15517/am.2025.62973",
+          "10.15517/am.2025.61837"
+        ],
+        "orcids_detected_oai": 91,
+        "orcids_detected_oai_alt": 91,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/5/cover_issue_312_es.jpg"
+    },
+    {
+      "slug": "ucr-renfermeria",
+      "name": "Enfermería Actual en Costa Rica",
+      "repository_name_oai": "Enfermería Actual en Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1409-4568",
+      "url": "https://revistas.ucr.ac.cr/index.php/renfermeria",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/renfermeria/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/enferm.actual.cr.i46.52225",
+          "10.15517/enferm.actual.cr.i46.52531",
+          "10.15517/enferm.actual.cr.i46.52604",
+          "10.15517/enferm.actual.cr.i46.53042",
+          "10.15517/enferm.actual.cr.i46.54495"
+        ],
+        "orcids_detected_oai": 122,
+        "orcids_detected_oai_alt": 122,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rgestedu",
+      "name": "Gestión de la Educación",
+      "repository_name_oai": "Gestión de la Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1863-1947",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgestedu",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgestedu/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:54:02Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 20,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/12qm9t38",
+          "10.15517/pkd4n157",
+          "10.15517/r68gpw46",
+          "10.15517/jcmvaj47",
+          "10.15517/rge.v11i1.60745"
+        ],
+        "orcids_detected_oai": 29,
+        "orcids_detected_oai_alt": 29,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/30/cover_issue_611_es.png"
+    },
+    {
+      "slug": "ucr-rlankesteriana",
+      "name": "Lankesteriana",
+      "repository_name_oai": "Lankesteriana",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-2067",
+      "url": "https://revistas.ucr.ac.cr/index.php/rlankesteriana",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rlankesteriana/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-03T18:00:06Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.15517/vrcxad17",
+          "10.15517/2p3j2d27",
+          "10.15517/y157kw10",
+          "10.15517/xw71n393",
+          "10.15517/895ark56"
+        ],
+        "orcids_detected_oai": 70,
+        "orcids_detected_oai_alt": 70,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/50/cover_issue_804_en.jpg"
+    },
+    {
+      "slug": "ucr-rrbt",
+      "name": "Revista de Biología Tropical",
+      "repository_name_oai": "Revista de Biología Tropical",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "0034-7744",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrbt",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrbt/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-04-23T15:52:55Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/rev.biol.trop..v73i1.60485",
+          "10.15517/rev.biol.trop..v73i1.61023",
+          "10.15517/z404jw80",
+          "10.15517/kdq4we73",
+          "10.15517/cy079f12"
+        ],
+        "orcids_detected_oai": 109,
+        "orcids_detected_oai_alt": 109,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/40/cover_issue_1137_en.jpg"
+    },
+    {
+      "slug": "ucr-rrlm",
+      "name": "Revista de Lenguas Modernas",
+      "repository_name_oai": "Revista de Lenguas Modernas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-1933",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrlm",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrlm/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-03-05T14:40:26Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 15,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/rlm.v0i40.57802",
+          "10.15517/rlm.v0i39.56516",
+          "10.15517/rlm.v0i39.58640",
+          "10.15517/rlm.v0i39.58641",
+          "10.15517/r1m8dy28"
+        ],
+        "orcids_detected_oai": 24,
+        "orcids_detected_oai_alt": 24,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-reducacion",
+      "name": "Revista Educación",
+      "repository_name_oai": "Revista Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2023-2026",
+      "url": "https://revistas.ucr.ac.cr/index.php/reducacion",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reducacion/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-25T15:42:05Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/revedu.v49i2.61202",
+          "10.15517/revedu.v49i2.61236",
+          "10.15517/10ccq868",
+          "10.15517/revedu.v49i2.61888",
+          "10.15517/revedu.v49i2.60881"
+        ],
+        "orcids_detected_oai": 53,
+        "orcids_detected_oai_alt": 53,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rriea",
+      "name": "Revista Internacional de Estudios Asiáticos",
+      "repository_name_oai": "Revista Internacional de Estudios Asiáticos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1955-2024",
+      "url": "https://revistas.ucr.ac.cr/index.php/rriea",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rriea/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-24T20:39:24Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 44,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/gzw2dz65",
+          "10.15517/fac5kq87",
+          "10.15517/qxptjk46",
+          "10.15517/45meze94",
+          "10.15517/66a3dy03"
+        ],
+        "orcids_detected_oai": 23,
+        "orcids_detected_oai_alt": 23,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/12/cover_issue_858_es.jpg"
+    },
+    {
+      "slug": "ucr-rgerontologia",
+      "name": "Anales en Gerontología",
+      "repository_name_oai": "Anales en Gerontología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-0813",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgerontologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgerontologia/oai",
+      "http_status": 200,
+      "score": 80,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 11,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 1,
+        "dois_sample": [
+          "10.15517/3h9fgt35",
+          "10.15517/14dh6g72",
+          "10.15517/vv1g4f08",
+          "10.15517/fh28wq11",
+          "10.15517/4whs4758"
+        ],
+        "orcids_detected_oai": 21,
+        "orcids_detected_oai_alt": 21,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rantropologia",
+      "name": "Cuadernos de Antropología",
+      "repository_name_oai": "Cuadernos de Antropología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-356X",
+      "url": "https://revistas.ucr.ac.cr/index.php/rantropologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rantropologia/oai",
+      "http_status": 200,
+      "score": 80,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:48:56Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 3,
+        "dois_sample": [
+          "10.15517/96h98e52",
+          "10.15517/vg1bjz12",
+          "10.15517/6v0srf39",
+          "10.15517/qkz8pk43",
+          "10.15517/16ejvz98"
+        ],
+        "orcids_detected_oai": 27,
+        "orcids_detected_oai_alt": 27,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS",
+          "PKP PN"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/11/submission_2764_2812_coverImage_es.png"
+    },
+    {
+      "slug": "ucr-rcienciaytecnologia",
+      "name": "Revista de Ciencia y Tecnología",
+      "repository_name_oai": "Revista de Ciencia y Tecnología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": null,
+      "url": "https://revistas.ucr.ac.cr/index.php/rcienciaytecnologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rcienciaytecnologia/oai",
+      "http_status": 200,
+      "score": 78,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T22:21:39Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 7,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 3,
+        "dois_sample": [
+          "10.15517/jkqy0t48",
+          "10.15517/wh4xrx71",
+          "10.15517/9txeeh12",
+          "10.15517/6ve29s14",
+          "10.15517/n1qmmj17"
+        ],
+        "orcids_detected_oai": 15,
+        "orcids_detected_oai_alt": 15,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/39/homepageImage_es.png"
+    },
+    {
+      "slug": "ucr-repiscience",
+      "name": "Epi-SCIENCE",
+      "repository_name_oai": "Epi-SCIENCE",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-6658",
+      "url": "https://revistas.ucr.ac.cr/index.php/repiscience",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/repiscience/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 10,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/6sanf814",
+          "10.15517/3t79dk76",
+          "10.15517/18cgna44",
+          "10.15517/es.2023.55399",
+          "10.15517/azgpg020"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/25/cover_issue_547_en.jpg"
+    },
+    {
+      "slug": "ucr-rvial",
+      "name": "Infraestructura Vial",
+      "repository_name_oai": "Infraestructura Vial",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-3705",
+      "url": "https://revistas.ucr.ac.cr/index.php/rvial",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rvial/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:54:59Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.15517/02zdza19",
+          "10.15517/tr57ca07",
+          "10.15517/5sc35233",
+          "10.15517/1bqmya42",
+          "10.15517/pn1qm856"
+        ],
+        "orcids_detected_oai": 3,
+        "orcids_detected_oai_alt": 3,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "tec-investiga_tec",
+      "name": "Investiga.TEC",
+      "repository_name_oai": "Investiga.TEC",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2953-7754",
+      "url": "https://revistas.tec.ac.cr/index.php/investiga_tec",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/investiga_tec/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2013-02-05T19:57:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/itec.v17i49.7029",
+          "10.18845/itec.v17i49.7030",
+          "10.18845/itec.v17i49.7031",
+          "10.18845/itec.v17i49.7032",
+          "10.18845/itec.v17i49.7034"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 3.0",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/2/cover_issue_814_es.jpg"
+    },
+    {
+      "slug": "tec-kuru",
+      "name": "Revista Forestal Mesoamericana Kurú",
+      "repository_name_oai": "Revista Forestal Mesoamericana Kurú",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2215-2504",
+      "url": "https://revistas.tec.ac.cr/index.php/kuru",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/kuru/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/rfmk.v16i42.5536",
+          "10.18845/rfmk.v16i42.5537",
+          "10.18845/rfmk.v16i42.5538",
+          "10.18845/rfmk.v16i42.5539",
+          "10.18845/rfmk.v16i42.5540"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-idi",
+      "name": "Revista IDI+",
+      "repository_name_oai": "Revista IDI+",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2215-5112",
+      "url": "https://revistas.tec.ac.cr/index.php/idi",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/idi/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/ridip.v6i1.6811",
+          "10.18845/ridip.v6i1.6812",
+          "10.18845/ridip.v6i1.6813",
+          "10.18845/ridip.v6i1.6814",
+          "10.18845/ridip.v6i2.6977"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/24/cover_issue_797_es_ES.png"
+    },
+    {
+      "slug": "tec-tec_marcha",
+      "name": "Revista Tecnología en Marcha",
+      "repository_name_oai": "Revista Tecnología en Marcha",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2215-3241",
+      "url": "https://revistas.tec.ac.cr/index.php/tec_marcha",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/tec_marcha/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-12-24T17:12:13Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/tm.v36i5.5748",
+          "10.18845/tm.v36i1.5823",
+          "10.18845/tm.v36i1.5843",
+          "10.18845/tm.v36i1.5844",
+          "10.18845/tm.v36i1.5845"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/10/cover_issue_798_es.jpg"
+    },
+    {
+      "slug": "tec-trama",
+      "name": "Trama, Revista de Ciencias Sociales y Humanidades",
+      "repository_name_oai": "Trama, Revista de Ciencias Sociales y Humanidades",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "1659-343X",
+      "url": "https://revistas.tec.ac.cr/index.php/trama",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/trama/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/tramarcsh.v8i2.4944",
+          "10.18845/tramarcsh.v11i2.6896",
+          "10.18845/tramarcsh.v11i2.6897",
+          "10.18845/tramarcsh.v11i2.6898",
+          "10.18845/tramarcsh.v11i2.6899"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/5/cover_issue_827_es.jpg"
+    },
+    {
+      "slug": "ucr-rrdmcp",
+      "name": "Revista Digital de Ciencias Penales",
+      "repository_name_oai": "Revista Digital de Ciencias Penales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-6704",
+      "url": "https://revistas.ucr.ac.cr/index.php/rRDMCP",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rRDMCP/oai",
+      "http_status": 200,
+      "score": 70,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-13T19:11:30Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 24,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.15517/01hkh071",
+          "10.15517/8c1p4d71",
+          "10.15517/7j36tn36",
+          "10.15517/7ejbe159",
+          "10.15517/qnjf3828"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/15/cover_issue_969_es.jpg"
+    },
+    {
+      "slug": "ucr-rmedica",
+      "name": "Revista Médica de la Universidad de Costa Rica",
+      "repository_name_oai": "Revista Médica de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-2441",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmedica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmedica/oai",
+      "http_status": 200,
+      "score": 70,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-18T20:27:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 43,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 3,
+        "dois_sample": [
+          "10.15517/nydt5253",
+          "10.15517/xxddw896",
+          "10.15517/0wsk1v17",
+          "10.15517/kxypjt14",
+          "10.15517/jfke5251"
+        ],
+        "orcids_detected_oai": 37,
+        "orcids_detected_oai_alt": 37,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "tec-eagronegocios",
+      "name": "e-Agronegocios",
+      "repository_name_oai": "e-Agronegocios",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2215-3462",
+      "url": "https://revistas.tec.ac.cr/index.php/eagronegocios",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/eagronegocios/oai",
+      "http_status": 200,
+      "score": 68,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 44,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/rea.v5i1.4030",
+          "10.18845/ea.v9i1.6065",
+          "10.18845/ea.v9i1.6084",
+          "10.18845/ea.v9i1.6110",
+          "10.18845/ea.v9i1.6196"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/27/cover_issue_778_es_ES.png"
+    },
+    {
+      "slug": "tec-matematica",
+      "name": "Revista Digital: Matemática, Educación e Internet",
+      "repository_name_oai": "Revista Digital: Matemática, Educación e Internet",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "1659-0643",
+      "url": "https://revistas.tec.ac.cr/index.php/matematica",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/matematica/oai",
+      "http_status": 200,
+      "score": 68,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/rdmei.v13i2.1060",
+          "10.18845/rdmei.v13i2.1061",
+          "10.18845/rdmei.v13i2.1062",
+          "10.18845/rdmei.v13i2.1063",
+          "10.18845/rdmei.v13i2.1064"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-memorias",
+      "name": "Memorias de eventos académicos TEC",
+      "repository_name_oai": "Memorias de eventos académicos TEC",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": null,
+      "url": "https://revistas.tec.ac.cr/index.php/memorias",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/memorias/oai",
+      "http_status": 200,
+      "score": 62,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 2,
+        "dois_sample": [
+          "10.18845/mct.v0i295.2365",
+          "10.18845/mct.2013.295",
+          "10.18845/mct.v0i295.2366",
+          "10.18845/mct.v0i296.2367",
+          "10.18845/mct.2009.296"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/21/cover_issue_824_es.png"
+    },
+    {
+      "slug": "tec-tec_empresarial",
+      "name": "Tec Empresarial",
+      "repository_name_oai": "Tec Empresarial",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "1659-3359",
+      "url": "https://revistas.tec.ac.cr/index.php/tec_empresarial",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/tec_empresarial/oai",
+      "http_status": 200,
+      "score": 60,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.18845/te.v17i1.6433",
+          "10.18845/te.v17i1",
+          "10.18845/te.v17i1.6474",
+          "10.18845/te.v17i1.6475",
+          "10.18845/te.v17i1.6539"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "tec"
+    },
+    {
+      "slug": "ucr-ranuario",
+      "name": "Anuario de Estudios Centroamericanos",
+      "repository_name_oai": "Anuario de Estudios Centroamericanos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "2215-4175",
+      "url": "https://revistas.ucr.ac.cr/index.php/ranuario",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ranuario/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-28T21:48:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 49,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.15517/gp3deb66",
+          "10.15517/32mzns61",
+          "10.15517/zemhgb87",
+          "10.15517/bvhb1m16",
+          "10.15517/sp893b57"
+        ],
+        "orcids_detected_oai": 24,
+        "orcids_detected_oai_alt": 24,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 1,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-riusdoctrina",
+      "name": "Revista Jurídica IUS Doctrina",
+      "repository_name_oai": "Revista Jurídica IUS Doctrina",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "issn": "1659-3685",
+      "url": "https://revistas.ucr.ac.cr/index.php/riusdoctrina",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/riusdoctrina/oai",
+      "http_status": 200,
+      "score": 52,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 41,
+          "expires_at": "2027-02-04"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-24T20:11:46Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 30,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.15517/715f4294",
+          "10.15517/2fm3ma36",
+          "10.15517/bcx4r793",
+          "10.15517/apaw1d93",
+          "10.15517/dx174h79"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "ucr"
+    },
+    {
+      "slug": "tec-delzacate",
+      "name": "Del zacate al papel: hacia una visión crítica de la tecnología",
+      "repository_name_oai": "Del zacate al papel: hacia una visión crítica de la tecnología",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "2953-7770",
+      "url": "https://revistas.tec.ac.cr/index.php/delzacate",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/delzacate/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.18845/dzp.vi5.7495",
+          "10.18845/dzp.vi5.7496",
+          "10.18845/dzp.vi5.7498",
+          "10.18845/dzp.vi5.7500",
+          "10.18845/dzp.vi5.7501"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/29/cover_issue_777_es_ES.png"
+    },
+    {
+      "slug": "tec-agroinn",
+      "name": "Revista AgroInnovación en el Trópico Húmedo",
+      "repository_name_oai": "Revista AgroInnovación en el Trópico Húmedo",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": null,
+      "url": "https://revistas.tec.ac.cr/index.php/agroinn",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/agroinn/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 36,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 3,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.18845/rath.v3i2.6614",
+          "10.18845/rath.v3i2.6615",
+          "10.18845/rath.v3i2.6616"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-comunicacion",
+      "name": "Revista Comunicación",
+      "repository_name_oai": "Revista Comunicación",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": "1659-3820",
+      "url": "https://revistas.tec.ac.cr/index.php/comunicacion",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/comunicacion/oai",
+      "http_status": 200,
+      "score": 42,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2013-02-13T17:37:18Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.18845/rc.v19iespecial.941",
+          "10.18845/rc.v19iespecial",
+          "10.18845/rc.v19iespecial.942",
+          "10.18845/rc.v19iespecial.943",
+          "10.18845/rc.v19iespecial.944"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/1/cover_issue_820_es.jpg"
+    },
+    {
+      "slug": "tec-ventana",
+      "name": "Revista Ventana",
+      "repository_name_oai": "Revista Ventana",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "issn": null,
+      "url": "https://revistas.tec.ac.cr/index.php/ventana",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/ventana/oai",
+      "http_status": 200,
+      "score": 35,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 188,
+          "expires_at": "2027-07-01"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/28/cover_issue_764_es_ES.jpg"
+    }
+  ]
+}

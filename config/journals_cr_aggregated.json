@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Costa Rica — UNA & UNED (Piloto vía APIs abiertas)",
+  "audit_mode": "aggregated_api",
+  "note": "Solo APIs públicas autorizadas (Crossref, DOAJ, OpenAlex). No realiza peticiones directas a portales protegidos por WAF.",
+  "journals": [
+    {
+      "slug": "uned-cuadernos",
+      "name": "Cuadernos de Investigación UNED",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "1659-441X",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)"
+    },
+    {
+      "slug": "uned-innovaciones",
+      "name": "Innovaciones Educativas",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "2215-4132",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)"
+    },
+    {
+      "slug": "uned-calidad",
+      "name": "Revista Electrónica Calidad en la Educación Superior",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "1659-4703",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)"
+    },
+    {
+      "slug": "una-economia",
+      "name": "Economía y Sociedad",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "2215-3403",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)"
+    },
+    {
+      "slug": "una-mhsalud",
+      "name": "MHSalud",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "1659-097X",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)"
+    },
+    {
+      "slug": "una-geografica",
+      "name": "Revista Geográfica de América Central",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "2215-2563",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)"
+    }
+  ]
+}

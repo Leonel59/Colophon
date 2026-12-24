@@ -243,6 +243,23 @@ def check_crossref_doi(doi: str, mailto: str | None = None, timeout: int = 12) -
         return False
 
 
+def build_oai_list_records_url(
+    oai_url: str,
+    metadata_prefix: str = "oai_dc",
+    *,
+    oai_set: str | None = None,
+    from_date: str | None = None,
+) -> str:
+    """Build an OAI-PMH 2.0 ListRecords URL with optional set and from date."""
+    params = f"verb=ListRecords&metadataPrefix={urllib.parse.quote(metadata_prefix, safe='')}"
+    if oai_set:
+        params += f"&set={urllib.parse.quote(oai_set, safe=':')}"
+    if from_date:
+        params += f"&from={urllib.parse.quote(from_date, safe='-')}"
+    sep = "&" if "?" in oai_url else "?"
+    return f"{oai_url}{sep}{params}"
+
+
 def audit_journal_live(
     entry: dict[str, Any],
     *,
@@ -253,6 +270,7 @@ def audit_journal_live(
     """Run all 6 live technical checks on one journal catalog entry."""
     url = entry["url"].rstrip("/")
     oai_url = entry.get("oai_url") or f"{url}/oai"
+    oai_set = (entry.get("oai_set") or "").strip() or None
     ssl_info = check_ssl_cert(url)
 
     # Homepage HTML + /about HTML (OJS places CC license and LOCKSS/PKP PN statements on /about!)
@@ -286,11 +304,12 @@ def audit_journal_live(
     sample_info = {"records": 0, "dois": [], "orcids_found": 0, "license_hits": 0}
     sample_window = "none"
     if identify_info.get("valid"):
-        for window_label, q_extra in [("from=2023-01-01", "&from=2023-01-01"), ("unfiltered", "")]:
+        for window_label, from_date in [("from=2023-01-01", "2023-01-01"), ("unfiltered", None)]:
             try:
-                _, rec_xml = _http_get_text(
-                    f"{oai_url}?verb=ListRecords&metadataPrefix=oai_dc{q_extra}", mailto=mailto
+                list_url = build_oai_list_records_url(
+                    oai_url, "oai_dc", oai_set=oai_set, from_date=from_date
                 )
+                _, rec_xml = _http_get_text(list_url, mailto=mailto)
                 cand = parse_oai_sample_records(rec_xml, max_records=50)
                 if cand["records"] > 0:
                     sample_info = cand
@@ -304,9 +323,8 @@ def audit_journal_live(
     # Also check `unfiltered` if the recent window had fewer DOIs than desired
     if identify_info.get("valid") and len(sample_info["dois"]) < doi_sample_size and sample_window != "unfiltered":
         try:
-            _, rec_xml_all = _http_get_text(
-                f"{oai_url}?verb=ListRecords&metadataPrefix=oai_dc", mailto=mailto
-            )
+            list_url_all = build_oai_list_records_url(oai_url, "oai_dc", oai_set=oai_set)
+            _, rec_xml_all = _http_get_text(list_url_all, mailto=mailto)
             older = parse_oai_sample_records(rec_xml_all, max_records=50)
             for d in older["dois"]:
                 if d not in sample_info["dois"]:
@@ -334,10 +352,8 @@ def audit_journal_live(
         alt_candidates = [p for p in ALT_ORCID_PREFIXES if p in oai_formats][:2]
         for alt_prefix in alt_candidates:
             try:
-                _, alt_xml = _http_get_text(
-                    f"{oai_url}?verb=ListRecords&metadataPrefix={urllib.parse.quote(alt_prefix, safe='')}",
-                    mailto=mailto,
-                )
+                alt_url = build_oai_list_records_url(oai_url, alt_prefix, oai_set=oai_set)
+                _, alt_xml = _http_get_text(alt_url, mailto=mailto)
                 alt_sample = parse_oai_sample_records(alt_xml, max_records=25)
                 if alt_sample["orcids_found"] > 0:
                     orcids_oai_alt = alt_sample["orcids_found"]
@@ -398,7 +414,7 @@ def audit_journal_live(
     }
     score = compute_score(checks)
 
-    return {
+    result: dict[str, Any] = {
         "slug": entry["slug"],
         "name": entry.get("name") or identify_info.get("repository_name") or entry["slug"],
         "repository_name_oai": identify_info.get("repository_name") or None,
@@ -414,6 +430,7 @@ def audit_journal_live(
         "evidence": {
             "ssl": ssl_info,
             "oai_valid": bool(identify_info.get("valid")),
+            "oai_set": oai_set,
             "oai_earliest_datestamp": identify_info.get("earliest_datestamp") or None,
             "oai_sample_window": sample_window,
             "oai_records_sampled": sample_info["records"],
@@ -429,6 +446,9 @@ def audit_journal_live(
             "preservation_signals": pres_list,
         },
     }
+    if entry.get("host_type"):
+        result["host_type"] = entry["host_type"]
+    return result
 
 
 def build_snapshot(results: list[dict[str, Any]], *, region: str = "Honduras") -> dict[str, Any]:

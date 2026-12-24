@@ -1,0 +1,579 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Costa Rica (UCR + TEC)",
+  "verified_via": "OAI-PMH ListSets + Identify live scan (2026-12-24). WAF-gated portals (UNA, UNED) excluded to avoid false-negative HTML scores without bypassing bot protection.",
+  "notes": {
+    "excluded_portals": [
+      {
+        "portal": "UNA (www.revistas.una.ac.cr)",
+        "oai_sets_discovered": 28,
+        "reason": "OAI-PMH central endpoint (/index.php/index/oai) is open, but HTML pages return F5 BIG-IP /TSPD/ JavaScript challenge (HTTP 200), preventing fair license/preservation/ISSN auditing without bypassing WAF."
+      },
+      {
+        "portal": "UNED (revistas.uned.ac.cr)",
+        "oai_sets_discovered": null,
+        "reason": "Protected by Radware Bot Manager (validate.perfdrive.com); automated OAI-PMH and HTML polling blocked without bypassing WAF."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "slug": "ucr-ap",
+      "name": "Actualidades en Psicología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ap",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ap/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-raie",
+      "name": "Actualidades Investigativas en Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/raie",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/raie/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ragrocost",
+      "name": "Agronomía Costarricense",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ragrocost",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ragrocost/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ragromeso",
+      "name": "Agronomía Mesoamericana",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ragromeso",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ragromeso/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rgerontologia",
+      "name": "Anales en Gerontología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgerontologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgerontologia/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ciep",
+      "name": "Anuario Centro de Investigación y Estudios Políticos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ciep",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ciep/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ranuario",
+      "name": "Anuario de Estudios Centroamericanos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ranuario",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ranuario/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rantropologia",
+      "name": "Cuadernos de Antropología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rantropologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rantropologia/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rcifem",
+      "name": "Cuadernos de Investigación y Formación en Educación Matemática",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rcifem",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rcifem/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rintercambio",
+      "name": "Cuadernos Inter.c.a.mbio sobre Centroamérica y el Caribe",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rintercambio",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rintercambio/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rdialogos",
+      "name": "Diálogos Revista Electrónica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rdialogos",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rdialogos/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-reciencias",
+      "name": "e-Ciencias de la Información",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/reciencias",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reciencias/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-renfermeria",
+      "name": "Enfermería Actual en Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/renfermeria",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/renfermeria/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-repiscience",
+      "name": "Epi-SCIENCE",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/repiscience",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/repiscience/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rescena",
+      "name": "ESCENA. Revista de las artes",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rescena",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rescena/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rgestedu",
+      "name": "Gestión de la Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgestedu",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgestedu/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rvial",
+      "name": "Infraestructura Vial",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rvial",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rvial/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ringenieria",
+      "name": "Ingeniería",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ringenieria",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ringenieria/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rintersedes",
+      "name": "InterSedes",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rintersedes",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rintersedes/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rkanina",
+      "name": "Káñina",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rkanina",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rkanina/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rlankesteriana",
+      "name": "Lankesteriana",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rlankesteriana",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rlankesteriana/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rmateriales",
+      "name": "Métodos y Materiales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmateriales",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmateriales/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rnutrianimal",
+      "name": "Nutrición Animal Tropical",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rnutrianimal",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rnutrianimal/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rodontos",
+      "name": "Odovtos - International Journal of Dental Sciences",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rOdontos",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rOdontos/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rpensamiento-actual",
+      "name": "Pensamiento Actual",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpensamiento-actual",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpensamiento-actual/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rpem",
+      "name": "Pensar en Movimiento: Revista de Ciencias del Ejercicio y la Salud",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpem",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpem/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rpsm",
+      "name": "Población y Salud en Mesoamérica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rpsm",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rpsm/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrehmlac",
+      "name": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrehmlac",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrehmlac/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-ralp",
+      "name": "Revista Científica Administrar lo Público",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/ralp",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/ralp/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrbt",
+      "name": "Revista de Biología Tropical",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrbt",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrbt/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-reconomicas",
+      "name": "Revista de Ciencias Económicas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/reconomicas",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reconomicas/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrlm",
+      "name": "Revista de Lenguas Modernas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrlm",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrlm/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rsociales",
+      "name": "Revista de Ciencias Sociales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rsociales",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rsociales/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rjuridicas",
+      "name": "Revista de Ciencias Jurídicas",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rjuridicas",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rjuridicas/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rcienciaytecnologia",
+      "name": "Revista de Ciencia y Tecnología",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rcienciaytecnologia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rcienciaytecnologia/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rfilosofia",
+      "name": "Revista de Filosofía de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rfilosofia",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rfilosofia/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rfilyling",
+      "name": "Revista de Filología y Lingüística de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rfilyling",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rfilyling/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rmatematica",
+      "name": "Revista de Matemática: Teoría y Aplicaciones",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmatematica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmatematica/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrdmcp",
+      "name": "Revista Digital de Ciencias Penales",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rRDMCP",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rRDMCP/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-reducacion",
+      "name": "Revista Educación",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/reducacion",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/reducacion/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-restudios",
+      "name": "Estudios",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/restudios",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/restudios/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rgeologica",
+      "name": "Revista Geológica de América central",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rgeologica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rgeologica/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rhumanidades",
+      "name": "Revista humanidades",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rhumanidades",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rhumanidades/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rriea",
+      "name": "Revista Internacional de Estudios Asiáticos",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rriea",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rriea/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-riusdoctrina",
+      "name": "Revista Jurídica IUS Doctrina",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/riusdoctrina",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/riusdoctrina/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rreflexiones",
+      "name": "Revista Reflexiones",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rreflexiones",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rreflexiones/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rmedica",
+      "name": "Revista Médica de la Universidad de Costa Rica",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rmedica",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rmedica/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rrevistarquis",
+      "name": "Revistarquis",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "ucr-rwimblu",
+      "name": "Wimb Lu",
+      "institution": "Universidad de Costa Rica (UCR)",
+      "country_code": "CR",
+      "url": "https://revistas.ucr.ac.cr/index.php/rwimblu",
+      "oai_url": "https://revistas.ucr.ac.cr/index.php/rwimblu/oai",
+      "host_type": "ucr"
+    },
+    {
+      "slug": "tec-comunicacion",
+      "name": "Revista Comunicación",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/comunicacion",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/comunicacion/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-tec_marcha",
+      "name": "Revista Tecnología en Marcha",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/tec_marcha",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/tec_marcha/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-kuru",
+      "name": "Revista Forestal Mesoamericana Kurú",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/kuru",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/kuru/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-tec_empresarial",
+      "name": "Tec Empresarial",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/tec_empresarial",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/tec_empresarial/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-trama",
+      "name": "Trama, Revista de Ciencias Sociales y Humanidades",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/trama",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/trama/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-investiga_tec",
+      "name": "Investiga.TEC",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/investiga_tec",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/investiga_tec/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-idi",
+      "name": "Revista IDI+",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/idi",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/idi/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-eagronegocios",
+      "name": "e-Agronegocios",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/eagronegocios",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/eagronegocios/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-ventana",
+      "name": "Revista Ventana",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/ventana",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/ventana/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-matematica",
+      "name": "Revista Digital: Matemática, Educación e Internet",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/matematica",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/matematica/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-agroinn",
+      "name": "Revista AgroInnovación en el Trópico Húmedo",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/agroinn",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/agroinn/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-delzacate",
+      "name": "Del zacate al papel: hacia una visión crítica de la tecnología",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/delzacate",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/delzacate/oai",
+      "host_type": "tec"
+    },
+    {
+      "slug": "tec-memorias",
+      "name": "Memorias de eventos académicos TEC",
+      "institution": "Tecnológico de Costa Rica (TEC)",
+      "country_code": "CR",
+      "url": "https://revistas.tec.ac.cr/index.php/memorias",
+      "oai_url": "https://revistas.tec.ac.cr/index.php/memorias/oai",
+      "host_type": "tec"
+    }
+  ]
+}

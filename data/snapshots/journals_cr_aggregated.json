@@ -1,0 +1,330 @@
+{
+  "schema_version": "0.1.0",
+  "audit_mode": "aggregated_api",
+  "note": "Metadata gathered exclusively via Crossref, DOAJ, and OpenAlex APIs. Direct SSL/HTML/OAI-PMH checks were NOT run to respect portal WAF policies.",
+  "generated_at": "2026-12-24T17:25:42Z",
+  "region": "Costa Rica — UNA & UNED (Piloto vía APIs abiertas)",
+  "summary": {
+    "journals_queried": 6,
+    "crossref_doi_found": 6,
+    "crossref_orcid_ok": 6,
+    "doaj_indexed": 5,
+    "license_ok": 6,
+    "preservation_declared_doaj": 1,
+    "openalex_indexed": 6
+  },
+  "journals": [
+    {
+      "slug": "uned-cuadernos",
+      "name": "Cuadernos de Investigación UNED",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "1659-441X",
+      "audit_mode": "aggregated_api",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.22458/urj.v18i1.7050",
+            "10.22458/urj.v18i1.7051",
+            "10.22458/urj.v18i1.6833",
+            "10.22458/urj.v18i1.6760",
+            "10.22458/urj.v18i1.6694"
+          ],
+          "works_with_orcid": 16,
+          "works_with_license": 20,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by/4.0"
+          ]
+        },
+        "doaj": {
+          "indexed": true,
+          "title": "Cuadernos de investigación UNED",
+          "licenses": [
+            "CC BY"
+          ],
+          "preservation_services": [
+            "PKP PN"
+          ],
+          "publisher": "Universidad Estatal a Distancia (UNED)"
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S2738386117",
+          "works_count": 655,
+          "is_oa": true,
+          "is_in_doaj": true,
+          "homepage_url": "http://www.uned.ac.cr/investigacio/publicaciones/cuaderno1/default.shtml"
+        }
+      }
+    },
+    {
+      "slug": "uned-innovaciones",
+      "name": "Innovaciones Educativas",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "2215-4132",
+      "audit_mode": "aggregated_api",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "unverified"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.22458/ie.v29i46.6485",
+            "10.22458/ie.v29i46.6729",
+            "10.22458/ie.v29i46.6769",
+            "10.22458/ie.v29i46.6317",
+            "10.22458/ie.v29i46.6352"
+          ],
+          "works_with_orcid": 14,
+          "works_with_license": 19,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-nd/4.0"
+          ]
+        },
+        "doaj": {
+          "indexed": true,
+          "title": "Innovaciones Educativas",
+          "licenses": [
+            "CC BY-NC-ND"
+          ],
+          "preservation_services": [],
+          "publisher": "Universidad Estatal a Distancia"
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S2736436140",
+          "works_count": 468,
+          "is_oa": true,
+          "is_in_doaj": true,
+          "homepage_url": "https://revistas.uned.ac.cr/index.php/innovaciones/"
+        }
+      }
+    },
+    {
+      "slug": "uned-calidad",
+      "name": "Revista Electrónica Calidad en la Educación Superior",
+      "institution": "Universidad Estatal a Distancia (UNED)",
+      "country_code": "CR",
+      "host_type": "uned",
+      "issn": "1659-4703",
+      "audit_mode": "aggregated_api",
+      "waf_status": "Radware Bot Manager (validate.perfdrive.com)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "unverified"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.22458/fcj89n79",
+            "10.22458/f7ptpp98",
+            "10.22458/73htht29",
+            "10.22458/bz899r69",
+            "10.22458/tbm3s093"
+          ],
+          "works_with_orcid": 6,
+          "works_with_license": 20,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by-nc/4.0/"
+          ]
+        },
+        "doaj": {
+          "indexed": false,
+          "title": null,
+          "licenses": [],
+          "preservation_services": [],
+          "publisher": null
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S4210227898",
+          "works_count": 467,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "homepage_url": "https://investiga.uned.ac.cr/revistas/index.php/revistacalidad"
+        }
+      }
+    },
+    {
+      "slug": "una-economia",
+      "name": "Economía y Sociedad",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "2215-3403",
+      "audit_mode": "aggregated_api",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "unverified"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.15359/eys.31-69.5",
+            "10.15359/eys.31-69.4",
+            "10.15359/eys.31-69.3",
+            "10.15359/eys.31-69.2",
+            "10.15359/eys.31-69.1"
+          ],
+          "works_with_orcid": 16,
+          "works_with_license": 18,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0"
+          ]
+        },
+        "doaj": {
+          "indexed": true,
+          "title": "Economía y Sociedad",
+          "licenses": [
+            "CC BY-NC-SA"
+          ],
+          "preservation_services": [],
+          "publisher": "Universidad Nacional, Costa Rica"
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S2736754931",
+          "works_count": 116,
+          "is_oa": true,
+          "is_in_doaj": true,
+          "homepage_url": "http://www.revistas.una.ac.cr/index.php/economia"
+        }
+      }
+    },
+    {
+      "slug": "una-mhsalud",
+      "name": "MHSalud",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "1659-097X",
+      "audit_mode": "aggregated_api",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "unverified"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.15359/mhs.23-2.22592",
+            "10.15359/mhs.23-2.22745",
+            "10.15359/mhs.23-2.22100",
+            "10.15359/mhs.23-2.22281",
+            "10.15359/mhs.23-2.21892"
+          ],
+          "works_with_orcid": 19,
+          "works_with_license": 20,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-nd/3.0/cr/"
+          ]
+        },
+        "doaj": {
+          "indexed": true,
+          "title": "MHSalud",
+          "licenses": [
+            "CC BY-NC-ND"
+          ],
+          "preservation_services": [],
+          "publisher": "Universidad Nacional"
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S2736737268",
+          "works_count": 263,
+          "is_oa": true,
+          "is_in_doaj": true,
+          "homepage_url": "http://www.una.ac.cr/mhsalud/"
+        }
+      }
+    },
+    {
+      "slug": "una-geografica",
+      "name": "Revista Geográfica de América Central",
+      "institution": "Universidad Nacional (UNA)",
+      "country_code": "CR",
+      "host_type": "una",
+      "issn": "2215-2563",
+      "audit_mode": "aggregated_api",
+      "waf_status": "F5 BIG-IP /TSPD/ JS challenge on HTML (OAI-PMH central open)",
+      "checks_aggregated": {
+        "ssl": "unverified",
+        "oai": "unverified",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "unverified"
+      },
+      "sources": {
+        "crossref": {
+          "works_sampled": 20,
+          "dois_sample": [
+            "10.15359/rgac.75-2.6",
+            "10.15359/rgac.75-2.9",
+            "10.15359/rgac.75-2.1",
+            "10.15359/rgac.75-2.10",
+            "10.15359/rgac.75-2.8"
+          ],
+          "works_with_orcid": 18,
+          "works_with_license": 20,
+          "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es"
+          ]
+        },
+        "doaj": {
+          "indexed": true,
+          "title": "Revista Geográfica de América Central",
+          "licenses": [
+            "CC BY-NC-SA"
+          ],
+          "preservation_services": [],
+          "publisher": "Universidad Nacional, Costa Rica"
+        },
+        "openalex": {
+          "indexed": true,
+          "openalex_id": "https://openalex.org/S4306527424",
+          "works_count": 1267,
+          "is_oa": true,
+          "is_in_doaj": true,
+          "homepage_url": "http://www.revistas.una.ac.cr/index.php/geografica"
+        }
+      }
+    }
+  ]
+}
