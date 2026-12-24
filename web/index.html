@@ -1600,11 +1600,55 @@
       text-transform: uppercase; color: var(--accent); font-weight: 700;
     }
     .intro-title {
-      font-size: clamp(56px, 7.2vw, 114px);
-      font-weight: 700; letter-spacing: -0.055em; line-height: 0.9;
-      margin: 18px 0 20px;
+      font-size: clamp(52px, 7.2vw, 108px);
+      font-weight: 800; letter-spacing: -0.055em; line-height: 0.96;
+      margin: 18px 0 18px;
+      display: inline-block;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
     }
-    .intro-title span { color: var(--accent); }
+    body:not(.dark) .intro-title {
+      -webkit-text-stroke: 1.15px rgba(15, 16, 18, 0.3);
+      filter: drop-shadow(0 6px 14px rgba(15, 16, 18, 0.14));
+    }
+    .intro-title.c-HN { background-image: linear-gradient(180deg, #0099be 0%, #0099be 34%, #ffffff 34%, #ffffff 66%, #0099be 66%, #0099be 100%); }
+    body.dark .intro-title.c-HN { background-image: linear-gradient(180deg, #00BCE4 0%, #00BCE4 35%, #f5f7fa 35%, #f5f7fa 65%, #00BCE4 65%, #00BCE4 100%); }
+    .intro-title.c-GT { background-image: linear-gradient(90deg, #327db3 0%, #327db3 33%, #ffffff 33%, #ffffff 67%, #327db3 67%, #327db3 100%); }
+    body.dark .intro-title.c-GT { background-image: linear-gradient(90deg, #4997D0 0%, #4997D0 33%, #f5f7fa 33%, #f5f7fa 67%, #4997D0 67%, #4997D0 100%); }
+    .intro-title.c-SV { background-image: linear-gradient(180deg, #003e96 0%, #003e96 35%, #ffffff 35%, #ffffff 65%, #003e96 65%, #003e96 100%); }
+    body.dark .intro-title.c-SV { background-image: linear-gradient(180deg, #0047AB 0%, #0047AB 35%, #f5f7fa 35%, #f5f7fa 65%, #0047AB 65%, #0047AB 100%); }
+    .intro-title.c-NI { background-image: linear-gradient(180deg, #0058ad 0%, #0058ad 35%, #ffffff 35%, #ffffff 65%, #0058ad 65%, #0058ad 100%); }
+    body.dark .intro-title.c-NI { background-image: linear-gradient(180deg, #0067C6 0%, #0067C6 35%, #f5f7fa 35%, #f5f7fa 65%, #0067C6 65%, #0067C6 100%); }
+    .intro-title.c-CR { background-image: linear-gradient(180deg, #002B7F 0%, #002B7F 20%, #ffffff 20%, #ffffff 36%, #CE1126 36%, #CE1126 64%, #ffffff 64%, #ffffff 80%, #002B7F 80%, #002B7F 100%); }
+    .intro-title.c-PA { background-image: linear-gradient(135deg, #072357 0%, #072357 42%, #ffffff 42%, #ffffff 58%, #DA121A 58%, #DA121A 100%); }
+    .intro-country-strip {
+      margin-top: 18px; display: flex; gap: 6px; flex-wrap: wrap;
+      font-family: var(--mono); max-width: 540px;
+    }
+    .intro-c-chip {
+      padding: 5px 11px; border-radius: 999px;
+      border: 1px solid var(--rule); background: transparent; color: var(--muted);
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.05em;
+      cursor: pointer; transition: all 0.16s ease;
+    }
+    .intro-c-chip:hover { border-color: var(--accent); color: var(--ink); }
+    .intro-c-chip.active { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 700; }
+    .intro-live-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 4px 11px; border-radius: 999px;
+      border: 1px solid rgba(13, 122, 85, 0.38);
+      background: rgba(13, 122, 85, 0.08);
+      color: var(--ok);
+      font-family: var(--mono); font-size: 9.5px; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      margin-top: 14px;
+    }
+    body.dark .intro-live-pill { border-color: rgba(52, 211, 153, 0.42); background: rgba(52, 211, 153, 0.1); }
+    .intro-live-pill.soon { color: var(--accent); border-color: rgba(166, 87, 18, 0.4); background: rgba(166, 87, 18, 0.08); }
+    body.dark .intro-live-pill.soon { border-color: rgba(232, 152, 62, 0.4); background: rgba(232, 152, 62, 0.1); }
+    .intro-live-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
     .intro-lead {
       font-family: var(--serif); font-size: clamp(16px, 1.45vw, 20px);
       line-height: 1.5; color: var(--lead-ink); max-width: 520px;
@@ -1811,12 +1855,14 @@
           </svg>
           <span class="intro-eye">COLOFON.ME · OPEN JOURNAL HEALTH INDEX</span>
         </div>
-        <h1 class="intro-title">Coloph<span>on</span></h1>
+        <div><span class="intro-live-pill" id="introLivePill"><i class="intro-live-dot"></i> Índice activo · Corte 2026-12-23</span></div>
+        <div><h1 class="intro-title c-HN" id="introTitle">Honduras</h1></div>
         <p class="intro-lead" id="introLead">Portal unificado y auditoría técnica abierta de revistas científicas OJS. Datos objetivos, portadas reales y guía de mejora accionable.</p>
         <div class="intro-actions">
-          <button class="intro-enter-btn" id="introEnterBtn" type="button">Entrar al índice →</button>
+          <button class="intro-enter-btn" id="introEnterBtn" type="button">Entrar a Honduras →</button>
           <button class="intro-ghost-btn" id="introMethodBtn" type="button">Ver metodología</button>
         </div>
+        <div class="intro-country-strip" id="introCountries" role="tablist" aria-label="Países de Centroamérica"></div>
         <div class="intro-ticker" aria-hidden="true">
           <div class="intro-ticker-track">
             <span><b>TLS/SSL</b> 29/29</span><span>·</span>
@@ -3909,18 +3955,62 @@
       try { localStorage.setItem("colophon_theme", mode); } catch {}
     }
 
-    // E1.4 · Portadas Opening Curtain (double split transition)
+    // E1.4 · Portadas Opening Curtain + Minimalist Central America Country Selector
+    const INTRO_COUNTRIES = [
+      { code: "HN", name: "Honduras", live: true },
+      { code: "GT", name: "Guatemala", live: false },
+      { code: "SV", name: "El Salvador", live: false },
+      { code: "NI", name: "Nicaragua", live: false },
+      { code: "CR", name: "Costa Rica", live: false },
+      { code: "PA", name: "Panamá", live: false }
+    ];
+    let introCountry = "HN";
     const introCurtain = document.getElementById("introCurtain");
     const syncIntroLang = () => {
       const isEn = LANG === "en";
-      document.getElementById("introLead").textContent = isEn
-        ? "Unified portal and open technical audit of OJS scientific journals. Objective data, real covers, and an actionable remediation guide."
-        : "Portal unificado y auditoría técnica abierta de revistas científicas OJS. Datos objetivos, portadas reales y guía de mejora accionable.";
-      document.getElementById("introEnterBtn").textContent = isEn ? "Enter index →" : "Entrar al índice →";
+      const c = INTRO_COUNTRIES.find((x) => x.code === introCountry) || INTRO_COUNTRIES[0];
+      const titleEl = document.getElementById("introTitle");
+      titleEl.textContent = c.name;
+      titleEl.className = `intro-title c-${c.code}`;
+      const pillEl = document.getElementById("introLivePill");
+      pillEl.className = `intro-live-pill${c.live ? "" : " soon"}`;
+      pillEl.innerHTML = `<i class="intro-live-dot"></i> ${c.live
+        ? (isEn ? "Active index · Snapshot 2026-12-23" : "Índice activo · Corte 2026-12-23")
+        : (isEn ? "Coming soon · In preparation" : "Próximamente · En preparación")}`;
+      document.getElementById("introLead").textContent = c.live
+        ? (isEn
+          ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
+          : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora.")
+        : (isEn
+          ? `Reserved chapter for OJS scientific journals in ${c.name}. No scores or counts are published until audited live.`
+          : `Capítulo reservado para revistas científicas OJS de ${c.name}. No se publican puntajes ni conteos hasta auditar en vivo.`);
+      document.getElementById("introEnterBtn").textContent = c.live
+        ? (isEn ? `Enter ${c.name} →` : `Entrar a ${c.name} →`)
+        : (isEn ? `Propose ${c.code} journal →` : `Proponer revista ${c.code} →`);
       document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
-      document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas verificadas";
-      document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Salud promedio";
-      document.getElementById("introStatArtsLbl").textContent = isEn ? "OAI-PMH articles" : "Artículos OAI-PMH";
+      document.getElementById("introStatN").textContent = c.live ? "29" : "—";
+      document.getElementById("introStatAvg").textContent = c.live ? "80.9" : "—";
+      document.getElementById("introStatArts").textContent = c.live ? "271" : "—";
+      document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas OJS";
+      document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Promedio / 100";
+      document.getElementById("introStatArtsLbl").textContent = isEn ? "OAI-PMH articles" : "Artículos en vivo";
+      const fanDesktop = introCurtain.querySelector(".intro-fan");
+      const fanMob = introCurtain.querySelector(".intro-fan-mobile");
+      if (fanDesktop) fanDesktop.style.display = c.live ? "flex" : "none";
+      if (fanMob) fanMob.style.display = c.live && window.innerWidth <= 920 ? "flex" : "none";
+
+      const strip = document.getElementById("introCountries");
+      if (strip) {
+        strip.innerHTML = INTRO_COUNTRIES.map((x) =>
+          `<button class="intro-c-chip${x.code === introCountry ? " active" : ""}" data-intro-code="${x.code}" type="button">${x.code} · ${x.name}</button>`
+        ).join("");
+        strip.querySelectorAll("[data-intro-code]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            introCountry = btn.dataset.introCode;
+            syncIntroLang();
+          });
+        });
+      }
     };
     const dismissIntro = (openAboutAfter = false) => {
       if (!introCurtain || introCurtain.classList.contains("is-leaving")) return;
@@ -3942,7 +4032,14 @@
         document.body.classList.add("intro-open");
       }
     };
-    document.getElementById("introEnterBtn").addEventListener("click", () => dismissIntro(false));
+    document.getElementById("introEnterBtn").addEventListener("click", () => {
+      const c = INTRO_COUNTRIES.find((x) => x.code === introCountry);
+      if (c && !c.live) {
+        window.open("https://github.com/Leonel59/Colophon/issues", "_blank", "noopener,noreferrer");
+        return;
+      }
+      dismissIntro(false);
+    });
     document.getElementById("introMethodBtn").addEventListener("click", () => dismissIntro(true));
     document.getElementById("introThemeBtn").addEventListener("click", () => {
       applyTheme(document.body.classList.contains("dark") ? "light" : "dark");
