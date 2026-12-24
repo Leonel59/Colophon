@@ -2877,8 +2877,9 @@
 
       document.getElementById("mLic").textContent = ev.license_label || (isEn ? "Not detected" : "No detectada");
       document.getElementById("mPres").textContent = presList || (isEn ? "Not detected" : "No detectada");
+      const remCount = getRemediationPlan(j).actionable.length;
       document.getElementById("mBtns").innerHTML = `
-        ${j.score < 100 ? `<button class="cta accent" type="button" id="remBtnFoot">${isEn ? `How to fix (${getRemediationPlan(j).actionable.length} steps)` : `Ver cómo corregir (${getRemediationPlan(j).actionable.length} pasos)`}</button>` : ""}
+        ${j.score < 100 ? `<button class="cta accent" type="button" id="remBtnFoot">${isEn ? `How to fix (${remCount} ${remCount === 1 ? "step" : "steps"})` : `Ver cómo corregir (${remCount} ${remCount === 1 ? "paso" : "pasos"})`}</button>` : ""}
         <button class="cta ghost" type="button" id="auditBtnFoot">${isEn ? "Audit Trail" : "Ver Auditoría"}</button>
         <a class="cta pri" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">${esc(tr().portal_btn)}</a>
       `;

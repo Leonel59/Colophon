@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Journals%20Audited-29%20(25%20CAMJOL%20%2B%204%20Indep.)-0d7a55?style=flat-square" alt="29 Honduran Journals" />
   <img src="https://img.shields.io/badge/Average%20Health-80.9%20%2F%20100-a65712?style=flat-square" alt="Average Health 80.9/100" />
   <img src="https://img.shields.io/badge/Live%20Articles-271%20(OAI--PMH)-1f2937?style=flat-square" alt="271 Real Articles" />
-  <img src="https://img.shields.io/badge/Unit%20Tests-18%2F18%20Passing-0d7a55?style=flat-square" alt="18/18 Tests Passing" />
+  <img src="https://img.shields.io/badge/Unit%20Tests-21%2F21%20Passing-0d7a55?style=flat-square" alt="21/21 Tests Passing" />
   <img src="https://img.shields.io/badge/Dependencies-Zero%20(Stdlib)-374151?style=flat-square" alt="Zero Dependencies" />
   <img src="https://img.shields.io/badge/License-MIT-a65712?style=flat-square" alt="MIT License" />
 </p>
@@ -41,6 +41,22 @@
 ---
 
 ## Visual Showcase
+
+### Split Opening Curtain (`E1.4 · Portadas`) — Dark & Light Modes
+First-time visitors enter through a split archival curtain featuring the **Owl of Minerva** engraving (with natural un-inverted eyes in dark mode), live standards ticker, and fanned top-scoring journal covers (`CEIBA`, `PDAC`, `RU`).
+
+<p align="center">
+  <img src="docs/screenshots/intro-dark.jpg" alt="Colophon Opening Curtain — Dark Mode with Owl of Minerva & Fanned Covers" width="49%" />
+  <img src="docs/screenshots/intro-light.jpg" alt="Colophon Opening Curtain — Light Archival Mode" width="49%" />
+</p>
+
+### 3D Cover Lightbox & Shareable 16:9 Card (`Compartir`)
+Click any cover inside a journal modal to inspect it in full-resolution **3D orbit mode** (`Plana HD` toggle included), or export a ready-to-share **16:9 PNG card** with ambient blurred aura, owl watermark, and live compliance checks.
+
+<p align="center">
+  <img src="docs/screenshots/lightbox-3d-salus.jpg" alt="Salus et Vita — Full-Screen 3D Cover Lightbox" width="49%" />
+  <img src="docs/screenshots/share-card-salus.jpg" alt="Salus et Vita — Shareable 16:9 Card & Remediation CTA" width="49%" />
+</p>
 
 ### Ambient Blurred Covers & Interactive 3D Journal Stack
 Each journal's real cover generates its own ambient blurred aura paired with an animated **3D floating book cover** that tilts smoothly with cursor depth and specular glare, plus the **Open Air Ghost** compliance HUD.
