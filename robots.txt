@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /prototipos/
+Disallow: /pipeline/
+Disallow: /tests/
+
+Sitemap: https://colofon.me/sitemap.xml
