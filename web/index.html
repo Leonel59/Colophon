@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="no-referrer" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' https://camjol.info https://*.camjol.info https://revistas.unitec.edu https://revistas.unicah.edu https://revain.plusidsa.com data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://camjol.info https://*.camjol.info https://revistas.unitec.edu https://revistas.unicah.edu https://revain.plusidsa.com data: blob:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none';" />
   <title>Colophon — Open Journal Health Index (Honduras)</title>
   <meta name="description" content="Observatorio abierto y reproducible de salud técnica de revistas científicas OJS en Honduras." />
   <link rel="icon" type="image/svg+xml" href="../assets/colophon-logo.svg" />
@@ -3926,5 +3926,8 @@
           </div>`;
       });
   </script>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cc14155101a24241bb80a4fd7ae23add"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
