@@ -1723,20 +1723,48 @@
     .intro-cf-cap span { display: block; font-size: 9px; color: var(--muted); }
     .intro-fan-mobile { display: none; }
     @media (max-width: 920px) {
-      .intro-curtain { grid-template-columns: 1fr; }
-      .intro-right { display: none; }
-      .intro-left { border-right: none; padding: 68px 22px 26px; }
-      .intro-title { font-size: clamp(46px, 14vw, 72px); margin: 14px 0; }
-      .intro-lead { font-size: 15px; }
-      .intro-ticker { max-width: 100%; }
-      .intro-fan-mobile {
-        display: flex; align-items: flex-end; justify-content: flex-start;
-        margin: 18px 0 6px;
+      .intro-curtain {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto minmax(260px, 1fr);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        background: var(--bg);
       }
-      .intro-fan-mobile .intro-cf { width: 64px; margin-right: -18px; }
-      .intro-fan-mobile .intro-cf-cap { margin-left: 30px; }
-      .intro-stats { gap: 20px; }
+      .intro-theme-btn { top: 14px; right: 14px; padding: 6px 11px; font-size: 9.5px; }
+      .intro-left {
+        border-right: none;
+        padding: 56px 20px 18px;
+        justify-content: flex-start;
+        gap: 16px;
+      }
+      .intro-logo { gap: 9px; }
+      .intro-logo svg { width: 22px; height: 22px; }
+      .intro-eye { font-size: 9px; letter-spacing: 0.14em; }
+      .intro-live-pill { margin-top: 10px; font-size: 9px; }
+      .intro-title { font-size: clamp(44px, 13.5vw, 64px); margin: 10px 0 10px; }
+      .intro-lead { font-size: 14px; line-height: 1.46; }
+      .intro-actions { margin-top: 16px; gap: 8px; }
+      .intro-enter-btn, .intro-ghost-btn { padding: 11px 16px; font-size: 10.5px; }
+      .intro-country-strip { margin-top: 14px; gap: 5px; }
+      .intro-c-chip { padding: 4px 9px; font-size: 9px; }
+      .intro-ticker { margin-top: 14px; padding: 8px 0; max-width: 100%; }
+      .intro-stats { margin-top: 4px; padding-top: 14px; gap: 22px; }
       .intro-stats strong { font-size: 20px; }
+      .intro-fan-mobile { display: none !important; }
+      /* Keep the REAL Owl of Minerva + fanned covers visible on mobile just like PC */
+      .intro-right {
+        display: block;
+        position: relative;
+        min-height: 260px;
+        border-top: 1px solid var(--rule);
+      }
+      .intro-owl {
+        width: 100%; height: 100%;
+        object-fit: cover; object-position: 86% 18%;
+      }
+      .intro-fan { left: 16px; bottom: 16px; }
+      .intro-cf { width: 58px; margin-right: -16px; }
+      .intro-cf-cap { margin-left: 26px; padding: 6px 10px; font-size: 9px; }
     }
 
     /* === A1 · FULL-SCREEN SPLIT ABOUT / METHODOLOGY VIEW === */
@@ -3997,7 +4025,7 @@
       const fanDesktop = introCurtain.querySelector(".intro-fan");
       const fanMob = introCurtain.querySelector(".intro-fan-mobile");
       if (fanDesktop) fanDesktop.style.display = c.live ? "flex" : "none";
-      if (fanMob) fanMob.style.display = c.live && window.innerWidth <= 920 ? "flex" : "none";
+      if (fanMob) fanMob.style.display = "none";
 
       const strip = document.getElementById("introCountries");
       if (strip) {
