@@ -396,12 +396,12 @@ class TestCostaRicaSnapshotIntegrity(unittest.TestCase):
         for key in ("ssl", "oai", "doi", "orcid", "license", "preservation"):
             self.assertEqual(s[f"{key}_ok"], sum(1 for j in journals if j["checks"][key] == "ok"))
 
-        # Verify every declared cover_url has a real local WebP asset
+        # Verify every CR journal has a real HTTPS cover_url and local WebP asset (62/62)
         for j in journals:
-            if j.get("cover_url"):
-                self.assertTrue(j["cover_url"].startswith("https://"), f"Non-HTTPS cover_url: {j['slug']}")
-                cov = root / "assets" / "covers" / f"{j['slug']}.webp"
-                self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing CR WebP cover: {j['slug']}")
+            self.assertTrue(j.get("cover_url"), f"Missing cover_url on CR journal: {j['slug']}")
+            self.assertTrue(j["cover_url"].startswith("https://"), f"Non-HTTPS cover_url: {j['slug']}")
+            cov = root / "assets" / "covers" / f"{j['slug']}.webp"
+            self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing CR WebP cover: {j['slug']}")
 
     def test_cr_articles_alignment(self) -> None:
         import json

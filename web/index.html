@@ -501,7 +501,9 @@
       height: 68vh;
       min-height: 450px;
       border-radius: 22px 22px 0 0;
-      overflow: hidden;
+      overflow: clip;
+      contain: layout paint;
+      backface-visibility: hidden;
       margin-bottom: 24px;
       color: #f6f4ee;
       background: #101218;
@@ -2001,6 +2003,7 @@
   </div>
 
   <section class="stack-section" id="revistas"></section>
+  <div class="pager" id="stackPager" style="max-width:1400px;margin:-44px auto 48px;padding:0 20px;justify-content:center;"></div>
 
   <div class="bottom-library-wrap">
     <div class="paper-grain" aria-hidden="true"></div>
@@ -2542,6 +2545,8 @@
       return "";
     };
     let activeFilter = "all";
+    let stackPage = 1;
+    const STACK_PAGE_SIZE = 12;
     let tablePage = 1;
     const TABLE_PAGE_SIZE = 8;
     let currentModalJournal = null;
@@ -2911,7 +2916,12 @@
       });
 
       const list = filteredJournals();
-      document.getElementById("revistas").innerHTML = list.map((j, idx) => {
+      const totalStackPages = Math.max(1, Math.ceil(list.length / STACK_PAGE_SIZE));
+      if (stackPage > totalStackPages) stackPage = totalStackPages;
+      const stackStart = (stackPage - 1) * STACK_PAGE_SIZE;
+      const stackRows = list.slice(stackStart, stackStart + STACK_PAGE_SIZE);
+
+      document.getElementById("revistas").innerHTML = stackRows.map((j, idx) => {
         const ev = j.evidence || {};
         const bgLayer = j.cover_url
           ? `<img class="ambient-bg" src="${esc(localCovFor(j))}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" /><div class="ambient-overlay"></div>`
@@ -2952,6 +2962,36 @@
           </div>
         </article>`;
       }).join("");
+
+      const stackPagerEl = document.getElementById("stackPager");
+      if (stackPagerEl) {
+        if (totalStackPages > 1) {
+          const sFrom = list.length ? stackStart + 1 : 0;
+          const sTo = Math.min(stackStart + STACK_PAGE_SIZE, list.length);
+          const sBtns = [];
+          sBtns.push(`<button class="pg-btn" data-sp="${stackPage - 1}" ${stackPage <= 1 ? "disabled" : ""} type="button">← ${LANG === "en" ? "Prev" : "Ant"}</button>`);
+          for (let p = 1; p <= totalStackPages; p++) {
+            sBtns.push(`<button class="pg-btn${p === stackPage ? " active" : ""}" data-sp="${p}" type="button">${p}</button>`);
+          }
+          sBtns.push(`<button class="pg-btn" data-sp="${stackPage + 1}" ${stackPage >= totalStackPages ? "disabled" : ""} type="button">${LANG === "en" ? "Next" : "Sig"} →</button>`);
+          stackPagerEl.innerHTML = `<div class="pg-info">${LANG === "en" ? `Showing ${sFrom}–${sTo} of ${list.length} cards` : `Mostrando ${sFrom}–${sTo} de ${list.length} tarjetas`}</div><div class="pg-btns">${sBtns.join("")}</div>`;
+          stackPagerEl.querySelectorAll("[data-sp]").forEach((b) => {
+            b.addEventListener("click", () => {
+              const target = Number(b.dataset.sp);
+              if (target >= 1 && target <= totalStackPages && target !== stackPage) {
+                stackPage = target;
+                render();
+                const revEl = document.getElementById("revistas");
+                if (revEl) revEl.scrollIntoView({ behavior: "smooth", block: "start" });
+              }
+            });
+          });
+          stackPagerEl.style.display = "flex";
+        } else {
+          stackPagerEl.innerHTML = "";
+          stackPagerEl.style.display = "none";
+        }
+      }
 
       const shortSt = (v) => v === "ok" ? tr().short_ok : v === "warn" ? tr().short_warn : tr().short_bad;
       const barCol = (s) => s >= 85 ? "var(--ok)" : s >= 65 ? "var(--warn)" : "var(--bad)";
@@ -4105,6 +4145,7 @@
         document.querySelectorAll(".chip").forEach((x) => x.classList.remove("active"));
         c.classList.add("active");
         activeFilter = c.dataset.f;
+        stackPage = 1;
         tablePage = 1;
         render();
       });
@@ -4202,10 +4243,47 @@
         }
         tickerTrack.innerHTML = items.join("") + items.join("");
       }
+      const FAN_BY_COUNTRY = {
+        HN: {
+          title: "Top 100 / 100",
+          cap: "CEIBA · PDAC · RU",
+          covers: [
+            { src: "../assets/covers/CEIBA.webp", alt: "CEIBA" },
+            { src: "../assets/covers/PDAC.webp", alt: "PDAC" },
+            { src: "../assets/covers/RU.webp", alt: "RU" }
+          ]
+        },
+        CR: {
+          title: "Top 100 / 100",
+          cap: "DIÁLOGOS · INGENIERÍA · MATERIALES",
+          covers: [
+            { src: "../assets/covers/ucr-rdialogos.webp", alt: "Diálogos" },
+            { src: "../assets/covers/ucr-ringenieria.webp", alt: "Ingeniería" },
+            { src: "../assets/covers/ucr-rmateriales.webp", alt: "Métodos y Materiales" }
+          ]
+        }
+      };
+      const fanCfg = c.live ? FAN_BY_COUNTRY[c.code] : null;
       const fanDesktop = introCurtain.querySelector(".intro-fan");
       const fanMob = introCurtain.querySelector(".intro-fan-mobile");
-      if (fanDesktop) fanDesktop.style.display = (c.live && c.code === "HN") ? "flex" : "none";
-      if (fanMob) fanMob.style.display = "none";
+      if (fanDesktop) {
+        if (fanCfg) {
+          fanDesktop.innerHTML = fanCfg.covers.map((cv) =>
+            `<img class="intro-cf" src="${cv.src}" alt="${cv.alt}" />`
+          ).join("") + `<div class="intro-cf-cap"><strong>${fanCfg.title}</strong><span>${fanCfg.cap}</span></div>`;
+          fanDesktop.style.display = "flex";
+        } else {
+          fanDesktop.style.display = "none";
+        }
+      }
+      if (fanMob) {
+        if (fanCfg) {
+          fanMob.innerHTML = fanCfg.covers.map((cv) =>
+            `<img class="intro-cf" src="${cv.src}" alt="" />`
+          ).join("") + `<div class="intro-cf-cap"><strong>${fanCfg.title}</strong><span>${fanCfg.cap}</span></div>`;
+        }
+        fanMob.style.display = "none";
+      }
 
       const strip = document.getElementById("introCountries");
       if (strip) {

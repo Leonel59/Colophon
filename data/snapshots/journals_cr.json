@@ -79,7 +79,8 @@
           "PKP PN"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/1/journalThumbnail_es.png"
     },
     {
       "slug": "ucr-raie",
@@ -371,7 +372,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/22/journalThumbnail_es.png"
     },
     {
       "slug": "ucr-ringenieria",
@@ -486,7 +488,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/49/cover_issue_137_es.jpg"
     },
     {
       "slug": "ucr-rpem",
@@ -660,7 +663,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/32/cover_issue_313_es.png"
     },
     {
       "slug": "ucr-rfilosofia",
@@ -776,7 +780,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/17/cover_issue_52_es.jpg"
     },
     {
       "slug": "ucr-rgeologica",
@@ -952,7 +957,8 @@
           "PKP PN"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/51/journalThumbnail_es.jpg"
     },
     {
       "slug": "ucr-rnutrianimal",
@@ -1243,7 +1249,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/38/journalThumbnail_es.png"
     },
     {
       "slug": "ucr-rjuridicas",
@@ -1415,7 +1422,8 @@
         "license_label": "CC-BY-NC-ND 4.0",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/8/cover_issue_36_es.png"
     },
     {
       "slug": "ucr-rcifem",
@@ -1526,7 +1534,8 @@
         "license_label": "CC-BY-NC-ND 4.0",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/27/cover_issue_647_es.png"
     },
     {
       "slug": "ucr-restudios",
@@ -1581,7 +1590,8 @@
         "license_label": "Creative Commons (vía OAI-PMH)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/28/cover_issue_213_es.png"
     },
     {
       "slug": "ucr-ralp",
@@ -1693,7 +1703,8 @@
         "license_label": "Creative Commons (vía OAI-PMH)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/24/cover_issue_646_es.jpg"
     },
     {
       "slug": "ucr-rintersedes",
@@ -1810,7 +1821,8 @@
           "PKP PN"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/42/cover_issue_596_es.jpg"
     },
     {
       "slug": "ucr-rrevistarquis",
@@ -1979,7 +1991,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/23/cover_issue_16_es.jpg"
     },
     {
       "slug": "ucr-rgestedu",
@@ -2202,7 +2215,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/19/journalThumbnail_es.png"
     },
     {
       "slug": "ucr-reducacion",
@@ -2257,7 +2271,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/14/cover_issue_749_es.png"
     },
     {
       "slug": "ucr-rriea",
@@ -2371,7 +2386,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/6/cover_issue_283_es.jpg"
     },
     {
       "slug": "ucr-rantropologia",
@@ -2599,7 +2615,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/31/cover_issue_471_es.jpg"
     },
     {
       "slug": "tec-investiga_tec",
@@ -2711,7 +2728,8 @@
         "license_label": "CC-BY-NC-ND 4.0",
         "preservation_signals": []
       },
-      "host_type": "tec"
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/3/cover_issue_780_es_ES.png"
     },
     {
       "slug": "tec-idi",
@@ -2993,7 +3011,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/9/cover_issue_660_es.png"
     },
     {
       "slug": "tec-eagronegocios",
@@ -3105,7 +3124,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "tec"
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/18/journalThumbnail_es_ES.jpg"
     },
     {
       "slug": "tec-memorias",
@@ -3216,7 +3236,8 @@
         "license_label": null,
         "preservation_signals": []
       },
-      "host_type": "tec"
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/16/cover_issue_805_en.png"
     },
     {
       "slug": "ucr-ranuario",
@@ -3271,7 +3292,8 @@
         "license_label": "Creative Commons (genérico)",
         "preservation_signals": []
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/10/journalThumbnail_es.jpg"
     },
     {
       "slug": "ucr-riusdoctrina",
@@ -3328,7 +3350,8 @@
           "LOCKSS"
         ]
       },
-      "host_type": "ucr"
+      "host_type": "ucr",
+      "cover_url": "https://revistas.ucr.ac.cr/public/journals/21/journalThumbnail_es.jpg"
     },
     {
       "slug": "tec-delzacate",
@@ -3437,7 +3460,8 @@
         "license_label": "CC-BY-NC-ND 4.0",
         "preservation_signals": []
       },
-      "host_type": "tec"
+      "host_type": "tec",
+      "cover_url": "https://revistas.tec.ac.cr/public/journals/25/cover_issue_646_es_ES.jpg"
     },
     {
       "slug": "tec-comunicacion",
