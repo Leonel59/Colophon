@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "country_code": "NI",
+  "badge_svg": "badges/ni-uraccan-cei-interculturalidad.svg",
+  "journal": {
+    "slug": "ni-uraccan-cei-interculturalidad",
+    "name": "Ciencia e Interculturalidad",
+    "repository_name_oai": "Ciencia e Interculturalidad",
+    "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+    "country_code": "NI",
+    "issn": "1997-9231",
+    "url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad",
+    "oai_url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "warn",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 52,
+        "expires_at": "2027-02-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2018-10-02T17:07:01Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/rci.v26i01.9884",
+        "10.5377/rci.v28i01.11469",
+        "10.5377/rci.v31i02.15172",
+        "10.5377/rci.v32i01.16231",
+        "10.5377/rci.v32i01.16232"
+      ],
+      "orcids_detected_oai": 2,
+      "orcids_detected_oai_alt": 2,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "uraccan",
+    "cover_url": "https://revistas.uraccan.edu.ni/public/journals/1/cover_issue_102_es_ES.png"
+  }
+}

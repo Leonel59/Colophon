@@ -486,9 +486,9 @@ class TestStaticApiIntegrity(unittest.TestCase):
         root = Path(__file__).resolve().parent.parent
         api_root = root / "api" / "v1"
         idx = json.loads((api_root / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(idx["countries_count"], 4)
-        self.assertEqual(idx["journals_total"], 130)
-        self.assertGreaterEqual(idx["issn_endpoints_count"], 120)
+        self.assertEqual(idx["countries_count"], 5)
+        self.assertEqual(idx["journals_total"], 149)
+        self.assertGreaterEqual(idx["issn_endpoints_count"], 140)
         self.assertEqual(idx["hash_algorithm"], "sha256")
 
         checksums = idx["checksums_sha256"]
@@ -496,10 +496,12 @@ class TestStaticApiIntegrity(unittest.TestCase):
         self.assertIn("country/cr.json", checksums)
         self.assertIn("country/gt.json", checksums)
         self.assertIn("country/sv.json", checksums)
+        self.assertIn("country/ni.json", checksums)
         self.assertIn("badges/country-hn.svg", checksums)
         self.assertIn("badges/country-cr.svg", checksums)
         self.assertIn("badges/country-gt.svg", checksums)
         self.assertIn("badges/country-sv.svg", checksums)
+        self.assertIn("badges/country-ni.svg", checksums)
 
         for rel, expected_sha in checksums.items():
             fpath = api_root / rel
@@ -588,6 +590,44 @@ class TestElSalvadorSnapshotIntegrity(unittest.TestCase):
         counted = sum(len(b.get("articles", [])) for b in arts["by_slug"].values())
         self.assertEqual(arts["articles_saved"], counted)
         self.assertEqual(counted, 297)
+
+
+class TestNicaraguaSnapshotIntegrity(unittest.TestCase):
+    """Integrity, rubric math, HTTPS, 19/19 WebP covers, and article checks for Nicaragua."""
+
+    def test_ni_snapshot_covers_and_articles(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        cfg = json.loads((root / "config" / "journals_ni.json").read_text(encoding="utf-8"))
+        snap = json.loads((root / "data" / "snapshots" / "journals_ni.json").read_text(encoding="utf-8"))
+        arts = json.loads((root / "data" / "snapshots" / "articles_ni.json").read_text(encoding="utf-8"))
+        journals = snap["journals"]
+
+        cfg_slugs = {j["slug"] for j in cfg["journals"]}
+        snap_slugs = [j["slug"] for j in journals]
+        self.assertEqual(len(snap_slugs), len(set(snap_slugs)))
+        self.assertEqual(set(snap_slugs), cfg_slugs)
+        self.assertEqual(len(journals), 19)
+
+        scores = []
+        for j in journals:
+            self.assertEqual(j.get("country_code"), "NI")
+            self.assertTrue(j["url"].startswith("https://"))
+            self.assertTrue(j["oai_url"].startswith("https://"))
+            self.assertTrue(j.get("cover_url", "").startswith("https://"), f"Missing cover_url: {j['slug']}")
+            cov = root / "assets" / "covers" / f"{j['slug']}.webp"
+            self.assertTrue(cov.exists() and cov.stat().st_size > 1024, f"Missing NI WebP: {j['slug']}")
+            exp_score = scoring.compute_score(j["checks"])
+            self.assertEqual(j["score"], exp_score)
+            self.assertEqual(j["grade"], scoring.grade_from_score(exp_score))
+            scores.append(j["score"])
+
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        self.assertEqual(set(arts["by_slug"].keys()), cfg_slugs)
+        counted = sum(len(b.get("articles", [])) for b in arts["by_slug"].values())
+        self.assertEqual(arts["articles_saved"], counted)
+        self.assertEqual(counted, 175)
 
 
 if __name__ == "__main__":

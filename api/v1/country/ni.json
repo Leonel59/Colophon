@@ -1,0 +1,1108 @@
+{
+  "schema_version": "1.0.0",
+  "country_code": "NI",
+  "country_name": "Nicaragua",
+  "region": "Nicaragua (CAMJOL + UNAN + URACCAN + BICU)",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "metrics": {
+    "journals_audited": 19,
+    "average_score": 78.7,
+    "axes": {
+      "ssl": {
+        "ok": 19,
+        "total": 19,
+        "pct": 100.0
+      },
+      "oai": {
+        "ok": 19,
+        "total": 19,
+        "pct": 100.0
+      },
+      "doi": {
+        "ok": 17,
+        "total": 19,
+        "pct": 89.5
+      },
+      "orcid": {
+        "ok": 10,
+        "total": 19,
+        "pct": 52.6
+      },
+      "license": {
+        "ok": 13,
+        "total": 19,
+        "pct": 68.4
+      },
+      "preservation": {
+        "ok": 1,
+        "total": 19,
+        "pct": 5.3
+      }
+    }
+  },
+  "journals": [
+    {
+      "slug": "ni-camjol-aes",
+      "name": "Apuntes de economía y sociedad",
+      "repository_name_oai": "Apuntes de economía y sociedad",
+      "institution": "UNAN-León",
+      "country_code": "NI",
+      "issn": "2709-7005",
+      "url": "https://camjol.info/index.php/AES",
+      "oai_url": "https://camjol.info/index.php/AES/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-03-01T17:00:05Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 38,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/aes.v2i2.13088",
+          "10.5377/aes.v3i1.14605",
+          "10.5377/aes.v3i2.15485",
+          "10.5377/aes.v3i2.15487",
+          "10.5377/aes.v3i2.15488"
+        ],
+        "orcids_detected_oai": 27,
+        "orcids_detected_oai_alt": 27,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/84/cover_issue_1942_es_ES.jpg"
+    },
+    {
+      "slug": "ni-unan-raices",
+      "name": "Raíces: Revista de Ciencias Sociales y Políticas",
+      "repository_name_oai": "Raíces: Revista de Ciencias Sociales y Políticas",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": "1979-2017",
+      "url": "https://revistas.unan.edu.ni/index.php/raices",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/raices/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-23T21:19:28Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/raices.v5i15.13497",
+          "10.5377/raices.v5i15.13496",
+          "10.5377/raices.v5i15.13495",
+          "10.5377/raices.v5i15.13494",
+          "10.5377/raices.v5i15.13464"
+        ],
+        "orcids_detected_oai": 33,
+        "orcids_detected_oai_alt": 33,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/4/cover-issue-2405-es.png"
+    },
+    {
+      "slug": "ni-unan-reice",
+      "name": "REICE: Revista Electrónica de Investigación en Ciencias Económicas",
+      "repository_name_oai": "REICE: Revista Electrónica de Investigación en Ciencias Económicas",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": "2006-2023",
+      "url": "https://revistas.unan.edu.ni/index.php/reice",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/reice/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-30T22:16:08Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/reice.v12i23.18802",
+          "10.5377/reice.v12i23.18354",
+          "10.5377/reice.v12i23.18353",
+          "10.5377/reice.v12i23.18294",
+          "10.5377/reice.v12i23.18293"
+        ],
+        "orcids_detected_oai": 13,
+        "orcids_detected_oai_alt": 13,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/7/cover-issue-2358-es.png"
+    },
+    {
+      "slug": "ni-uraccan-recsp",
+      "name": "Revista Electrónica de Conocimientos, Saberes y Prácticas",
+      "repository_name_oai": "Revista Electrónica de Conocimientos, Saberes y Prácticas",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "issn": "2008-2026",
+      "url": "https://revistas.uraccan.edu.ni/index.php/recsp",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/recsp/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 52,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-06-18T03:55:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.30698/recsp.v1i1.1",
+          "10.30698/recsp.v1i1.7",
+          "10.30698/recsp.v1i1.2",
+          "10.30698/recsp.v1i1.3",
+          "10.30698/recsp.v1i1.4"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "uraccan",
+      "cover_url": "https://revistas.uraccan.edu.ni/public/journals/4/cover_issue_109_es_ES.png"
+    },
+    {
+      "slug": "ni-unan-rll",
+      "name": "Revista Lengua y Literatura",
+      "repository_name_oai": "Revista Lengua y Literatura",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": null,
+      "url": "https://revistas.unan.edu.ni/index.php/rll",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/rll/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-23T20:42:22Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rll.v12iespecial2.22641",
+          "10.5377/rll.v12iespecial2.22584",
+          "10.5377/rll.v12iespecial2.22506",
+          "10.5377/rll.v12iespecial2.22505",
+          "10.5377/rll.v12iespecial2.22503"
+        ],
+        "orcids_detected_oai": 48,
+        "orcids_detected_oai_alt": 48,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/5/cover-issue-2421-es.png"
+    },
+    {
+      "slug": "ni-camjol-multi",
+      "name": "Revista Multi-Ensayos",
+      "repository_name_oai": "Revista Multi-Ensayos",
+      "institution": "UNAN-Managua",
+      "country_code": "NI",
+      "issn": "2412-3285",
+      "url": "https://camjol.info/index.php/multiensayos",
+      "oai_url": "https://camjol.info/index.php/multiensayos/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-12-15T17:33:19Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/multiensayos.v9i17.15736",
+          "10.5377/multiensayos.v9i17.15737",
+          "10.5377/multiensayos.v9i17.15738",
+          "10.5377/multiensayos.v9i17.15739",
+          "10.5377/multiensayos.v9i17.15740"
+        ],
+        "orcids_detected_oai": 7,
+        "orcids_detected_oai_alt": 7,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/74/cover_issue_2403_es.jpg"
+    },
+    {
+      "slug": "ni-bicu-wani",
+      "name": "Wani",
+      "repository_name_oai": "Wani",
+      "institution": "Bluefields Indian & Caribbean University (BICU)",
+      "country_code": "NI",
+      "issn": "0000-0001",
+      "url": "https://revistas.bicu.edu.ni/index.php/wani",
+      "oai_url": "https://revistas.bicu.edu.ni/index.php/wani/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-10-10T14:23:32Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/wani.v1i82.20728",
+          "10.5377/wani.v1i82.20717",
+          "10.5377/wani.v1i82.20714",
+          "10.5377/wani.v1i82.20620",
+          "10.5377/wani.v41i82.20260"
+        ],
+        "orcids_detected_oai": 49,
+        "orcids_detected_oai_alt": 49,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 26,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "bicu",
+      "cover_url": "https://revistas.bicu.edu.ni/public/journals/1/cover_issue_124_es.jpg"
+    },
+    {
+      "slug": "ni-camjol-nexo",
+      "name": "Nexo Revista Científica",
+      "repository_name_oai": "Nexo Revista Científica",
+      "institution": "Universidad Nacional de Ingeniería (UNI)",
+      "country_code": "NI",
+      "issn": "1818-6742",
+      "url": "https://camjol.info/index.php/NEXO",
+      "oai_url": "https://camjol.info/index.php/NEXO/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-02-04T15:29:38Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/nexo.v32i02.9261",
+          "10.5377/nexo.v32i02.9262",
+          "10.5377/nexo.v32i02.9263",
+          "10.5377/nexo.v32i02.9264",
+          "10.5377/nexo.v32i02.9265"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/2/cover_issue_2368_en.jpg"
+    },
+    {
+      "slug": "ni-uraccan-cei-interculturalidad",
+      "name": "Ciencia e Interculturalidad",
+      "repository_name_oai": "Ciencia e Interculturalidad",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "issn": "1997-9231",
+      "url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 52,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-10-02T17:07:01Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rci.v26i01.9884",
+          "10.5377/rci.v28i01.11469",
+          "10.5377/rci.v31i02.15172",
+          "10.5377/rci.v32i01.16231",
+          "10.5377/rci.v32i01.16232"
+        ],
+        "orcids_detected_oai": 2,
+        "orcids_detected_oai_alt": 2,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "uraccan",
+      "cover_url": "https://revistas.uraccan.edu.ni/public/journals/1/cover_issue_102_es_ES.png"
+    },
+    {
+      "slug": "ni-camjol-arq",
+      "name": "Revista Arquitectura +",
+      "repository_name_oai": "Revista Arquitectura +",
+      "institution": "Universidad Nacional de Ingeniería (UNI)",
+      "country_code": "NI",
+      "issn": "2518-2943",
+      "url": "https://camjol.info/index.php/arquitectura",
+      "oai_url": "https://camjol.info/index.php/arquitectura/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-12-15T16:45:46Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/arquitectura.v4i7.8764",
+          "10.5377/arquitectura.v4i7.8765",
+          "10.5377/arquitectura.v4i7.8766",
+          "10.5377/arquitectura.v4i7.8767",
+          "10.5377/arquitectura.v4i8.8857"
+        ],
+        "orcids_detected_oai": 6,
+        "orcids_detected_oai_alt": 6,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/73/cover_issue_2465_es.png"
+    },
+    {
+      "slug": "ni-unan-rcsem",
+      "name": "Revista Ciencias de la Salud y Educación Médica",
+      "repository_name_oai": "Revista Ciencias de la Salud y Educación Médica",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": "2017-2018",
+      "url": "https://revistas.unan.edu.ni/index.php/rcsem",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/rcsem/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-23T21:43:50Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 42,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/egxn8s28",
+          "10.5377/rcsem.vi1",
+          "10.5377/hxzr9h41",
+          "10.5377/rcsem.v1i1.22689",
+          "10.5377/rcsem.v1i1.22688"
+        ],
+        "orcids_detected_oai": 37,
+        "orcids_detected_oai_alt": 37,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/6/cover-issue-2079-es-es.png"
+    },
+    {
+      "slug": "ni-unan-recoso",
+      "name": "Revista Compromiso Social",
+      "repository_name_oai": "Revista Compromiso Social",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": null,
+      "url": "https://revistas.unan.edu.ni/index.php/recoso",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/recoso/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-24T21:55:31Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/recoso.v8i14.21874",
+          "10.5377/recoso.v8i14.21773",
+          "10.5377/recoso.v8i14.21770",
+          "10.5377/recoso.v8i14.21768",
+          "10.5377/recoso.v8i14.21767"
+        ],
+        "orcids_detected_oai": 47,
+        "orcids_detected_oai_alt": 47,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/3/cover_issue_537_es.png"
+    },
+    {
+      "slug": "ni-camjol-farem",
+      "name": "Revista Científica Estelí",
+      "repository_name_oai": "Revista Científica Estelí",
+      "institution": "UNAN-Managua (FAREM-Estelí)",
+      "country_code": "NI",
+      "issn": "2305-5790",
+      "url": "https://camjol.info/index.php/FAREM",
+      "oai_url": "https://camjol.info/index.php/FAREM/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2015-05-22T08:05:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/farem.v11i43.15138",
+          "10.5377/farem.v11i44.15680",
+          "10.5377/farem.v11i44.15682",
+          "10.5377/farem.v11i44.15684",
+          "10.5377/farem.v11i44.15685"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/39/cover_issue_2429_es.jpg"
+    },
+    {
+      "slug": "ni-camjol-torreon",
+      "name": "Revista Torreón Universitario",
+      "repository_name_oai": "Revista Torreón Universitario",
+      "institution": "UNAN-Managua",
+      "country_code": "NI",
+      "issn": "2313-7215",
+      "url": "https://camjol.info/index.php/torreon",
+      "oai_url": "https://camjol.info/index.php/torreon/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-10-05T17:16:03Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/rtu.v12i33.15881",
+          "10.5377/rtu.v12i33.15882",
+          "10.5377/rtu.v12i33.15883",
+          "10.5377/rtu.v12i33.15886",
+          "10.5377/rtu.v12i33.15889"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/62/cover_issue_2427_es.png"
+    },
+    {
+      "slug": "ni-uraccan-caribe",
+      "name": "Revista Universitaria del Caribe",
+      "repository_name_oai": "Revista Universitaria del Caribe",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "issn": "2010-2025",
+      "url": "https://revistas.uraccan.edu.ni/index.php/Caribe",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/Caribe/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 52,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-05-24T23:27:01Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/ruc.v21i2.7762",
+          "10.5377/ruc.v30i1.16878",
+          "10.5377/ruc.v30i1.16880",
+          "10.5377/ruc.v30i1.16879",
+          "10.5377/ruc.v30i1.16882"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "uraccan",
+      "cover_url": "https://revistas.uraccan.edu.ni/public/journals/2/cover_issue_108_es_ES.png"
+    },
+    {
+      "slug": "ni-camjol-calera",
+      "name": "La Calera",
+      "repository_name_oai": "La Calera",
+      "institution": "Universidad Nacional Agraria (UNA)",
+      "country_code": "NI",
+      "issn": "1998-7846",
+      "url": "https://camjol.info/index.php/CALERA",
+      "oai_url": "https://camjol.info/index.php/CALERA/oai",
+      "http_status": 200,
+      "score": 68,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 35,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2010-09-14T00:08:16Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/calera.v22i39.14549",
+          "10.5377/calera.v22i39.14807",
+          "10.5377/calera.v22i39.14920",
+          "10.5377/calera.v22i39.14923",
+          "10.5377/calera.v22i39.15055"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/1/homepageImage_es_ES.jpg"
+    },
+    {
+      "slug": "ni-unan-hcs",
+      "name": "Revista Humanismo y Cambio Social",
+      "repository_name_oai": "Revista Humanismo y Cambio Social",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "issn": "2006-2024",
+      "url": "https://revistas.unan.edu.ni/index.php/hcs",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/hcs/oai",
+      "http_status": 200,
+      "score": 60,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-01-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-09-25T17:48:17Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/hcs.v0i7.3516",
+          "10.5377/hcs.v0i7.3515",
+          "10.5377/hcs.v0i7.3514",
+          "10.5377/hcs.v0i7.3513",
+          "10.5377/hcs.v0i7.3512"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "unan",
+      "cover_url": "https://revistas.unan.edu.ni/public/journals/8/cover_issue_536_es.png"
+    },
+    {
+      "slug": "ni-uraccan-uraccanaldia",
+      "name": "URACCAN al día",
+      "repository_name_oai": "URACCAN al día",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "issn": "2006-2018",
+      "url": "https://revistas.uraccan.edu.ni/index.php/uraccanaldia",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/uraccanaldia/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 52,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-10-08T22:16:15Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "uraccan",
+      "cover_url": "https://revistas.uraccan.edu.ni/public/journals/3/cover_issue_80_es_ES.jpg"
+    },
+    {
+      "slug": "ni-bicu-huellas",
+      "name": "Huellas",
+      "repository_name_oai": "Huellas",
+      "institution": "Bluefields Indian & Caribbean University (BICU)",
+      "country_code": "NI",
+      "issn": "0000-0001",
+      "url": "https://revistas.bicu.edu.ni/index.php/huellas",
+      "oai_url": "https://revistas.bicu.edu.ni/index.php/huellas/oai",
+      "http_status": 200,
+      "score": 42,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 53,
+          "expires_at": "2027-02-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-10-10T14:23:32Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 1,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "bicu",
+      "cover_url": "https://revistas.bicu.edu.ni/public/journals/2/cover_issue_127_es.png"
+    }
+  ]
+}

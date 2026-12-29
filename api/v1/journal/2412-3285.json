@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "country_code": "NI",
+  "badge_svg": "badges/ni-camjol-multi.svg",
+  "journal": {
+    "slug": "ni-camjol-multi",
+    "name": "Revista Multi-Ensayos",
+    "repository_name_oai": "Revista Multi-Ensayos",
+    "institution": "UNAN-Managua",
+    "country_code": "NI",
+    "issn": "2412-3285",
+    "url": "https://camjol.info/index.php/multiensayos",
+    "oai_url": "https://camjol.info/index.php/multiensayos/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 35,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2020-12-15T17:33:19Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/multiensayos.v9i17.15736",
+        "10.5377/multiensayos.v9i17.15737",
+        "10.5377/multiensayos.v9i17.15738",
+        "10.5377/multiensayos.v9i17.15739",
+        "10.5377/multiensayos.v9i17.15740"
+      ],
+      "orcids_detected_oai": 7,
+      "orcids_detected_oai_alt": 7,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "camjol",
+    "cover_url": "https://camjol.info/public/journals/74/cover_issue_2403_es.jpg"
+  }
+}

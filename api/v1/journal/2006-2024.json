@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "country_code": "NI",
+  "badge_svg": "badges/ni-unan-hcs.svg",
+  "journal": {
+    "slug": "ni-unan-hcs",
+    "name": "Revista Humanismo y Cambio Social",
+    "repository_name_oai": "Revista Humanismo y Cambio Social",
+    "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+    "country_code": "NI",
+    "issn": "2006-2024",
+    "url": "https://revistas.unan.edu.ni/index.php/hcs",
+    "oai_url": "https://revistas.unan.edu.ni/index.php/hcs/oai",
+    "http_status": 200,
+    "score": 60,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "bad",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 32,
+        "expires_at": "2027-01-30"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-09-25T17:48:17Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/hcs.v0i7.3516",
+        "10.5377/hcs.v0i7.3515",
+        "10.5377/hcs.v0i7.3514",
+        "10.5377/hcs.v0i7.3513",
+        "10.5377/hcs.v0i7.3512"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": null,
+      "preservation_signals": []
+    },
+    "host_type": "unan",
+    "cover_url": "https://revistas.unan.edu.ni/public/journals/8/cover_issue_536_es.png"
+  }
+}

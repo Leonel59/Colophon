@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "built_at": "2026-12-29T23:17:59Z",
+  "built_at": "2026-12-29T23:42:35Z",
   "base_url": "https://colofon.me/api/v1/",
   "hash_algorithm": "sha256",
-  "countries_count": 4,
-  "journals_total": 130,
-  "issn_endpoints_count": 124,
+  "countries_count": 5,
+  "journals_total": 149,
+  "issn_endpoints_count": 141,
   "countries": [
     {
       "code": "HN",
@@ -176,6 +176,49 @@
           "ok": 1,
           "total": 32,
           "pct": 3.1
+        }
+      }
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "endpoint": "country/ni.json",
+      "badge": "badges/country-ni.svg",
+      "generated_at": "2026-12-29T23:37:12Z",
+      "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+      "sha256": "a31d43aff8fb944bcfc3693843d38b354245b750a02705787f09e7cf0c202ad7",
+      "journals_audited": 19,
+      "average_score": 78.7,
+      "axes": {
+        "ssl": {
+          "ok": 19,
+          "total": 19,
+          "pct": 100.0
+        },
+        "oai": {
+          "ok": 19,
+          "total": 19,
+          "pct": 100.0
+        },
+        "doi": {
+          "ok": 17,
+          "total": 19,
+          "pct": 89.5
+        },
+        "orcid": {
+          "ok": 10,
+          "total": 19,
+          "pct": 52.6
+        },
+        "license": {
+          "ok": 13,
+          "total": 19,
+          "pct": 68.4
+        },
+        "preservation": {
+          "ok": 1,
+          "total": 19,
+          "pct": 5.3
         }
       }
     }
@@ -440,6 +483,43 @@
     "badges/ues-coyunec.svg": "cc3cd28c229289e455d04853903a228a3e1ebcba0798d2333cca3507911f9088",
     "journal/2007-2013.json": "ddc0097eed66342126ceb4eab892f6dc7ba6075726f66ca8e400f9a306050076",
     "badges/ues-comunicaciones.svg": "f1b66b0b1f18e83b4aef5c84e75d39ba51077b3fed6e0a3ea35c5358968b6143",
-    "badges/ues-rso.svg": "855c986bcb6a17cb500fba270a54176426aca542946c655dd8fd46ebebd0c1c6"
+    "badges/ues-rso.svg": "855c986bcb6a17cb500fba270a54176426aca542946c655dd8fd46ebebd0c1c6",
+    "country/ni.json": "a31d43aff8fb944bcfc3693843d38b354245b750a02705787f09e7cf0c202ad7",
+    "badges/country-ni.svg": "b3ded5714c48a56426ae95f1a24115e01457ff3298dcf633900ae262a8dce972",
+    "badges/ni-camjol-aes.svg": "5fa720cf2d116433278709237696fc0f189a1a5848a0539d980a4ac83f8ca4df",
+    "journal/2709-7005.json": "474472cb759c0814200df8995d4df2aebc6ef5afba1bbbd4d110cae7b4beb60e",
+    "badges/ni-unan-raices.svg": "d8773b6bb37561503de5b3b6ba97f74d44909db97bfba0385059e386ea39263d",
+    "journal/1979-2017.json": "316d724720b4cf64f6c86eda17f66c3fe3e382627ac878100ada8a8669186235",
+    "badges/ni-unan-reice.svg": "aa560de9ed984ce0e75de92fb7bf125ddbf47a5137f9537455be4d326ded1dd8",
+    "journal/2006-2023.json": "b3bdfeb9018f9a32348068e3e0075f4840797d2d9feb100f0e77b19d369a2723",
+    "badges/ni-uraccan-recsp.svg": "f1e41a74368d25c38c523a1653b1693825346f3ba74c0313a5c4a589491a3e71",
+    "journal/2008-2026.json": "85ea4b85a41d0e1ed0ae1cc010463fbcbeb5d5869c33e66829b4510035931f6d",
+    "badges/ni-unan-rll.svg": "18c622bca9a0b23f83459d8460fd86ba79f99a646a9c2018d650d5de53481979",
+    "badges/ni-camjol-multi.svg": "8aecedf6b61eaa6d6e42ec07a55d6e70f07485f131d6639cf198ccd82a4d7fa1",
+    "journal/2412-3285.json": "88e13ba0cbeb82e88f38ecd5205fce0b365074f4694938cd26f9c8af76878c5e",
+    "badges/ni-bicu-wani.svg": "579a5debb1375bdefc52e54ad9614f16a23579d87da5b7264f7b585151d0a311",
+    "journal/0000-0001.json": "826a220c85aefda8a645fec349b7af0a93be72c9812781327f749b65a4926969",
+    "badges/ni-camjol-nexo.svg": "9e47452d2ea6feed7dd0bfaeba6fbe7648c15e64d3c04bf00e192f17dabcff47",
+    "journal/1818-6742.json": "aca4c81f3facdde034ef72b987514283d1d9b3854e648521eaaa4c9ce8a8ce62",
+    "badges/ni-uraccan-cei-interculturalidad.svg": "b7fb242c6d2070b7bef46742fe5dbce7617b3e3bc8f80415e0c4f66fe0f11daf",
+    "journal/1997-9231.json": "92a3f5397cc833400841542865208a5cff4ddda0a6ac42a2be59a3b6fc153ddc",
+    "badges/ni-camjol-arq.svg": "5f01ee63db2ce69f9c9398bbfa81bb87ab898b9282aa1f75e1c4838ce1b44b6e",
+    "journal/2518-2943.json": "4c743c789ce4cdff853200faa1b1c097109f5b57eb6f00d860cc61244ac20d87",
+    "badges/ni-unan-rcsem.svg": "35bf2fdfb43dfb1507cda8a55d3bd09caa373a585c02b91878b6c10b385b1516",
+    "journal/2017-2018.json": "4d09a3db7ab35ce6c868949346941b80abcba6893ec72cfbd0446ee6367273e1",
+    "badges/ni-unan-recoso.svg": "66a12c271477069c0c3ef03e88586348db8e33bb4e914067711b6c9a8a3b1435",
+    "badges/ni-camjol-farem.svg": "aa48bdba2ed31968d99771d1b3513c41655574bf2a6babd3ce066888233a39e3",
+    "journal/2305-5790.json": "e738e711032b69bc1930107a798d88f26fb4a844021279e9d00089781a6e2d4a",
+    "badges/ni-camjol-torreon.svg": "69ec6fd9267aefb07b48ec290e0dea2bf220c40659f4dc97fa5d9dac067f989a",
+    "journal/2313-7215.json": "fb68de108456463dfc759206d8254a60d07db84c651611f36b45492d310d8c72",
+    "badges/ni-uraccan-caribe.svg": "24dc4ff0dc44e5f981683aa37c73413cae9f435c5b16858b256c79aac02ae2d7",
+    "journal/2010-2025.json": "7c5c866fc5381c7401a4a8c0e6089f46e13b65f86b9e7cbfc6132c6d05f55b9a",
+    "badges/ni-camjol-calera.svg": "edc988c36f78d6bd9de8c78e9100fcf71059af02c9648ddb25905e84d3ee7fbe",
+    "journal/1998-7846.json": "bc88ae8edb3e2c6572d622760eace09dac15f3932631a7ada8a040d95f01d4aa",
+    "badges/ni-unan-hcs.svg": "1b3bcf4b42e99997b518809bed5668a90ce81555438a77e71a3e4d839dbd6349",
+    "journal/2006-2024.json": "8105592710a8dfa3ddec928c5a8253ad1330d46a452f11bb3608f0b7b4b3bff9",
+    "badges/ni-uraccan-uraccanaldia.svg": "bbdb12232e1800f2f8647e43925f25437e572d2b279009501b64777f22dbc868",
+    "journal/2006-2018.json": "f408f82caf53b61748f66adf488b041bde16e82af6b7e28596804cfffc771d67",
+    "badges/ni-bicu-huellas.svg": "a93dcf351ae6de4b1619794c37312911f740f81ad797124dbb5704faad2b350a"
   }
 }

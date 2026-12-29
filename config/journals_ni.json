@@ -1,0 +1,235 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Nicaragua (CAMJOL + UNAN + URACCAN + BICU)",
+  "verified_via": "OAI-PMH ListSets + Identify + OpenAlex/DOAJ live scan (2026-12-29).",
+  "notes": {
+    "host_breakdown": {
+      "uraccan": 4,
+      "bicu": 2,
+      "unan": 6,
+      "camjol": 7
+    },
+    "excluded_portals": [
+      {
+        "portal": "revistas.unanleon.edu.ni",
+        "reason": "DNS resolution failed (getaddrinfo failed) during probe."
+      },
+      {
+        "portal": "revistas.uni.edu.ni",
+        "reason": "Read TimeoutError during probe."
+      },
+      {
+        "portal": "revistas.una.edu.ni",
+        "reason": "DNS resolution failed (getaddrinfo failed) during probe."
+      },
+      {
+        "portal": "lacalera.una.edu.ni",
+        "reason": "URLError during probe (audited via CAMJOL mirror instead)."
+      },
+      {
+        "portal": "ni-camjol-reice",
+        "reason": "Mirror duplicate of canonical ni-unan-reice (REICE)."
+      },
+      {
+        "portal": "ni-camjol-raices",
+        "reason": "Mirror duplicate of canonical ni-unan-raices (Raíces)."
+      },
+      {
+        "portal": "ni-camjol-hum",
+        "reason": "Mirror duplicate of canonical ni-unan-hcs (Humanismo y Cambio Social)."
+      },
+      {
+        "portal": "ni-camjol-recsp",
+        "reason": "Mirror duplicate of canonical ni-uraccan-recsp (RECSP)."
+      },
+      {
+        "portal": "ni-camjol-wani",
+        "reason": "Mirror duplicate of canonical ni-bicu-wani (Wani)."
+      },
+      {
+        "portal": "ni-camjol-ruc",
+        "reason": "Mirror duplicate of canonical ni-uraccan-caribe (Revista Universitaria del Caribe)."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "slug": "ni-uraccan-cei-interculturalidad",
+      "name": "Ciencia e Interculturalidad",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/CEI-Interculturalidad/oai",
+      "host_type": "uraccan"
+    },
+    {
+      "slug": "ni-uraccan-caribe",
+      "name": "Revista Universitaria del Caribe",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "url": "https://revistas.uraccan.edu.ni/index.php/Caribe",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/Caribe/oai",
+      "host_type": "uraccan"
+    },
+    {
+      "slug": "ni-uraccan-recsp",
+      "name": "Revista Electrónica de Conocimientos, Saberes y Prácticas",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "url": "https://revistas.uraccan.edu.ni/index.php/recsp",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/recsp/oai",
+      "host_type": "uraccan"
+    },
+    {
+      "slug": "ni-uraccan-uraccanaldia",
+      "name": "URACCAN al día",
+      "institution": "URACCAN — Universidad de las Regiones Autónomas de la Costa Caribe Nicaragüense",
+      "country_code": "NI",
+      "url": "https://revistas.uraccan.edu.ni/index.php/uraccanaldia",
+      "oai_url": "https://revistas.uraccan.edu.ni/index.php/uraccanaldia/oai",
+      "host_type": "uraccan"
+    },
+    {
+      "slug": "ni-bicu-wani",
+      "name": "Wani",
+      "institution": "Bluefields Indian & Caribbean University (BICU)",
+      "country_code": "NI",
+      "url": "https://revistas.bicu.edu.ni/index.php/wani",
+      "oai_url": "https://revistas.bicu.edu.ni/index.php/wani/oai",
+      "host_type": "bicu"
+    },
+    {
+      "slug": "ni-bicu-huellas",
+      "name": "Huellas",
+      "institution": "Bluefields Indian & Caribbean University (BICU)",
+      "country_code": "NI",
+      "url": "https://revistas.bicu.edu.ni/index.php/huellas",
+      "oai_url": "https://revistas.bicu.edu.ni/index.php/huellas/oai",
+      "host_type": "bicu"
+    },
+    {
+      "slug": "ni-unan-recoso",
+      "name": "Revista Compromiso Social",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/recoso",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/recoso/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-unan-raices",
+      "name": "Raíces: Revista de Ciencias Sociales y Políticas",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/raices",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/raices/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-unan-rll",
+      "name": "Revista Lengua y Literatura",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/rll",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/rll/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-unan-rcsem",
+      "name": "Revista Ciencias de la Salud y Educación Médica",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/rcsem",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/rcsem/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-unan-reice",
+      "name": "REICE: Revista Electrónica de Investigación en Ciencias Económicas",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/reice",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/reice/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-unan-hcs",
+      "name": "Revista Humanismo y Cambio Social",
+      "institution": "Universidad Nacional Autónoma de Nicaragua, Managua (UNAN-Managua)",
+      "country_code": "NI",
+      "url": "https://revistas.unan.edu.ni/index.php/hcs",
+      "oai_url": "https://revistas.unan.edu.ni/index.php/hcs/oai",
+      "host_type": "unan"
+    },
+    {
+      "slug": "ni-camjol-nexo",
+      "name": "Nexo Revista Científica",
+      "institution": "Universidad Nacional de Ingeniería (UNI)",
+      "country_code": "NI",
+      "issn": "1818-6742",
+      "url": "https://camjol.info/index.php/NEXO",
+      "oai_url": "https://camjol.info/index.php/NEXO/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-arq",
+      "name": "Revista Arquitectura +",
+      "institution": "Universidad Nacional de Ingeniería (UNI)",
+      "country_code": "NI",
+      "issn": "2518-2943",
+      "url": "https://camjol.info/index.php/arquitectura",
+      "oai_url": "https://camjol.info/index.php/arquitectura/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-calera",
+      "name": "La Calera",
+      "institution": "Universidad Nacional Agraria (UNA)",
+      "country_code": "NI",
+      "issn": "1998-7846",
+      "url": "https://camjol.info/index.php/CALERA",
+      "oai_url": "https://camjol.info/index.php/CALERA/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-torreon",
+      "name": "Revista Torreón Universitario",
+      "institution": "UNAN-Managua",
+      "country_code": "NI",
+      "issn": "2313-7215",
+      "url": "https://camjol.info/index.php/torreon",
+      "oai_url": "https://camjol.info/index.php/torreon/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-multi",
+      "name": "Revista Multi-Ensayos",
+      "institution": "UNAN-Managua",
+      "country_code": "NI",
+      "issn": "2412-3285",
+      "url": "https://camjol.info/index.php/multiensayos",
+      "oai_url": "https://camjol.info/index.php/multiensayos/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-farem",
+      "name": "Revista Científica Estelí",
+      "institution": "UNAN-Managua (FAREM-Estelí)",
+      "country_code": "NI",
+      "issn": "2305-5790",
+      "url": "https://camjol.info/index.php/FAREM",
+      "oai_url": "https://camjol.info/index.php/FAREM/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "ni-camjol-aes",
+      "name": "Apuntes de economía y sociedad",
+      "institution": "UNAN-León",
+      "country_code": "NI",
+      "issn": "2709-7005",
+      "url": "https://camjol.info/index.php/AES",
+      "oai_url": "https://camjol.info/index.php/AES/oai",
+      "host_type": "camjol"
+    }
+  ]
+}

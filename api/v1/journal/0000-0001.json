@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "country_code": "NI",
+  "badge_svg": "badges/ni-bicu-huellas.svg",
+  "journal": {
+    "slug": "ni-bicu-huellas",
+    "name": "Huellas",
+    "repository_name_oai": "Huellas",
+    "institution": "Bluefields Indian & Caribbean University (BICU)",
+    "country_code": "NI",
+    "issn": "0000-0001",
+    "url": "https://revistas.bicu.edu.ni/index.php/huellas",
+    "oai_url": "https://revistas.bicu.edu.ni/index.php/huellas/oai",
+    "http_status": 200,
+    "score": 42,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "warn",
+      "license": "bad",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 53,
+        "expires_at": "2027-02-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2025-10-10T14:23:32Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 1,
+      "license_label": null,
+      "preservation_signals": []
+    },
+    "host_type": "bicu",
+    "cover_url": "https://revistas.bicu.edu.ni/public/journals/2/cover_issue_127_es.png"
+  }
+}

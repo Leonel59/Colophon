@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:37:12Z",
+  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "country_code": "NI",
+  "badge_svg": "badges/ni-camjol-calera.svg",
+  "journal": {
+    "slug": "ni-camjol-calera",
+    "name": "La Calera",
+    "repository_name_oai": "La Calera",
+    "institution": "Universidad Nacional Agraria (UNA)",
+    "country_code": "NI",
+    "issn": "1998-7846",
+    "url": "https://camjol.info/index.php/CALERA",
+    "oai_url": "https://camjol.info/index.php/CALERA/oai",
+    "http_status": 200,
+    "score": 68,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 35,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2010-09-14T00:08:16Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/calera.v22i39.14549",
+        "10.5377/calera.v22i39.14807",
+        "10.5377/calera.v22i39.14920",
+        "10.5377/calera.v22i39.14923",
+        "10.5377/calera.v22i39.15055"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "camjol",
+    "cover_url": "https://camjol.info/public/journals/1/homepageImage_es_ES.jpg"
+  }
+}
