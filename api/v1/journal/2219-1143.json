@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/TATASCAN.svg",
+  "journal": {
+    "slug": "TATASCAN",
+    "name": "TATASCÁN",
+    "repository_name_oai": "TATASCÁN",
+    "institution": "UNACIFOR Honduras",
+    "country_code": "HN",
+    "issn": "2219-1143",
+    "url": "https://camjol.info/index.php/TATASCAN",
+    "oai_url": "https://camjol.info/index.php/TATASCAN/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2023-04-28T22:01:01Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 41,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/tatascan.v31i1.15934",
+        "10.5377/tatascan.v31i1.15935",
+        "10.5377/tatascan.v31i1.15936",
+        "10.5377/tatascan.v31i1.15937",
+        "10.5377/tatascan.v31i1.15938"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 5,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/89/homepageImage_es.png",
+    "host_type": "camjol"
+  }
+}

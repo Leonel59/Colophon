@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-ralp.svg",
+  "journal": {
+    "slug": "ucr-ralp",
+    "name": "Revista Científica Administrar lo Público",
+    "repository_name_oai": "Revista Científica Administrar lo Público",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "2215-6909",
+    "url": "https://revistas.ucr.ac.cr/index.php/ralp",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/ralp/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 19,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.15517/alp.2025.63017",
+        "10.15517/33wbkb69",
+        "10.15517/aw1h6743",
+        "10.15517/alp.2024.56797",
+        "10.15517/alp.2024.57736"
+      ],
+      "orcids_detected_oai": 24,
+      "orcids_detected_oai_alt": 24,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/34/cover_issue_353_es.png"
+  }
+}

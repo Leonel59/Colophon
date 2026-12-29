@@ -9,6 +9,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline import audit_aggregated as aa  # noqa: E402
 from pipeline import audit_ojs as ao  # noqa: E402
+from pipeline import build_api  # noqa: E402
 from pipeline import history  # noqa: E402
 from pipeline import scoring  # noqa: E402
 
@@ -473,6 +474,36 @@ class TestAggregatedAuditor(unittest.TestCase):
         self.assertTrue(parsed["indexed"])
         self.assertEqual(parsed["works_count"], 500)
         self.assertFalse(aa.parse_openalex_source({})["indexed"])
+
+
+class TestStaticApiIntegrity(unittest.TestCase):
+    """Verify static api/v1/ manifest, SHA-256 checksums, and SVG badges."""
+
+    def test_api_manifest_checksums_and_svg_badges(self) -> None:
+        import json
+        import xml.etree.ElementTree as ET
+
+        root = Path(__file__).resolve().parent.parent
+        api_root = root / "api" / "v1"
+        idx = json.loads((api_root / "index.json").read_text(encoding="utf-8"))
+        self.assertEqual(idx["countries_count"], 2)
+        self.assertEqual(idx["journals_total"], 91)
+        self.assertGreaterEqual(idx["issn_endpoints_count"], 80)
+        self.assertEqual(idx["hash_algorithm"], "sha256")
+
+        checksums = idx["checksums_sha256"]
+        self.assertIn("country/hn.json", checksums)
+        self.assertIn("country/cr.json", checksums)
+        self.assertIn("badges/country-hn.svg", checksums)
+        self.assertIn("badges/country-cr.svg", checksums)
+
+        for rel, expected_sha in checksums.items():
+            fpath = api_root / rel
+            self.assertTrue(fpath.exists(), f"Missing API file: {rel}")
+            actual_sha = build_api.sha256_bytes(fpath.read_bytes())
+            self.assertEqual(actual_sha, expected_sha, f"SHA-256 mismatch on {rel}")
+            if rel.endswith(".svg"):
+                ET.fromstring(fpath.read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

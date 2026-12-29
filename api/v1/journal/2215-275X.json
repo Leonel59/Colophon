@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rrevistarquis.svg",
+  "journal": {
+    "slug": "ucr-rrevistarquis",
+    "name": "Revistarquis",
+    "repository_name_oai": "Revistarquis",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "2215-275X",
+    "url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rrevistarquis/oai",
+    "http_status": 200,
+    "score": 88,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "warn",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-06-25T17:27:44Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 2,
+      "dois_sample": [
+        "10.15517/h33vdn55",
+        "10.15517/zwh8mc65",
+        "10.15517/a6qw9645",
+        "10.15517/bc6h8y55",
+        "10.15517/dbdrw021"
+      ],
+      "orcids_detected_oai": 47,
+      "orcids_detected_oai_alt": 47,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 4.0",
+      "preservation_signals": [
+        "LOCKSS"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/7/cover_issue_1112_es.jpg"
+  }
+}

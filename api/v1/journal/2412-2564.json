@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/fisica.svg",
+  "journal": {
+    "slug": "fisica",
+    "name": "Revista de la Escuela de Física",
+    "repository_name_oai": "Revista de la Escuela de Física",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "2412-2564",
+    "url": "https://camjol.info/index.php/fisica",
+    "oai_url": "https://camjol.info/index.php/fisica/oai",
+    "http_status": 200,
+    "score": 85,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2019-10-10T17:15:03Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 15,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/ref.v11i1.16743",
+        "10.5377/ref.v11i1.16744",
+        "10.5377/ref.v11i1.16821",
+        "10.5377/ref.v11i1.16822",
+        "10.5377/ref.v11i1.16823"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 0,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 0
+    },
+    "cover_url": "https://camjol.info/public/journals/65/homepageImage_es_ES.jpg",
+    "host_type": "camjol"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rantropologia.svg",
+  "journal": {
+    "slug": "ucr-rantropologia",
+    "name": "Cuadernos de Antropología",
+    "repository_name_oai": "Cuadernos de Antropología",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "2215-356X",
+    "url": "https://revistas.ucr.ac.cr/index.php/rantropologia",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rantropologia/oai",
+    "http_status": 200,
+    "score": 80,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "warn",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-01-28T21:48:56Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 3,
+      "dois_sample": [
+        "10.15517/96h98e52",
+        "10.15517/vg1bjz12",
+        "10.15517/6v0srf39",
+        "10.15517/qkz8pk43",
+        "10.15517/16ejvz98"
+      ],
+      "orcids_detected_oai": 27,
+      "orcids_detected_oai_alt": 27,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/11/submission_2764_2812_coverImage_es.png"
+  }
+}

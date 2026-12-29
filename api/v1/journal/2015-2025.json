@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/UNAHSOCIEDAD.svg",
+  "journal": {
+    "slug": "UNAHSOCIEDAD",
+    "name": "Revista UNAH Sociedad",
+    "repository_name_oai": "Revista UNAH Sociedad",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "2015-2025",
+    "url": "https://camjol.info/index.php/UNAHSOCIEDAD",
+    "oai_url": "https://camjol.info/index.php/UNAHSOCIEDAD/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2020-12-17T01:36:50Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 40,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/rus.v5iviii.17152",
+        "10.5377/rus.v5iviii.17159",
+        "10.5377/rus.v5iviii.17184",
+        "10.5377/rus.v5iviii.17185",
+        "10.5377/rus.v5iviii.17186"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 5,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/78/homepageImage_es_ES.png",
+    "host_type": "camjol"
+  }
+}

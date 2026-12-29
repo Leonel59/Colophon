@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/PEDIATRICA.svg",
+  "journal": {
+    "slug": "PEDIATRICA",
+    "name": "Acta Pediátrica Hondureña",
+    "repository_name_oai": "Acta Pediátrica Hondureña",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "2410-1400",
+    "url": "https://camjol.info/index.php/PEDIATRICA",
+    "oai_url": "https://camjol.info/index.php/PEDIATRICA/oai",
+    "http_status": 200,
+    "score": 52,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "warn",
+      "license": "bad",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2019-01-28T14:42:17Z",
+      "oai_sample_window": "unfiltered",
+      "oai_records_sampled": 50,
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": null,
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_hits": 0,
+      "orcids_crossref_tested": 0,
+      "orcids_article_html_hits": 3,
+      "orcids_article_html_tested": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/46/homepageImage_es.png",
+    "host_type": "camjol"
+  }
+}

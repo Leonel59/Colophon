@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rcifem.svg",
+  "journal": {
+    "slug": "ucr-rcifem",
+    "name": "Cuadernos de Investigación y Formación en Educación Matemática",
+    "repository_name_oai": "Cuadernos de Investigación y Formación en Educación Matemática",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "1659-2573",
+    "url": "https://revistas.ucr.ac.cr/index.php/rcifem",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rcifem/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-01-28T21:49:00Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.15517/kggmhv06",
+        "10.15517/bttqee62",
+        "10.15517/bh306f78",
+        "10.15517/114s8a13",
+        "10.15517/hstdrs64"
+      ],
+      "orcids_detected_oai": 32,
+      "orcids_detected_oai_alt": 32,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 3.0",
+      "preservation_signals": []
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/16/cover_issue_723_es.jpg"
+  }
+}

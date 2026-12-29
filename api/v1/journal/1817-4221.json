@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/PARADIGMA.svg",
+  "journal": {
+    "slug": "PARADIGMA",
+    "name": "Paradigma: Revista de Investigación Educativa",
+    "repository_name_oai": "Paradigma: Revista de Investigación Educativa",
+    "institution": "Universidad Pedagógica Nacional Francisco Morazán (UPNFM)",
+    "country_code": "HN",
+    "issn": "1817-4221",
+    "url": "https://camjol.info/index.php/PARADIGMA",
+    "oai_url": "https://camjol.info/index.php/PARADIGMA/oai",
+    "http_status": 200,
+    "score": 92,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2014-05-19T08:35:05Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/paradigma.v30i49.16297",
+        "10.5377/paradigma.v30i49.16298",
+        "10.5377/paradigma.v30i49.16306",
+        "10.5377/paradigma.v30i49.16307",
+        "10.5377/paradigma.v30i49.16308"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [
+        "PKP PN"
+      ],
+      "orcids_crossref_hits": 5,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 3,
+      "orcids_article_html_tested": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/36/homepageImage_es.jpg",
+    "host_type": "camjol"
+  }
+}

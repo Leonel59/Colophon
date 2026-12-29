@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/CEIBA.svg",
+  "journal": {
+    "slug": "CEIBA",
+    "name": "Ceiba",
+    "repository_name_oai": "Ceiba",
+    "institution": "Escuela Agrícola Panamericana Zamorano",
+    "country_code": "HN",
+    "issn": "0008-8692",
+    "url": "https://camjol.info/index.php/CEIBA",
+    "oai_url": "https://camjol.info/index.php/CEIBA/oai",
+    "http_status": 200,
+    "score": 100,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2019-01-28T14:52:42Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/ceiba.v56i1.16283",
+        "10.5377/ceiba.v56i1.16352",
+        "10.5377/ceiba.v56i1.16354",
+        "10.5377/ceiba.v56i1.16361",
+        "10.5377/ceiba.v56i1.16367"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC 4.0",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_hits": 4,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 3,
+      "orcids_article_html_tested": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/13/homepageImage_es.png",
+    "host_type": "camjol"
+  }
+}

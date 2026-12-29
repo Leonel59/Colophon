@@ -1336,6 +1336,34 @@
     }
 
     /* F1 · Giant Wordmark Colophon Footer */
+    /* Comparativa Regional + Radar SVG 6 ejes (Swiss Monograph) */
+    .cmp-sec { max-width: 1400px; margin: 56px auto 0; padding: 0 20px; position: relative; z-index: 2; }
+    .cmp-card {
+      display: grid; grid-template-columns: 430px 1fr; gap: 38px; align-items: center;
+      padding: 34px 40px; border-radius: 20px;
+      background: rgba(255, 254, 251, 0.88);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+    }
+    body.dark .cmp-card { background: rgba(16, 18, 24, 0.86); }
+    @media (max-width: 860px) { .cmp-card { grid-template-columns: 1fr; padding: 24px 20px; gap: 24px; } }
+    .cmp-radar-wrap { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+    .cmp-radar { width: 100%; max-width: 390px; height: auto; overflow: visible; }
+    .cmp-legend { display: flex; gap: 18px; font-family: var(--mono); font-size: 11.5px; color: var(--muted); }
+    .cmp-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+    .cmp-tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .cmp-tbl th {
+      text-align: left; font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--muted); padding: 10px 12px; border-bottom: 1px solid var(--line);
+    }
+    .cmp-tbl td { padding: 12px 12px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 13px; }
+    .cmp-tbl tr:last-child td { border-bottom: none; }
+    .cmp-badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; }
+    .cmp-badges img { height: 24px; width: auto; display: block; }
+    .cmp-hash { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 12px; line-height: 1.7; }
+    .cmp-hash a { color: var(--accent); text-decoration: none; }
+    .cmp-hash a:hover { text-decoration: underline; }
     .f1-footer {
       max-width: 1400px; margin: 16px auto 34px; padding: 0 24px;
     }
@@ -2035,12 +2063,10 @@
   </section>
 
   <!-- Separate transparent section for WAF-gated journals audited via open APIs (never mixed with live scores) -->
-  <section class="table-section" id="aggSection" style="display:none;margin-top:34px;">
-    <div class="table-head">
-      <div>
-        <h2 id="aggHeading">Auditadas vía APIs abiertas · UNA y UNED</h2>
-        <div class="meta" id="aggMeta">Snapshot separado (<code>audit_mode: aggregated_api</code>) · Sin peticiones directas a portales protegidos por WAF.</div>
-      </div>
+  <section class="table-sec" id="aggSection" style="display:none;margin-top:44px;position:relative;z-index:2;">
+    <div class="sec-head">
+      <h2 id="aggHeading">Auditadas vía APIs abiertas · UNA y UNED</h2>
+      <span id="aggMeta">Snapshot separado (<code>audit_mode: aggregated_api</code>) · Sin peticiones directas a portales protegidos por WAF.</span>
     </div>
     <div class="table-wrap">
       <table>
@@ -2063,6 +2089,40 @@
     <p id="aggNote" style="font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:10px 4px 0;line-height:1.6;">
       UNA (F5 BIG-IP /TSPD/) y UNED (Radware Bot Manager) no se auditan en vivo para respetar sus WAF y evitar falsos negativos. Sus señales provienen exclusivamente de Crossref REST API, DOAJ API y OpenAlex API.
     </p>
+  </section>
+
+  <!-- Regional Comparison (HN vs CR) + 6-axis SVG Radar + Static API SHA-256 -->
+  <section class="cmp-sec" id="cmpSection" style="display:none;">
+    <div class="table-head" style="margin-bottom:14px;">
+      <div>
+        <h2 id="cmpHeading">Comparativa Regional · Honduras vs Costa Rica</h2>
+        <div class="meta" id="cmpMeta">Cargando desde <code>api/v1/index.json</code> (SHA-256 verificable)...</div>
+      </div>
+    </div>
+    <div class="cmp-card">
+      <div class="cmp-radar-wrap">
+        <svg class="cmp-radar" id="cmpRadarSvg" viewBox="0 0 320 300" role="img" aria-label="Radar de 6 ejes comparando Honduras y Costa Rica"></svg>
+        <div class="cmp-legend">
+          <span><i style="background:var(--accent);"></i>Honduras (HN)</span>
+          <span><i style="background:#1f7a53;"></i>Costa Rica (CR)</span>
+        </div>
+      </div>
+      <div>
+        <table class="cmp-tbl">
+          <thead>
+            <tr>
+              <th id="cmpThSignal">Señal técnica</th>
+              <th>HN (n=29)</th>
+              <th>CR (n=62)</th>
+              <th>Δ (CR−HN)</th>
+            </tr>
+          </thead>
+          <tbody id="cmpBody"></tbody>
+        </table>
+        <div class="cmp-badges" id="cmpBadges"></div>
+        <div class="cmp-hash" id="cmpHash"></div>
+      </div>
+    </div>
   </section>
 
     <footer class="f1-footer">
@@ -2218,9 +2278,14 @@
             <div class="box">
               <h3 id="hBadgeBox">Insignia Verificable</h3>
               <div class="b-pill"><span class="l">Colophon</span><span class="r" id="badgeRight">100 / 100</span></div>
-              <div style="margin-top:6px;">
-                <button class="mini-btn pri" id="dlCardBtn" type="button">Descargar PNG (16:9)</button>
+              <div style="margin:8px 0 6px;">
+                <img id="apiBadgeImg" alt="Badge verificable Colophon" style="height:22px;width:auto;display:none;" />
               </div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+                <button class="mini-btn pri" id="dlCardBtn" type="button">Descargar PNG (16:9)</button>
+                <button class="mini-btn" id="copyBadgeMdBtn" type="button">Copiar Badge MD</button>
+              </div>
+              <div id="apiIssnLink" style="font-family:var(--mono);font-size:10px;color:var(--muted);margin-top:8px;"></div>
             </div>
             <div class="box">
               <h3 id="hLinkBox">Enlace Directo</h3>
@@ -3331,8 +3396,26 @@
       badgeRight.className = `r ${j.score >= 85 ? "" : j.score >= 65 ? "warn" : "bad"}`;
       const shareUrl = `https://colofon.me/#${encodeURIComponent(j.slug)}`;
       document.getElementById("shareUrlBox").textContent = shareUrl;
+      const badgeImgUrl = `https://colofon.me/api/v1/badges/${encodeURIComponent(j.slug)}.svg`;
+      const apiBadgeImg = document.getElementById("apiBadgeImg");
+      if (apiBadgeImg) {
+        apiBadgeImg.src = `../api/v1/badges/${encodeURIComponent(j.slug)}.svg`;
+        apiBadgeImg.style.display = "block";
+        apiBadgeImg.onerror = () => { apiBadgeImg.style.display = "none"; };
+      }
+      const badgeMd = `[![Colophon ${j.slug} ${j.score}/100](${badgeImgUrl})](${shareUrl})`;
+      const apiIssnEl = document.getElementById("apiIssnLink");
+      if (apiIssnEl) {
+        if (j.issn) {
+          const issnUrl = `../api/v1/journal/${encodeURIComponent(j.issn.toUpperCase())}.json`;
+          apiIssnEl.innerHTML = `${isEn ? "API Evidence:" : "Evidencia API:"} <a href="${issnUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);">api/v1/journal/${esc(j.issn.toUpperCase())}.json ↗</a>`;
+        } else {
+          apiIssnEl.textContent = "";
+        }
+      }
       const bindCopy = (id, text) => {
         const el = document.getElementById(id);
+        if (!el) return;
         el.onclick = () => {
           const orig = el.textContent;
           navigator.clipboard?.writeText(text).catch(() => {});
@@ -3342,6 +3425,7 @@
         };
       };
       bindCopy("copyShareBtn", shareUrl);
+      bindCopy("copyBadgeMdBtn", badgeMd);
 
       document.getElementById("dlCardBtn").onclick = () => {
         const isDark = document.body.classList.contains("dark");
@@ -3370,18 +3454,39 @@
             ctx.drawImage(covImg, -120, -120, 1520, 960);
             ctx.restore();
           }
-          // 2. Owl watermark on the right — true screen/multiply blend (ZERO box edge!)
+          // 2. Owl watermark on the right — feathered offscreen mask + pure black/white floor (ZERO box edge!)
           if (owlImg) {
+            const ow = 1020, oh = 574;
+            const ocv = document.createElement("canvas");
+            ocv.width = ow; ocv.height = oh;
+            const octx = ocv.getContext("2d");
+            octx.filter = isDark ? "brightness(0.86) contrast(1.28)" : "brightness(1.06) contrast(1.12)";
+            octx.drawImage(owlImg, 0, 0, ow, oh);
+            octx.filter = "none";
+            // Feather left edge and bottom edge smoothly to transparent so no rectangle seam can appear
+            octx.globalCompositeOperation = "destination-in";
+            const gL = octx.createLinearGradient(0, 0, ow * 0.48, 0);
+            gL.addColorStop(0, "rgba(0,0,0,0)");
+            gL.addColorStop(1, "rgba(0,0,0,1)");
+            octx.fillStyle = gL;
+            octx.fillRect(0, 0, ow, oh);
+            const gB = octx.createLinearGradient(0, oh * 0.72, 0, oh);
+            gB.addColorStop(0, "rgba(0,0,0,1)");
+            gB.addColorStop(1, "rgba(0,0,0,0)");
+            octx.fillStyle = gB;
+            octx.fillRect(0, 0, ow, oh);
+
             ctx.save();
             ctx.globalCompositeOperation = isDark ? "screen" : "multiply";
-            ctx.globalAlpha = isDark ? 0.3 : 0.26;
-            ctx.drawImage(owlImg, 360, 0, 1020, 574);
+            ctx.globalAlpha = isDark ? 0.34 : 0.28;
+            ctx.drawImage(ocv, 360, 0, ow, oh);
             ctx.restore();
           }
-          // 3. Eyebrow
+          // 3. Eyebrow (country-aware)
           ctx.fillStyle = acc;
           ctx.font = "700 17px ui-monospace, Menlo, Consolas, monospace";
-          ctx.fillText(isEn ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS" : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS", 74, 82);
+          const cUpper = COUNTRY_INFO.name.toUpperCase();
+          ctx.fillText(isEn ? `COLOPHON · OPEN JOURNAL HEALTH INDEX · ${cUpper}` : `COLOPHON · ÍNDICE DE SALUD EDITORIAL · ${cUpper}`, 74, 82);
 
           // 4. Physical 3D-spine cover — exact natural aspect ratio (ZERO cropping!)
           let tx = 74;
@@ -4137,6 +4242,7 @@
       applyStaticI18n();
       render();
       renderAggregated();
+      if (API_INDEX) renderComparison(API_INDEX);
     });
 
     // Filters
@@ -4383,6 +4489,91 @@
         </tr>`;
       }).join("");
     }
+
+    let API_INDEX = null;
+
+    function renderComparison(idx) {
+      const sec = document.getElementById("cmpSection");
+      const svg = document.getElementById("cmpRadarSvg");
+      const tbody = document.getElementById("cmpBody");
+      const badges = document.getElementById("cmpBadges");
+      const hashEl = document.getElementById("cmpHash");
+      if (!sec || !svg || !tbody || !idx?.countries?.length) return;
+      const hn = idx.countries.find((c) => c.code === "HN");
+      const cr = idx.countries.find((c) => c.code === "CR");
+      if (!hn || !cr) return;
+      sec.style.display = "";
+      const isEn = LANG === "en";
+      document.getElementById("cmpHeading").textContent = isEn
+        ? "Regional Comparison · Honduras vs Costa Rica"
+        : "Comparativa Regional · Honduras vs Costa Rica";
+      document.getElementById("cmpMeta").innerHTML = isEn
+        ? `Static public API <code>api/v1/index.json</code> · ${idx.journals_total} live-audited journals · ${Object.keys(idx.checksums_sha256 || {}).length} SHA-256 checksums.`
+        : `API pública estática <code>api/v1/index.json</code> · ${idx.journals_total} revistas auditadas en vivo · ${Object.keys(idx.checksums_sha256 || {}).length} hashes SHA-256.`;
+      document.getElementById("cmpThSignal").textContent = isEn ? "Technical signal" : "Señal técnica";
+
+      const axes = [
+        { k: "ssl", label: "SSL / TLS" },
+        { k: "oai", label: "OAI-PMH" },
+        { k: "doi", label: "DOI CR" },
+        { k: "orcid", label: "ORCID" },
+        { k: "license", label: isEn ? "CC License" : "Licencia CC" },
+        { k: "preservation", label: isEn ? "Preservation" : "Preservación" }
+      ];
+
+      // Pure 6-axis SVG radar (lightweight, zero canvas/GPU bloat)
+      const cx = 160, cy = 148, rMax = 96;
+      const pt = (i, pct) => {
+        const ang = (-Math.PI / 2) + (i * (2 * Math.PI) / 6);
+        const r = rMax * (pct / 100);
+        return [cx + Math.cos(ang) * r, cy + Math.sin(ang) * r];
+      };
+      const ring = (pct) => axes.map((_, i) => pt(i, pct).map((v) => v.toFixed(1)).join(",")).join(" ");
+      const poly = (c) => axes.map((a, i) => pt(i, c.axes?.[a.k]?.pct ?? 0).map((v) => v.toFixed(1)).join(",")).join(" ");
+      const spokes = axes.map((a, i) => {
+        const [x2, y2] = pt(i, 100);
+        const [lx, ly] = pt(i, 122);
+        return `<line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="var(--line)" stroke-width="1"/>`
+          + `<text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="var(--muted)">${esc(a.label)}</text>`;
+      }).join("");
+      svg.innerHTML = [25, 50, 75, 100].map((lv) => `<polygon points="${ring(lv)}" fill="none" stroke="var(--line)" stroke-width="1"/>`).join("")
+        + spokes
+        + `<polygon points="${poly(hn)}" fill="rgba(166,87,18,0.22)" stroke="var(--accent)" stroke-width="2"/>`
+        + `<polygon points="${poly(cr)}" fill="rgba(31,122,83,0.20)" stroke="#1f7a53" stroke-width="2"/>`;
+
+      const deltaFmt = (d) => {
+        const v = Number(d.toFixed(1));
+        const col = v > 0 ? "var(--ok)" : v < 0 ? "var(--bad)" : "var(--muted)";
+        return `<span style="color:${col};font-weight:700;">${v > 0 ? "+" : ""}${v.toFixed(1)}</span>`;
+      };
+      const avgRow = `<tr><td><strong>${isEn ? "Average / 100" : "Promedio / 100"}</strong></td><td><strong>${hn.average_score.toFixed(1)}</strong></td><td><strong>${cr.average_score.toFixed(1)}</strong></td><td>${deltaFmt(cr.average_score - hn.average_score)}</td></tr>`;
+      tbody.innerHTML = avgRow + axes.map((a) => {
+        const hp = hn.axes?.[a.k]?.pct ?? 0;
+        const cp = cr.axes?.[a.k]?.pct ?? 0;
+        return `<tr><td>${esc(a.label)}</td><td>${hp.toFixed(1)}%</td><td>${cp.toFixed(1)}%</td><td>${deltaFmt(cp - hp)}</td></tr>`;
+      }).join("");
+
+      if (badges) {
+        badges.innerHTML = `<a href="../api/v1/country/hn.json" target="_blank" rel="noopener noreferrer"><img src="../api/v1/badges/country-hn.svg" alt="Colophon HN"/></a>`
+          + `<a href="../api/v1/country/cr.json" target="_blank" rel="noopener noreferrer"><img src="../api/v1/badges/country-cr.svg" alt="Colophon CR"/></a>`;
+      }
+      if (hashEl) {
+        hashEl.innerHTML = `SHA-256 HN: <code>${esc((hn.sha256 || "").slice(0, 16))}…</code> · <a href="../api/v1/country/hn.json" target="_blank" rel="noopener noreferrer">country/hn.json ↗</a><br>`
+          + `SHA-256 CR: <code>${esc((cr.sha256 || "").slice(0, 16))}…</code> · <a href="../api/v1/country/cr.json" target="_blank" rel="noopener noreferrer">country/cr.json ↗</a><br>`
+          + `${isEn ? "Full manifest:" : "Manifiesto completo:"} <a href="../api/v1/index.json" target="_blank" rel="noopener noreferrer">api/v1/index.json ↗</a>`;
+      }
+    }
+
+    // Load static API index in parallel (non-blocking) for regional comparison & SHA-256 hashes
+    fetch("../api/v1/index.json")
+      .then((r) => r.ok ? r.json() : null)
+      .then((idx) => {
+        if (idx) {
+          API_INDEX = idx;
+          renderComparison(idx);
+        }
+      })
+      .catch(() => {});
 
     // Load real snapshots (journals, optional articles, optional historical index, optional aggregated API snapshot) in parallel
     Promise.all([

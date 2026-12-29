@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/RU.svg",
+  "journal": {
+    "slug": "RU",
+    "name": "Revista de la Universidad",
+    "repository_name_oai": "Revista de la Universidad",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "1979-1990",
+    "url": "https://camjol.info/index.php/RU",
+    "oai_url": "https://camjol.info/index.php/RU/oai",
+    "http_status": 200,
+    "score": 100,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/ru.v2i2.14575",
+        "10.5377/ru.v2i2.14576",
+        "10.5377/ru.v2i2.14579",
+        "10.5377/ru.v2i2.14580",
+        "10.5377/ru.v2i2.14581"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 4,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/70/homepageImage_es_ES.jpg",
+    "host_type": "camjol"
+  }
+}

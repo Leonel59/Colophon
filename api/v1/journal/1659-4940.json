@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rintercambio.svg",
+  "journal": {
+    "slug": "ucr-rintercambio",
+    "name": "Cuadernos Inter.c.a.mbio sobre Centroamérica y el Caribe",
+    "repository_name_oai": "Cuadernos Inter.c.a.mbio sobre Centroamérica y el Caribe",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "1659-4940",
+    "url": "https://revistas.ucr.ac.cr/index.php/rintercambio",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rintercambio/oai",
+    "http_status": 200,
+    "score": 100,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-01-28T21:49:23Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.15517/r6ptpz46",
+        "10.15517/4c524q78",
+        "10.15517/t5s3xz91",
+        "10.15517/ca.v22i1.64885",
+        "10.15517/ca.v22i1.63783"
+      ],
+      "orcids_detected_oai": 28,
+      "orcids_detected_oai_alt": 28,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 3.0",
+      "preservation_signals": [
+        "LOCKSS"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/18/cover_issue_712_es.png"
+  }
+}

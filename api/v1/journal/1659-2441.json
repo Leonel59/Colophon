@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rmedica.svg",
+  "journal": {
+    "slug": "ucr-rmedica",
+    "name": "Revista Médica de la Universidad de Costa Rica",
+    "repository_name_oai": "Revista Médica de la Universidad de Costa Rica",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "1659-2441",
+    "url": "https://revistas.ucr.ac.cr/index.php/rmedica",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rmedica/oai",
+    "http_status": 200,
+    "score": 70,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "warn",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-02-18T20:27:15Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 43,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 3,
+      "dois_sample": [
+        "10.15517/nydt5253",
+        "10.15517/xxddw896",
+        "10.15517/0wsk1v17",
+        "10.15517/kxypjt14",
+        "10.15517/jfke5251"
+      ],
+      "orcids_detected_oai": 37,
+      "orcids_detected_oai_alt": 37,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/9/cover_issue_660_es.png"
+  }
+}

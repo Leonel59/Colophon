@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rreflexiones.svg",
+  "journal": {
+    "slug": "ucr-rreflexiones",
+    "name": "Revista Reflexiones",
+    "repository_name_oai": "Revista Reflexiones",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "1659-2859",
+    "url": "https://revistas.ucr.ac.cr/index.php/rreflexiones",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rreflexiones/oai",
+    "http_status": 200,
+    "score": 88,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "warn",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-02-27T19:49:08Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 3,
+      "dois_sample": [
+        "10.15517/agj9dy83",
+        "10.15517/gr47fd81",
+        "10.15517/rr.v107i1.00001",
+        "10.15517/yg6r8508",
+        "10.15517/ry8sqg36"
+      ],
+      "orcids_detected_oai": 43,
+      "orcids_detected_oai_alt": 43,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 4.0",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/42/cover_issue_596_es.jpg"
+  }
+}

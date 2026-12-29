@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/RCT.svg",
+  "journal": {
+    "slug": "RCT",
+    "name": "Revista Ciencia y Tecnología",
+    "repository_name_oai": "Revista Ciencia y Tecnología",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "1995-9613",
+    "url": "https://camjol.info/index.php/RCT",
+    "oai_url": "https://camjol.info/index.php/RCT/oai",
+    "http_status": 200,
+    "score": 78,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "warn",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2011-08-05T05:25:50Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 2,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/rct.v0i6.510",
+        "10.5377/rct.v0i6.511",
+        "10.5377/rct.v0i6.512",
+        "10.5377/rct.v0i6.513",
+        "10.5377/rct.v0i6.514"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_hits": 0,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 0,
+      "orcids_article_html_tested": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/25/homepageImage_es_ES.jpg",
+    "host_type": "camjol"
+  }
+}

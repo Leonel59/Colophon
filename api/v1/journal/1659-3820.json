@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/tec-comunicacion.svg",
+  "journal": {
+    "slug": "tec-comunicacion",
+    "name": "Revista Comunicación",
+    "repository_name_oai": "Revista Comunicación",
+    "institution": "Tecnológico de Costa Rica (TEC)",
+    "country_code": "CR",
+    "issn": "1659-3820",
+    "url": "https://revistas.tec.ac.cr/index.php/comunicacion",
+    "oai_url": "https://revistas.tec.ac.cr/index.php/comunicacion/oai",
+    "http_status": 200,
+    "score": 42,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "bad",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 188,
+        "expires_at": "2027-07-01"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2013-02-13T17:37:18Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [
+        "10.18845/rc.v19iespecial.941",
+        "10.18845/rc.v19iespecial",
+        "10.18845/rc.v19iespecial.942",
+        "10.18845/rc.v19iespecial.943",
+        "10.18845/rc.v19iespecial.944"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "tec",
+    "cover_url": "https://revistas.tec.ac.cr/public/journals/1/cover_issue_820_es.jpg"
+  }
+}

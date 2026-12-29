@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/SALUS.svg",
+  "journal": {
+    "slug": "SALUS",
+    "name": "Salus et Vita",
+    "repository_name_oai": "Salus et Vita",
+    "institution": "Universidad Católica de Honduras (UNICAH)",
+    "country_code": "HN",
+    "issn": "3104-5103",
+    "url": "https://revistas.unicah.edu/index.php/salus-et-vita",
+    "oai_url": "https://revistas.unicah.edu/index.php/salus-et-vita/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 53,
+        "expires_at": "2027-02-15"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2026-02-05T15:26:15Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 25,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.63975/sev.4",
+        "10.63975/sev.5",
+        "10.63975/sev.6",
+        "10.63975/sev.7",
+        "10.63975/sev.8"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": [],
+      "orcids_crossref_hits": 5,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 3,
+      "orcids_article_html_tested": 3
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistas.unicah.edu/public/journals/1/cover_issue_9_es.jpg"
+  }
+}

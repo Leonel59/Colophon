@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/RPDD.svg",
+  "journal": {
+    "slug": "RPDD",
+    "name": "Revista Perspectivas del Desarrollo",
+    "repository_name_oai": "Revista Perspectivas del Desarrollo",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "2414-8911",
+    "url": "https://camjol.info/index.php/RPDD",
+    "oai_url": "https://camjol.info/index.php/RPDD/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2016-02-23T02:27:11Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 30,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/rpdd.v6i1.12417",
+        "10.5377/rpdd.v6i1.12419",
+        "10.5377/rpdd.v6i1.12420",
+        "10.5377/rpdd.v6i1.12430",
+        "10.5377/rpdd.v6i1.12431"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 5,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 1
+    },
+    "cover_url": "https://camjol.info/public/journals/35/homepageImage_es.jpg",
+    "host_type": "camjol"
+  }
+}

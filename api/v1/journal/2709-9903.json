@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/UMH-S.svg",
+  "journal": {
+    "slug": "UMH-S",
+    "name": "UMH - Sapientiae",
+    "repository_name_oai": "UMH - Sapientiae",
+    "institution": "Universidad Metropolitana de Honduras (UMH)",
+    "country_code": "HN",
+    "issn": "2709-9903",
+    "url": "https://camjol.info/index.php/UMH-S",
+    "oai_url": "https://camjol.info/index.php/UMH-S/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2022-02-28T21:52:09Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 27,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/umhs.v4i1.17205",
+        "10.5377/umhs.v4i1.17206",
+        "10.5377/umhs.v4i1.17207",
+        "10.5377/umhs.v4i1.17208",
+        "10.5377/umhs.v4i1.17209"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 5,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/80/homepageImage_es_ES.png",
+    "host_type": "camjol"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/RC.svg",
+  "journal": {
+    "slug": "RC",
+    "name": "Revista Comizahual",
+    "repository_name_oai": "Revista Comizahual",
+    "institution": "Secretaría de Educación de Honduras",
+    "country_code": "HN",
+    "issn": "1822-1823",
+    "url": "https://camjol.info/index.php/RC",
+    "oai_url": "https://camjol.info/index.php/RC/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 22,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/rc.v1i1.20853",
+        "10.5377/rc.v1i1.20855",
+        "10.5377/rc.v1i1.20856",
+        "10.5377/rc.v1i1.20857",
+        "10.5377/rc.v1i1.20858"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": [],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 5,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/104/homepageImage_es.jpg",
+    "host_type": "camjol"
+  }
+}

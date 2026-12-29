@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/INNOVARE.svg",
+  "journal": {
+    "slug": "INNOVARE",
+    "name": "Innovare: Revista de ciencia y tecnología",
+    "repository_name_oai": "Innovare: Revista de ciencia y tecnología",
+    "institution": "UNITEC Honduras",
+    "country_code": "HN",
+    "issn": "2310-290X",
+    "url": "https://camjol.info/index.php/INNOVARE",
+    "oai_url": "https://camjol.info/index.php/INNOVARE/oai",
+    "http_status": 200,
+    "score": 68,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2015-12-22T09:54:07Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/innovare.v12i1.15951",
+        "10.5377/innovare.v12i1.15952",
+        "10.5377/innovare.v12i1.15954",
+        "10.5377/innovare.v12i1.15955",
+        "10.5377/innovare.v12i1.15956"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_hits": 0,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 0,
+      "orcids_article_html_tested": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/45/homepageImage_es_ES.png",
+    "host_type": "camjol"
+  }
+}

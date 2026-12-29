@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rpsm.svg",
+  "journal": {
+    "slug": "ucr-rpsm",
+    "name": "Población y Salud en Mesoamérica",
+    "repository_name_oai": "Población y Salud en Mesoamérica",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "2010-2022",
+    "url": "https://revistas.ucr.ac.cr/index.php/rpsm",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rpsm/oai",
+    "http_status": 200,
+    "score": 92,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-03-26T14:54:49Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 4,
+      "dois_sample": [
+        "10.15517/gep7ye81",
+        "10.15517/1krp6v38",
+        "10.15517/9nq75y88",
+        "10.15517/z6bb0540",
+        "10.15517/b0tt4464"
+      ],
+      "orcids_detected_oai": 92,
+      "orcids_detected_oai_alt": 92,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [
+        "LOCKSS"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/44/cover_issue_686_en.jpg"
+  }
+}

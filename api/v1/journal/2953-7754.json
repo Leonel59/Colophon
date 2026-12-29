@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/tec-investiga_tec.svg",
+  "journal": {
+    "slug": "tec-investiga_tec",
+    "name": "Investiga.TEC",
+    "repository_name_oai": "Investiga.TEC",
+    "institution": "Tecnológico de Costa Rica (TEC)",
+    "country_code": "CR",
+    "issn": "2953-7754",
+    "url": "https://revistas.tec.ac.cr/index.php/investiga_tec",
+    "oai_url": "https://revistas.tec.ac.cr/index.php/investiga_tec/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 188,
+        "expires_at": "2027-07-01"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2013-02-05T19:57:49Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.18845/itec.v17i49.7029",
+        "10.18845/itec.v17i49.7030",
+        "10.18845/itec.v17i49.7031",
+        "10.18845/itec.v17i49.7032",
+        "10.18845/itec.v17i49.7034"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 3.0",
+      "preservation_signals": []
+    },
+    "host_type": "tec",
+    "cover_url": "https://revistas.tec.ac.cr/public/journals/2/cover_issue_814_es.jpg"
+  }
+}

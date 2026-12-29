@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/CE.svg",
+  "journal": {
+    "slug": "CE",
+    "name": "Ciencias Espaciales",
+    "repository_name_oai": "Ciencias Espaciales",
+    "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
+    "country_code": "HN",
+    "issn": "2225-5249",
+    "url": "https://camjol.info/index.php/CE",
+    "oai_url": "https://camjol.info/index.php/CE/oai",
+    "http_status": 200,
+    "score": 92,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "warn",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-03"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2013-05-11T09:04:47Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 46,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/ce.v13i1.11760",
+        "10.5377/ce.v13i1.11768",
+        "10.5377/ce.v13i1.11770",
+        "10.5377/ce.v14i1.15605",
+        "10.5377/ce.v14i1.15606"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ],
+      "orcids_crossref_tested": 5,
+      "orcids_crossref_hits": 2,
+      "orcids_article_html_tested": 3,
+      "orcids_article_html_hits": 3
+    },
+    "cover_url": "https://camjol.info/public/journals/27/homepageImage_es.png",
+    "host_type": "camjol"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23T20:20:19Z",
+  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "country_code": "HN",
+  "badge_svg": "badges/TEKNE.svg",
+  "journal": {
+    "slug": "TEKNE",
+    "name": "TEKNÉ: Revista de Ciencias Sociales y Humanidades",
+    "repository_name_oai": "TEKNÉ Revista de Ciencias Sociales y Humanidades",
+    "institution": "Universidad Tecnológica Centroamericana (UNITEC)",
+    "country_code": "HN",
+    "issn": "2959-6629",
+    "url": "https://revistas.unitec.edu/index.php/tekne",
+    "oai_url": "https://revistas.unitec.edu/index.php/tekne/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "warn",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 33,
+        "expires_at": "2027-01-26"
+      },
+      "oai_valid": true,
+      "oai_earliest_datestamp": "2024-08-20T17:48:16Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.69845/tekn.v2i1.341",
+        "10.69845/tekn.v2i1.342",
+        "10.69845/tekn.v2i1.343",
+        "10.69845/tekn.v2i1.344",
+        "10.69845/tekn.v2i1.345"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [],
+      "orcids_crossref_hits": 0,
+      "orcids_crossref_tested": 5,
+      "orcids_article_html_hits": 3,
+      "orcids_article_html_tested": 3
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistas.unitec.edu/public/journals/2/cover_issue_42_es_ES.png"
+  }
+}

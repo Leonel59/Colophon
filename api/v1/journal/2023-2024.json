@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-24T17:16:07Z",
+  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rodontos.svg",
+  "journal": {
+    "slug": "ucr-rodontos",
+    "name": "Odovtos - International Journal of Dental Sciences",
+    "repository_name_oai": "Odovtos - International Journal of Dental Sciences",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "2023-2024",
+    "url": "https://revistas.ucr.ac.cr/index.php/rOdontos",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rOdontos/oai",
+    "http_status": 200,
+    "score": 92,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 41,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-05-12T15:30:26Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.15517/abyanm18",
+        "10.15517/q2c1s711",
+        "10.15517/xk018552",
+        "10.15517/735pvp51",
+        "10.15517/resqjc21"
+      ],
+      "orcids_detected_oai": 100,
+      "orcids_detected_oai_alt": 100,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": [
+        "LOCKSS",
+        "PKP PN"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/47/cover_issue_1159_en.jpg"
+  }
+}
