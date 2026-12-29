@@ -1983,6 +1983,8 @@
             <a href="./" id="swHN" style="color:inherit;text-decoration:none;opacity:0.65;">HN</a>
             <span aria-hidden="true" style="opacity:0.4;">·</span>
             <a href="?country=cr" id="swCR" style="color:inherit;text-decoration:none;opacity:0.65;">CR</a>
+            <span aria-hidden="true" style="opacity:0.4;">·</span>
+            <a href="?country=gt" id="swGT" style="color:inherit;text-decoration:none;opacity:0.65;">GT</a>
           </span>
         </span>
       </div>
@@ -2451,6 +2453,16 @@
         aggregatedUrl: "../data/snapshots/journals_cr_aggregated.json",
         sourceLabel: "UCR · TEC",
         sourceUrl: "https://revistas.ucr.ac.cr"
+      },
+      gt: {
+        code: "GT",
+        name: "Guatemala",
+        snapshotUrl: "../data/snapshots/journals_gt.json",
+        articlesUrl: "../data/snapshots/articles_gt.json",
+        historyUrl: null,
+        aggregatedUrl: null,
+        sourceLabel: "USAC · Indep.",
+        sourceUrl: "https://rcientifica.usac.edu.gt"
       }
     };
     const ACTIVE_COUNTRY = (() => {
@@ -2625,19 +2637,27 @@
       document.getElementById("langBtn").textContent = LANG === "es" ? "EN" : "ES";
       document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? t.light : t.dark;
       const isCR = ACTIVE_COUNTRY === "cr";
+      const isGT = ACTIVE_COUNTRY === "gt";
       const swHN = document.getElementById("swHN");
       const swCR = document.getElementById("swCR");
-      if (swHN && swCR) {
-        swHN.style.opacity = isCR ? "0.55" : "1";
-        swHN.style.fontWeight = isCR ? "500" : "700";
+      const swGT = document.getElementById("swGT");
+      if (swHN && swCR && swGT) {
+        swHN.style.opacity = ACTIVE_COUNTRY === "hn" ? "1" : "0.55";
+        swHN.style.fontWeight = ACTIVE_COUNTRY === "hn" ? "700" : "500";
         swCR.style.opacity = isCR ? "1" : "0.55";
         swCR.style.fontWeight = isCR ? "700" : "500";
+        swGT.style.opacity = isGT ? "1" : "0.55";
+        swGT.style.fontWeight = isGT ? "700" : "500";
       }
       document.getElementById("heroLead").innerHTML = isCR
         ? (LANG === "en"
           ? `Open technical audit of <strong>Costa Rica</strong> university OJS journals (UCR &amp; TEC): reproducible evidence for SSL, OAI-PMH, Crossref DOIs, ORCID (including <code>marcxml</code>), Creative Commons, and digital preservation. UNA and UNED are transparently excluded due to WAF bot challenges.`
           : `Auditoría técnica abierta de revistas científicas OJS de <strong>Costa Rica</strong> (UCR y TEC): evidencia reproducible de SSL, OAI-PMH, DOI Crossref, ORCID (incluido <code>marcxml</code>), Creative Commons y preservación digital. UNA y UNED se excluyen de forma transparente por retos WAF.`)
-        : t.hero_lead;
+        : isGT
+          ? (LANG === "en"
+            ? `Open technical audit of <strong>Guatemala</strong> OJS scientific journals (USAC, UFM, UDV &amp; independent portals): real covers, live OAI-PMH articles, and reproducible evidence. Central USAC portals with active outages or expired TLS are transparently documented.`
+            : `Auditoría técnica abierta de revistas científicas OJS de <strong>Guatemala</strong> (USAC, UFM, UDV y portales independientes): portadas reales, artículos OAI-PMH en vivo y evidencia reproducible. Los portales centrales con caída o TLS vencido quedan documentados.`)
+          : t.hero_lead;
       document.getElementById("heroHint").textContent = t.hero_hint;
       document.getElementById("fAll").textContent = t.f_all;
       document.getElementById("fAlta").textContent = t.f_alta;
@@ -2649,7 +2669,7 @@
       document.getElementById("fIndep").textContent = t.f_indep;
       ["fUnah", "fOther", "fCamjol", "fIndep"].forEach((id) => {
         const el = document.getElementById(id);
-        if (el) el.style.display = isCR ? "none" : "";
+        if (el) el.style.display = (isCR || isGT) ? "none" : "";
       });
       ["fUcr", "fTec"].forEach((id) => {
         const el = document.getElementById(id);
@@ -2673,9 +2693,13 @@
         ? (LANG === "en"
           ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · COSTA RICA"
           : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · COSTA RICA")
-        : (LANG === "en"
-          ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
-          : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS");
+        : isGT
+          ? (LANG === "en"
+            ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · GUATEMALA"
+            : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · GUATEMALA")
+          : (LANG === "en"
+            ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
+            : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS");
       document.getElementById("artSearch").placeholder = t.search_ph;
       document.getElementById("hOrcidBox").textContent = t.h_orcid;
       document.getElementById("hChecksBox").textContent = t.h_checks;
@@ -2692,7 +2716,11 @@
         ? (LANG === "en"
           ? "Covers and live articles linked from official portals (UCR & TEC)"
           : "Portadas y artículos reales enlazados desde sus portales oficiales (UCR y TEC)")
-        : t.m_foot;
+        : isGT
+          ? (LANG === "en"
+            ? "Covers and live articles linked from official portals (USAC, UFM, UDV & GT)"
+            : "Portadas y artículos reales enlazados desde sus portales oficiales (USAC, UFM, UDV y GT)")
+          : t.m_foot;
       document.getElementById("aboutTitle").textContent = t.ab_title;
       document.getElementById("aboutLead").textContent = t.ab_lead;
       document.getElementById("abRubricH").textContent = t.ab_rubric;
@@ -2705,9 +2733,13 @@
         ? (LANG === "en"
           ? `Open technical audit of ${SNAP?.summary?.journals_audited ?? 62} Costa Rican university OJS journals (UCR & TEC).`
           : `Auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 62} revistas científicas OJS universitarias de Costa Rica (UCR y TEC).`)
-        : (LANG === "en"
-          ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 29} Honduran OJS scientific journals (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independent portals).`
-          : `Portal unificado y auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 29} revistas científicas OJS de Honduras (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independientes).`);
+        : isGT
+          ? (LANG === "en"
+            ? `Open technical audit of ${SNAP?.summary?.journals_audited ?? 7} Guatemalan OJS scientific journals (USAC, UFM, UDV & independent portals).`
+            : `Auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 7} revistas científicas OJS de Guatemala (USAC, UFM, UDV e independientes).`)
+          : (LANG === "en"
+            ? `Unified portal and open technical audit of ${SNAP?.summary?.journals_audited ?? 29} Honduran OJS scientific journals (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independent portals).`
+            : `Portal unificado y auditoría técnica abierta de ${SNAP?.summary?.journals_audited ?? 29} revistas científicas OJS de Honduras (${SNAP?.summary?.camjol_count ?? 25} CAMJOL + ${SNAP?.summary?.independent_count ?? 4} independientes).`);
       document.getElementById("fColNav").textContent = LANG === "en" ? "Navigation" : "Navegación";
       document.getElementById("fLinkRev").textContent = LANG === "en" ? `Journals (${SNAP?.summary?.journals_audited ?? 25})` : `Revistas (${SNAP?.summary?.journals_audited ?? 25})`;
       document.getElementById("fLinkIdx").textContent = LANG === "en" ? "National Index" : "Índice Nacional";
@@ -2761,6 +2793,7 @@
     function hostLabelFor(j) {
       if (j.host_type === "ucr") return "UCR (OJS)";
       if (j.host_type === "tec") return "TEC (OJS)";
+      if (j.host_type === "usac") return "USAC (OJS)";
       if (j.host_type === "independent") return "Portal Independiente (OJS)";
       return "CAMJOL (OJS)";
     }
@@ -4276,7 +4309,7 @@
     const INTRO_COUNTRIES = [
       { code: "HN", name: "Honduras", live: true, query: "./" },
       { code: "CR", name: "Costa Rica", live: true, query: "?country=cr" },
-      { code: "GT", name: "Guatemala", live: false },
+      { code: "GT", name: "Guatemala", live: true, query: "?country=gt" },
       { code: "SV", name: "El Salvador", live: false },
       { code: "NI", name: "Nicaragua", live: false },
       { code: "PA", name: "Panamá", live: false }
@@ -4292,7 +4325,7 @@
       titleEl.className = `intro-title c-${c.code}`;
       const pillEl = document.getElementById("introLivePill");
       pillEl.className = `intro-live-pill${c.live ? "" : " soon"}`;
-      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : "2026-12-23");
+      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : c.code === "GT" ? "2026-12-29" : "2026-12-23");
       pillEl.innerHTML = `<i class="intro-live-dot"></i> ${c.live
         ? (isEn ? `Active index · Snapshot ${snapDate}` : `Índice activo · Corte ${snapDate}`)
         : (isEn ? "Coming soon · In preparation" : "Próximamente · En preparación")}`;
@@ -4301,9 +4334,13 @@
           ? (isEn
             ? "Open technical audit of Costa Rica university OJS journals (UCR & TEC). Reproducible evidence including alternative OAI-PMH formats (marcxml). UNA and UNED excluded due to WAF."
             : "Auditoría técnica abierta de revistas científicas OJS universitarias de Costa Rica (UCR y TEC). Evidencia reproducible incluyendo marcxml. UNA y UNED excluidas por WAF.")
-          : (isEn
-            ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
-            : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
+          : c.code === "GT"
+            ? (isEn
+              ? "Open technical audit of Guatemalan OJS scientific journals (USAC, UFM, UDV & independent portals) with real covers, live articles, and documented portal outages."
+              : "Auditoría técnica abierta de revistas científicas OJS de Guatemala (USAC, UFM, UDV e independientes) con portadas reales, artículos en vivo y caídas documentadas.")
+            : (isEn
+              ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
+              : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
         : (isEn
           ? `Reserved chapter for OJS scientific journals in ${c.name}. No scores or counts are published until audited live.`
           : `Capítulo reservado para revistas científicas OJS de ${c.name}. No se publican puntajes ni conteos hasta auditar en vivo.`);
@@ -4311,9 +4348,9 @@
         ? (isEn ? `Enter ${c.name} →` : `Entrar a ${c.name} →`)
         : (isEn ? `Propose ${c.code} journal →` : `Proponer revista ${c.code} →`);
       document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
-      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : 29)) : "—";
-      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : "80.9")) : "—";
-      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : String(cs?.arts ?? 271)) : "—";
+      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : c.code === "GT" ? 7 : 29)) : "—";
+      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : c.code === "GT" ? "76.4" : "80.9")) : "—";
+      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : c.code === "GT" ? String(cs?.arts ?? 70) : String(cs?.arts ?? 271)) : "—";
       document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas OJS";
       document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Promedio / 100";
       document.getElementById("introStatArtsLbl").textContent = c.code === "CR"
@@ -4335,6 +4372,16 @@
             `<span><b>ORCID marcxml</b> ${cs?.orcid ?? 46}/${nCr}</span>`, "<span>·</span>",
             `<span><b>CREATIVE COMMONS</b> ${cs?.lic ?? 35}/${nCr}</span>`, "<span>·</span>",
             `<span><b>PKP PN · LOCKSS</b> ${cs?.pres ?? 31}/${nCr}</span>`, "<span>·</span>"
+          ];
+        } else if (c.code === "GT") {
+          const nGt = cs?.n ?? 7;
+          items = [
+            `<span><b>TLS/SSL</b> ${cs?.ssl ?? 7}/${nGt}</span>`, "<span>·</span>",
+            `<span><b>OAI-PMH 2.0</b> ${cs?.oai ?? 7}/${nGt}</span>`, "<span>·</span>",
+            `<span><b>CROSSREF DOI</b> ${cs?.doi ?? 6}/${nGt}</span>`, "<span>·</span>",
+            `<span><b>ORCID</b> ${cs?.orcid ?? 2}/${nGt}</span>`, "<span>·</span>",
+            `<span><b>CREATIVE COMMONS</b> ${cs?.lic ?? 5}/${nGt}</span>`, "<span>·</span>",
+            `<span><b>PKP PN · LOCKSS</b> ${cs?.pres ?? 2}/${nGt}</span>`, "<span>·</span>"
           ];
         } else {
           const nHn = cs?.n ?? 29;
@@ -4366,6 +4413,15 @@
             { src: "../assets/covers/ucr-rdialogos.webp", alt: "Diálogos" },
             { src: "../assets/covers/ucr-ringenieria.webp", alt: "Ingeniería" },
             { src: "../assets/covers/ucr-rmateriales.webp", alt: "Métodos y Materiales" }
+          ]
+        },
+        GT: {
+          title: "Top GT · 92 / 90 / 85",
+          cap: "OPUS MAGNA · R. CIENTÍFICA · UFM",
+          covers: [
+            { src: "../assets/covers/gt-opusmagna.webp", alt: "Opus Magna" },
+            { src: "../assets/covers/gt-rcientifica.webp", alt: "Revista Científica" },
+            { src: "../assets/covers/gt-medicina-ufm.webp", alt: "Medicina UFM" }
           ]
         }
       };

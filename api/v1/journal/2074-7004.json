@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T22:49:05Z",
+  "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+  "country_code": "GT",
+  "badge_svg": "badges/gt-revmed.svg",
+  "journal": {
+    "slug": "gt-revmed",
+    "name": "Revista Médica (Colegio de Médicos y Cirujanos de Guatemala)",
+    "repository_name_oai": "Revista médica (Colegio de Médicos y Cirujanos de Guatemala)",
+    "institution": "Colegio de Médicos y Cirujanos de Guatemala",
+    "country_code": "GT",
+    "issn": "2074-7004",
+    "url": "https://revistamedicagt.org/index.php/RevMedGuatemala",
+    "oai_url": "https://revistamedicagt.org/index.php/RevMedGuatemala/oai",
+    "http_status": 200,
+    "score": 60,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "bad",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 69,
+        "expires_at": "2027-03-09"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2025-09-01T19:17:45Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.36109/rmg.v155i1.33",
+        "10.36109/rmg.v155i1.32",
+        "10.36109/rmg.v155i1.31",
+        "10.36109/rmg.v155i1.30",
+        "10.36109/rmg.v155i1.29"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": null,
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistamedicagt.org/public/journals/1/cover_issue_37_es.png"
+  }
+}

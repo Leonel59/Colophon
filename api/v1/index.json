@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "built_at": "2026-12-29T22:24:43Z",
+  "built_at": "2026-12-29T22:51:47Z",
   "base_url": "https://colofon.me/api/v1/",
   "hash_algorithm": "sha256",
-  "countries_count": 2,
-  "journals_total": 91,
-  "issn_endpoints_count": 87,
+  "countries_count": 3,
+  "journals_total": 98,
+  "issn_endpoints_count": 94,
   "countries": [
     {
       "code": "HN",
@@ -90,6 +90,49 @@
           "ok": 31,
           "total": 62,
           "pct": 50.0
+        }
+      }
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "endpoint": "country/gt.json",
+      "badge": "badges/country-gt.svg",
+      "generated_at": "2026-12-29T22:49:05Z",
+      "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+      "sha256": "da2b4859f3c414cc0a5b58d53ffef134d68cfeab4c56bf64a19247c43f13fa25",
+      "journals_audited": 7,
+      "average_score": 76.4,
+      "axes": {
+        "ssl": {
+          "ok": 7,
+          "total": 7,
+          "pct": 100.0
+        },
+        "oai": {
+          "ok": 7,
+          "total": 7,
+          "pct": 100.0
+        },
+        "doi": {
+          "ok": 6,
+          "total": 7,
+          "pct": 85.7
+        },
+        "orcid": {
+          "ok": 2,
+          "total": 7,
+          "pct": 28.6
+        },
+        "license": {
+          "ok": 5,
+          "total": 7,
+          "pct": 71.4
+        },
+        "preservation": {
+          "ok": 2,
+          "total": 7,
+          "pct": 28.6
         }
       }
     }
@@ -275,6 +318,22 @@
     "badges/tec-agroinn.svg": "ada7f41ff3360e5c819a67721718d9d4e68351470f2ca2d8065d3b890409f919",
     "badges/tec-comunicacion.svg": "3d071628ffc63d7127fd6b2e2cc04b96c30e4745921205fd1fe3e889eeb8f516",
     "journal/1659-3820.json": "6dba0922642421b170b56d41bfc6ab1130dcdb8c503ad2d25f6269f60ff3a2e4",
-    "badges/tec-ventana.svg": "d6622485dd0694adcd4ce360db34f0f17d7e88651484d5dd40d5ceafdc710a9d"
+    "badges/tec-ventana.svg": "d6622485dd0694adcd4ce360db34f0f17d7e88651484d5dd40d5ceafdc710a9d",
+    "country/gt.json": "da2b4859f3c414cc0a5b58d53ffef134d68cfeab4c56bf64a19247c43f13fa25",
+    "badges/country-gt.svg": "018511b75c8e595cb0ec8cba6f19c026386a16b4f8899ce2b42cdbd375f62aaf",
+    "badges/gt-opusmagna.svg": "6d7b0270422fb1af20e469bd0a52906c8ca322303bb70d57ca7eae3943f9aa99",
+    "journal/2707-9856.json": "dc6916aea4001175fbea710c2fb2f5a672adccf5309d181c3f9a762122d8affb",
+    "badges/gt-rcientifica.svg": "242265b23632b2b6b2e015bfc31f5468907b8d711fd92d1939ccf3b158b7b2ba",
+    "journal/2070-8246.json": "06d2dc8eb4b67a30f8421dc0c3c43aa9d51260ee50045246018e9d10d7d7eb54",
+    "badges/gt-medicina-ufm.svg": "069a3876d1f3753e7e70322704c5bb587171fc25ea19ee8ee8ab0d228eee899d",
+    "journal/2304-5329.json": "213ab8d69af802505edc7d0a523b8ba4a5c8227edf74f92718f8a11fb2c1c262",
+    "badges/gt-cunsurori.svg": "1238bf616c6b14776ad9c35ccb6af62c063fe6e2f0ebbb8f3a8d48fecbb1257e",
+    "journal/2313-786X.json": "1f3cdafebf3cb59ebe80015d370aeb17dd323cba30a70558839202e84b20dc54",
+    "badges/gt-psicologos.svg": "9743818d18329cb131a55eac4f1ce3765628b18296a364ab64d89800dfebbd90",
+    "journal/2225-0816.json": "1014df3c7cb665993c159744006e3b11efd98d26f0a69ffa6d97093b69ab1de6",
+    "badges/gt-revmed.svg": "5b1a6c7b2fd3a87c6d30299ace915c3def873bff6615eb4d7eda1959c7e0c824",
+    "journal/2074-7004.json": "f9f2e866066198dbe17b7e6b9ecb8e66f0b944aa3d35e7d78d885c60280b55ca",
+    "badges/gt-rcmv-udv.svg": "b317806f04954edfc653e1fde19d06b07f865d256bc884c8e42568d236591eab",
+    "journal/2958-9533.json": "9c078b3af33ed2c993eeceff70199dfe7289c10a0c3b520a2a75cf1eebcfb073"
   }
 }

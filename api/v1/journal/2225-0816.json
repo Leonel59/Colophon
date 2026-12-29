@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T22:49:05Z",
+  "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+  "country_code": "GT",
+  "badge_svg": "badges/gt-psicologos.svg",
+  "journal": {
+    "slug": "gt-psicologos",
+    "name": "Revista Psicólogos",
+    "repository_name_oai": "Revista Psicólogos",
+    "institution": "Colegio de Psicólogos de Guatemala",
+    "country_code": "GT",
+    "issn": "2225-0816",
+    "url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista",
+    "oai_url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 34,
+        "expires_at": "2027-02-02"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2023-04-08T19:08:11Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 4,
+      "dois_sample": [
+        "10.59205/rp.v9i24.5",
+        "10.59205/rp.v9i24",
+        "10.59205/rp.v9i24.5.g1",
+        "10.59205/rp.v7i20.6",
+        "10.59205/rp.v7i20"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-ND 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://ojs.colegiodepsicologos.org.gt/public/journals/1/cover_issue_35_es_ES.jpg"
+  }
+}

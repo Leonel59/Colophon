@@ -1,0 +1,101 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Guatemala (USAC + Portales Independientes)",
+  "verified_via": "OpenAlex (country_code:GT) + DOAJ + live OAI-PMH Identify scan (2026-12-29).",
+  "notes": {
+    "excluded_portals": [
+      {
+        "portal": "USAC-DIGI (revistas.usac.edu.gt)",
+        "reason": "Returned HTTP 500 Internal Server Error during live probe (2026-12-29)."
+      },
+      {
+        "portal": "Portal de Revistas de Guatemala (revistasguatemala.usac.edu.gt)",
+        "reason": "Read TimeoutError during live probe (2026-12-29)."
+      },
+      {
+        "portal": "USAC-SEP (sep.usac.edu.gt)",
+        "reason": "Expired TLS certificate (CERTIFICATE_VERIFY_FAILED) during live probe (2026-12-29)."
+      },
+      {
+        "portal": "Revista Fe y Libertad (revista.feylibertad.org)",
+        "reason": "Read TimeoutError during live probe (2026-12-29)."
+      },
+      {
+        "portal": "Editorial UDV (editorial.udv.edu.gt/index.php/EUDV)",
+        "reason": "Empty OJS container (0 OAI-PMH records returned)."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "slug": "gt-rcientifica",
+      "name": "Revista Científica",
+      "institution": "Universidad de San Carlos de Guatemala (USAC)",
+      "country_code": "GT",
+      "issn": "2070-8246",
+      "url": "https://rcientifica.usac.edu.gt/index.php/revista",
+      "oai_url": "https://rcientifica.usac.edu.gt/index.php/revista/oai",
+      "host_type": "usac"
+    },
+    {
+      "slug": "gt-revmed",
+      "name": "Revista Médica (Colegio de Médicos y Cirujanos de Guatemala)",
+      "institution": "Colegio de Médicos y Cirujanos de Guatemala",
+      "country_code": "GT",
+      "issn": "2074-7004",
+      "url": "https://revistamedicagt.org/index.php/RevMedGuatemala",
+      "oai_url": "https://revistamedicagt.org/index.php/RevMedGuatemala/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "gt-psicologos",
+      "name": "Revista Psicólogos",
+      "institution": "Colegio de Psicólogos de Guatemala",
+      "country_code": "GT",
+      "issn": "2225-0816",
+      "url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista",
+      "oai_url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "gt-cunsurori",
+      "name": "Revista Naturaleza, Sociedad y Ambiente",
+      "institution": "USAC — Centro Universitario de Sur Oriente (CUNSURORI)",
+      "country_code": "GT",
+      "issn": "2313-786X",
+      "url": "https://revistacunsurori.com/index.php/revista",
+      "oai_url": "https://revistacunsurori.com/index.php/revista/oai",
+      "host_type": "usac"
+    },
+    {
+      "slug": "gt-opusmagna",
+      "name": "Opus Magna Constitucional",
+      "institution": "Corte de Constitucionalidad de Guatemala",
+      "country_code": "GT",
+      "issn": "2707-9856",
+      "url": "https://opusmagna.cc.gob.gt/index.php/revista",
+      "oai_url": "https://opusmagna.cc.gob.gt/index.php/revista/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "gt-rcmv-udv",
+      "name": "Revista de Ciencias Médicas y de la Vida",
+      "institution": "Universidad Da Vinci de Guatemala (UDV)",
+      "country_code": "GT",
+      "issn": "2958-9533",
+      "url": "https://editorial.udv.edu.gt/index.php/RCMV",
+      "oai_url": "https://editorial.udv.edu.gt/index.php/RCMV/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "gt-medicina-ufm",
+      "name": "Revista de la Facultad de Medicina",
+      "institution": "Universidad Francisco Marroquín (UFM)",
+      "country_code": "GT",
+      "issn": "2304-5329",
+      "url": "https://revista-medicina.ufm.edu/index.php/revista",
+      "oai_url": "https://revista-medicina.ufm.edu/index.php/revista/oai",
+      "host_type": "independent"
+    }
+  ]
+}

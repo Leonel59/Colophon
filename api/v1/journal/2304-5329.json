@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T22:49:05Z",
+  "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+  "country_code": "GT",
+  "badge_svg": "badges/gt-medicina-ufm.svg",
+  "journal": {
+    "slug": "gt-medicina-ufm",
+    "name": "Revista de la Facultad de Medicina",
+    "repository_name_oai": "Revista de la Facultad de Medicina",
+    "institution": "Universidad Francisco Marroquín (UFM)",
+    "country_code": "GT",
+    "issn": "2304-5329",
+    "url": "https://revista-medicina.ufm.edu/index.php/revista",
+    "oai_url": "https://revista-medicina.ufm.edu/index.php/revista/oai",
+    "http_status": 200,
+    "score": 85,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 68,
+        "expires_at": "2027-03-08"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2022-03-03T14:57:10Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_biblat",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.37345/23045329.v1i23.67",
+        "10.37345/23045329.v1i23.57",
+        "10.37345/23045329.v1i22.51",
+        "10.37345/23045329.v1i22.45",
+        "10.37345/23045329.v1i20.38"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": [
+        "LOCKSS"
+      ]
+    },
+    "host_type": "independent",
+    "cover_url": "https://revista-medicina.ufm.edu/public/journals/1/cover_issue_44_es.jpg"
+  }
+}
