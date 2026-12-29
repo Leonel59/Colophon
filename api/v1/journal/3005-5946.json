@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-si.svg",
+  "journal": {
+    "slug": "ues-si",
+    "name": "Revista Salud Integral",
+    "repository_name_oai": "Revista Salud Integral",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "3005-5946",
+    "url": "https://revistas.ues.edu.sv/index.php/si",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/si/oai",
+    "http_status": 200,
+    "score": 65,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2025-09-11T15:41:10Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "oai_openaire_jats",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [
+        "10.5281/zenodo.8256556",
+        "10.5281/zenodo.8256605",
+        "10.5281/zenodo.8256626",
+        "10.5281/zenodo.8256663",
+        "10.5281/zenodo.8256502"
+      ],
+      "orcids_detected_oai": 28,
+      "orcids_detected_oai_alt": 28,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 13,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/16/cover_issue_517_es.jpg"
+  }
+}

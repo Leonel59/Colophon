@@ -1985,6 +1985,8 @@
             <a href="?country=cr" id="swCR" style="color:inherit;text-decoration:none;opacity:0.65;">CR</a>
             <span aria-hidden="true" style="opacity:0.4;">·</span>
             <a href="?country=gt" id="swGT" style="color:inherit;text-decoration:none;opacity:0.65;">GT</a>
+            <span aria-hidden="true" style="opacity:0.4;">·</span>
+            <a href="?country=sv" id="swSV" style="color:inherit;text-decoration:none;opacity:0.65;">SV</a>
           </span>
         </span>
       </div>
@@ -2093,32 +2095,22 @@
     </p>
   </section>
 
-  <!-- Regional Comparison (HN vs CR) + 6-axis SVG Radar + Static API SHA-256 -->
+  <!-- Regional Comparison (all live countries) + 6-axis SVG Radar + Static API SHA-256 -->
   <section class="cmp-sec" id="cmpSection" style="display:none;">
     <div class="table-head" style="margin-bottom:14px;">
       <div>
-        <h2 id="cmpHeading">Comparativa Regional · Honduras vs Costa Rica</h2>
+        <h2 id="cmpHeading">Comparativa Regional · Centroamérica</h2>
         <div class="meta" id="cmpMeta">Cargando desde <code>api/v1/index.json</code> (SHA-256 verificable)...</div>
       </div>
     </div>
     <div class="cmp-card">
       <div class="cmp-radar-wrap">
-        <svg class="cmp-radar" id="cmpRadarSvg" viewBox="0 0 320 300" role="img" aria-label="Radar de 6 ejes comparando Honduras y Costa Rica"></svg>
-        <div class="cmp-legend">
-          <span><i style="background:var(--accent);"></i>Honduras (HN)</span>
-          <span><i style="background:#1f7a53;"></i>Costa Rica (CR)</span>
-        </div>
+        <svg class="cmp-radar" id="cmpRadarSvg" viewBox="0 0 320 300" role="img" aria-label="Radar de 6 ejes comparando países de Centroamérica"></svg>
+        <div class="cmp-legend" id="cmpLegend" style="flex-wrap:wrap;justify-content:center;gap:10px 14px;"></div>
       </div>
-      <div>
+      <div style="overflow-x:auto;">
         <table class="cmp-tbl">
-          <thead>
-            <tr>
-              <th id="cmpThSignal">Señal técnica</th>
-              <th>HN (n=29)</th>
-              <th>CR (n=62)</th>
-              <th>Δ (CR−HN)</th>
-            </tr>
-          </thead>
+          <thead id="cmpHead"></thead>
           <tbody id="cmpBody"></tbody>
         </table>
         <div class="cmp-badges" id="cmpBadges"></div>
@@ -2463,6 +2455,16 @@
         aggregatedUrl: null,
         sourceLabel: "USAC · Indep.",
         sourceUrl: "https://rcientifica.usac.edu.gt"
+      },
+      sv: {
+        code: "SV",
+        name: "El Salvador",
+        snapshotUrl: "../data/snapshots/journals_sv.json",
+        articlesUrl: "../data/snapshots/articles_sv.json",
+        historyUrl: null,
+        aggregatedUrl: null,
+        sourceLabel: "UES · UCA · SV",
+        sourceUrl: "https://revistas.ues.edu.sv"
       }
     };
     const ACTIVE_COUNTRY = (() => {
@@ -2638,16 +2640,20 @@
       document.getElementById("themeBtn").textContent = document.body.classList.contains("dark") ? t.light : t.dark;
       const isCR = ACTIVE_COUNTRY === "cr";
       const isGT = ACTIVE_COUNTRY === "gt";
+      const isSV = ACTIVE_COUNTRY === "sv";
       const swHN = document.getElementById("swHN");
       const swCR = document.getElementById("swCR");
       const swGT = document.getElementById("swGT");
-      if (swHN && swCR && swGT) {
+      const swSV = document.getElementById("swSV");
+      if (swHN && swCR && swGT && swSV) {
         swHN.style.opacity = ACTIVE_COUNTRY === "hn" ? "1" : "0.55";
         swHN.style.fontWeight = ACTIVE_COUNTRY === "hn" ? "700" : "500";
         swCR.style.opacity = isCR ? "1" : "0.55";
         swCR.style.fontWeight = isCR ? "700" : "500";
         swGT.style.opacity = isGT ? "1" : "0.55";
         swGT.style.fontWeight = isGT ? "700" : "500";
+        swSV.style.opacity = isSV ? "1" : "0.55";
+        swSV.style.fontWeight = isSV ? "700" : "500";
       }
       document.getElementById("heroLead").innerHTML = isCR
         ? (LANG === "en"
@@ -2657,7 +2663,11 @@
           ? (LANG === "en"
             ? `Open technical audit of <strong>Guatemala</strong> OJS scientific journals (USAC, UFM, UDV &amp; independent portals): real covers, live OAI-PMH articles, and reproducible evidence. Central USAC portals with active outages or expired TLS are transparently documented.`
             : `Auditoría técnica abierta de revistas científicas OJS de <strong>Guatemala</strong> (USAC, UFM, UDV y portales independientes): portadas reales, artículos OAI-PMH en vivo y evidencia reproducible. Los portales centrales con caída o TLS vencido quedan documentados.`)
-          : t.hero_lead;
+          : isSV
+            ? (LANG === "en"
+              ? `Open technical audit of <strong>El Salvador</strong> OJS scientific journals (UES, UCA, CAMJOL &amp; independent portals): 32/32 official covers, 297 live articles, and objective compliance evidence.`
+              : `Auditoría técnica abierta de revistas científicas OJS de <strong>El Salvador</strong> (UES, UCA, CAMJOL y portales independientes): 32/32 portadas oficiales, 297 artículos en vivo y evidencia objetiva.`)
+            : t.hero_lead;
       document.getElementById("heroHint").textContent = t.hero_hint;
       document.getElementById("fAll").textContent = t.f_all;
       document.getElementById("fAlta").textContent = t.f_alta;
@@ -2669,7 +2679,7 @@
       document.getElementById("fIndep").textContent = t.f_indep;
       ["fUnah", "fOther", "fCamjol", "fIndep"].forEach((id) => {
         const el = document.getElementById(id);
-        if (el) el.style.display = (isCR || isGT) ? "none" : "";
+        if (el) el.style.display = (isCR || isGT || isSV) ? "none" : "";
       });
       ["fUcr", "fTec"].forEach((id) => {
         const el = document.getElementById(id);
@@ -2697,9 +2707,13 @@
           ? (LANG === "en"
             ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · GUATEMALA"
             : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · GUATEMALA")
-          : (LANG === "en"
-            ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
-            : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS");
+          : isSV
+            ? (LANG === "en"
+              ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · EL SALVADOR"
+              : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · EL SALVADOR")
+            : (LANG === "en"
+              ? "COLOPHON · OPEN JOURNAL HEALTH INDEX · HONDURAS"
+              : "COLOPHON · ÍNDICE DE SALUD EDITORIAL · HONDURAS");
       document.getElementById("artSearch").placeholder = t.search_ph;
       document.getElementById("hOrcidBox").textContent = t.h_orcid;
       document.getElementById("hChecksBox").textContent = t.h_checks;
@@ -2720,7 +2734,11 @@
           ? (LANG === "en"
             ? "Covers and live articles linked from official portals (USAC, UFM, UDV & GT)"
             : "Portadas y artículos reales enlazados desde sus portales oficiales (USAC, UFM, UDV y GT)")
-          : t.m_foot;
+          : isSV
+            ? (LANG === "en"
+              ? "Covers and live articles linked from official portals (UES, UCA, CAMJOL & SV)"
+              : "Portadas y artículos reales enlazados desde sus portales oficiales (UES, UCA, CAMJOL y SV)")
+            : t.m_foot;
       document.getElementById("aboutTitle").textContent = t.ab_title;
       document.getElementById("aboutLead").textContent = t.ab_lead;
       document.getElementById("abRubricH").textContent = t.ab_rubric;
@@ -2794,6 +2812,8 @@
       if (j.host_type === "ucr") return "UCR (OJS)";
       if (j.host_type === "tec") return "TEC (OJS)";
       if (j.host_type === "usac") return "USAC (OJS)";
+      if (j.host_type === "ues") return "UES (OJS)";
+      if (j.host_type === "uca") return "UCA (OJS)";
       if (j.host_type === "independent") return "Portal Independiente (OJS)";
       return "CAMJOL (OJS)";
     }
@@ -4310,7 +4330,7 @@
       { code: "HN", name: "Honduras", live: true, query: "./" },
       { code: "CR", name: "Costa Rica", live: true, query: "?country=cr" },
       { code: "GT", name: "Guatemala", live: true, query: "?country=gt" },
-      { code: "SV", name: "El Salvador", live: false },
+      { code: "SV", name: "El Salvador", live: true, query: "?country=sv" },
       { code: "NI", name: "Nicaragua", live: false },
       { code: "PA", name: "Panamá", live: false }
     ];
@@ -4325,7 +4345,7 @@
       titleEl.className = `intro-title c-${c.code}`;
       const pillEl = document.getElementById("introLivePill");
       pillEl.className = `intro-live-pill${c.live ? "" : " soon"}`;
-      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : c.code === "GT" ? "2026-12-29" : "2026-12-23");
+      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : (c.code === "GT" || c.code === "SV") ? "2026-12-29" : "2026-12-23");
       pillEl.innerHTML = `<i class="intro-live-dot"></i> ${c.live
         ? (isEn ? `Active index · Snapshot ${snapDate}` : `Índice activo · Corte ${snapDate}`)
         : (isEn ? "Coming soon · In preparation" : "Próximamente · En preparación")}`;
@@ -4338,9 +4358,13 @@
             ? (isEn
               ? "Open technical audit of Guatemalan OJS scientific journals (USAC, UFM, UDV & independent portals) with real covers, live articles, and documented portal outages."
               : "Auditoría técnica abierta de revistas científicas OJS de Guatemala (USAC, UFM, UDV e independientes) con portadas reales, artículos en vivo y caídas documentadas.")
-            : (isEn
-              ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
-              : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
+            : c.code === "SV"
+              ? (isEn
+                ? "Open technical audit of Salvadoran OJS scientific journals (UES, UCA, CAMJOL & independent portals) with 32/32 official covers and 297 live articles."
+                : "Auditoría técnica abierta de revistas científicas OJS de El Salvador (UES, UCA, CAMJOL e independientes) con 32/32 portadas oficiales y 297 artículos en vivo.")
+              : (isEn
+                ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
+                : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
         : (isEn
           ? `Reserved chapter for OJS scientific journals in ${c.name}. No scores or counts are published until audited live.`
           : `Capítulo reservado para revistas científicas OJS de ${c.name}. No se publican puntajes ni conteos hasta auditar en vivo.`);
@@ -4348,9 +4372,9 @@
         ? (isEn ? `Enter ${c.name} →` : `Entrar a ${c.name} →`)
         : (isEn ? `Propose ${c.code} journal →` : `Proponer revista ${c.code} →`);
       document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
-      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : c.code === "GT" ? 7 : 29)) : "—";
-      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : c.code === "GT" ? "76.4" : "80.9")) : "—";
-      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : c.code === "GT" ? String(cs?.arts ?? 70) : String(cs?.arts ?? 271)) : "—";
+      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : c.code === "GT" ? 7 : c.code === "SV" ? 32 : 29)) : "—";
+      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : c.code === "GT" ? "76.4" : c.code === "SV" ? "65.4" : "80.9")) : "—";
+      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : c.code === "GT" ? String(cs?.arts ?? 70) : c.code === "SV" ? String(cs?.arts ?? 297) : String(cs?.arts ?? 271)) : "—";
       document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas OJS";
       document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Promedio / 100";
       document.getElementById("introStatArtsLbl").textContent = c.code === "CR"
@@ -4422,6 +4446,15 @@
             { src: "../assets/covers/gt-opusmagna.webp", alt: "Opus Magna" },
             { src: "../assets/covers/gt-rcientifica.webp", alt: "Revista Científica" },
             { src: "../assets/covers/gt-medicina-ufm.webp", alt: "Medicina UFM" }
+          ]
+        },
+        SV: {
+          title: "Top SV · 90 / 90 / 90",
+          cap: "CTI-FIA · DIÁ-LOGOS · PANORAMA",
+          covers: [
+            { src: "../assets/covers/ues-cti-fia.webp", alt: "CTI-FIA UES" },
+            { src: "../assets/covers/sv-udb-dl.webp", alt: "Diá-logos UDB" },
+            { src: "../assets/covers/sv-unab-panorama.webp", alt: "Panorama UNAB" }
           ]
         }
       };
@@ -4551,22 +4584,31 @@
     function renderComparison(idx) {
       const sec = document.getElementById("cmpSection");
       const svg = document.getElementById("cmpRadarSvg");
+      const thead = document.getElementById("cmpHead");
       const tbody = document.getElementById("cmpBody");
+      const legend = document.getElementById("cmpLegend");
       const badges = document.getElementById("cmpBadges");
       const hashEl = document.getElementById("cmpHash");
-      if (!sec || !svg || !tbody || !idx?.countries?.length) return;
-      const hn = idx.countries.find((c) => c.code === "HN");
-      const cr = idx.countries.find((c) => c.code === "CR");
-      if (!hn || !cr) return;
+      if (!sec || !svg || !tbody || !thead || !idx?.countries?.length) return;
+      const list = idx.countries;
       sec.style.display = "";
       const isEn = LANG === "en";
       document.getElementById("cmpHeading").textContent = isEn
-        ? "Regional Comparison · Honduras vs Costa Rica"
-        : "Comparativa Regional · Honduras vs Costa Rica";
+        ? `Regional Comparison · Central America (${list.length} countries)`
+        : `Comparativa Regional · Centroamérica (${list.length} países)`;
       document.getElementById("cmpMeta").innerHTML = isEn
         ? `Static public API <code>api/v1/index.json</code> · ${idx.journals_total} live-audited journals · ${Object.keys(idx.checksums_sha256 || {}).length} SHA-256 checksums.`
         : `API pública estática <code>api/v1/index.json</code> · ${idx.journals_total} revistas auditadas en vivo · ${Object.keys(idx.checksums_sha256 || {}).length} hashes SHA-256.`;
-      document.getElementById("cmpThSignal").textContent = isEn ? "Technical signal" : "Señal técnica";
+
+      const COLORS = {
+        HN: { stroke: "#e8983e", fill: "rgba(232,152,62,0.16)" },
+        CR: { stroke: "#22a571", fill: "rgba(34,165,113,0.16)" },
+        GT: { stroke: "#4a90e2", fill: "rgba(74,144,226,0.14)" },
+        SV: { stroke: "#9b6bff", fill: "rgba(155,107,255,0.14)" },
+        NI: { stroke: "#e05a6d", fill: "rgba(224,90,109,0.14)" },
+        PA: { stroke: "#20b2aa", fill: "rgba(32,178,170,0.14)" }
+      };
+      const colFor = (code) => COLORS[code] || { stroke: "var(--accent)", fill: "rgba(166,87,18,0.14)" };
 
       const axes = [
         { k: "ssl", label: "SSL / TLS" },
@@ -4577,7 +4619,7 @@
         { k: "preservation", label: isEn ? "Preservation" : "Preservación" }
       ];
 
-      // Pure 6-axis SVG radar (lightweight, zero canvas/GPU bloat)
+      // Pure 6-axis SVG radar for ALL live countries
       const cx = 160, cy = 148, rMax = 96;
       const pt = (i, pct) => {
         const ang = (-Math.PI / 2) + (i * (2 * Math.PI) / 6);
@@ -4594,29 +4636,41 @@
       }).join("");
       svg.innerHTML = [25, 50, 75, 100].map((lv) => `<polygon points="${ring(lv)}" fill="none" stroke="var(--line)" stroke-width="1"/>`).join("")
         + spokes
-        + `<polygon points="${poly(hn)}" fill="rgba(166,87,18,0.22)" stroke="var(--accent)" stroke-width="2"/>`
-        + `<polygon points="${poly(cr)}" fill="rgba(31,122,83,0.20)" stroke="#1f7a53" stroke-width="2"/>`;
+        + list.map((c) => {
+          const st = colFor(c.code);
+          return `<polygon points="${poly(c)}" fill="${st.fill}" stroke="${st.stroke}" stroke-width="2"/>`;
+        }).join("");
 
-      const deltaFmt = (d) => {
-        const v = Number(d.toFixed(1));
-        const col = v > 0 ? "var(--ok)" : v < 0 ? "var(--bad)" : "var(--muted)";
-        return `<span style="color:${col};font-weight:700;">${v > 0 ? "+" : ""}${v.toFixed(1)}</span>`;
-      };
-      const avgRow = `<tr><td><strong>${isEn ? "Average / 100" : "Promedio / 100"}</strong></td><td><strong>${hn.average_score.toFixed(1)}</strong></td><td><strong>${cr.average_score.toFixed(1)}</strong></td><td>${deltaFmt(cr.average_score - hn.average_score)}</td></tr>`;
-      tbody.innerHTML = avgRow + axes.map((a) => {
-        const hp = hn.axes?.[a.k]?.pct ?? 0;
-        const cp = cr.axes?.[a.k]?.pct ?? 0;
-        return `<tr><td>${esc(a.label)}</td><td>${hp.toFixed(1)}%</td><td>${cp.toFixed(1)}%</td><td>${deltaFmt(cp - hp)}</td></tr>`;
-      }).join("");
+      if (legend) {
+        legend.innerHTML = list.map((c) =>
+          `<span><i style="background:${colFor(c.code).stroke};"></i>${esc(c.name)} (${esc(c.code)})</span>`
+        ).join("");
+      }
+
+      thead.innerHTML = `<tr><th>${isEn ? "Technical signal" : "Señal técnica"}</th>`
+        + list.map((c) => `<th>${esc(c.code)} (n=${c.journals_audited})</th>`).join("")
+        + `</tr>`;
+
+      const avgRow = `<tr><td><strong>${isEn ? "Average / 100" : "Promedio / 100"}</strong></td>`
+        + list.map((c) => `<td><strong>${c.average_score.toFixed(1)}</strong></td>`).join("")
+        + `</tr>`;
+      tbody.innerHTML = avgRow + axes.map((a) =>
+        `<tr><td>${esc(a.label)}</td>`
+        + list.map((c) => `<td>${(c.axes?.[a.k]?.pct ?? 0).toFixed(1)}%</td>`).join("")
+        + `</tr>`
+      ).join("");
 
       if (badges) {
-        badges.innerHTML = `<a href="../api/v1/country/hn.json" target="_blank" rel="noopener noreferrer"><img src="../api/v1/badges/country-hn.svg" alt="Colophon HN"/></a>`
-          + `<a href="../api/v1/country/cr.json" target="_blank" rel="noopener noreferrer"><img src="../api/v1/badges/country-cr.svg" alt="Colophon CR"/></a>`;
+        badges.innerHTML = list.map((c) => {
+          const lc = c.code.toLowerCase();
+          return `<a href="../api/v1/country/${lc}.json" target="_blank" rel="noopener noreferrer"><img src="../api/v1/badges/country-${lc}.svg" alt="Colophon ${esc(c.code)}"/></a>`;
+        }).join("");
       }
       if (hashEl) {
-        hashEl.innerHTML = `SHA-256 HN: <code>${esc((hn.sha256 || "").slice(0, 16))}…</code> · <a href="../api/v1/country/hn.json" target="_blank" rel="noopener noreferrer">country/hn.json ↗</a><br>`
-          + `SHA-256 CR: <code>${esc((cr.sha256 || "").slice(0, 16))}…</code> · <a href="../api/v1/country/cr.json" target="_blank" rel="noopener noreferrer">country/cr.json ↗</a><br>`
-          + `${isEn ? "Full manifest:" : "Manifiesto completo:"} <a href="../api/v1/index.json" target="_blank" rel="noopener noreferrer">api/v1/index.json ↗</a>`;
+        hashEl.innerHTML = list.map((c) => {
+          const lc = c.code.toLowerCase();
+          return `SHA-256 ${esc(c.code)}: <code>${esc((c.sha256 || "").slice(0, 16))}…</code> · <a href="../api/v1/country/${lc}.json" target="_blank" rel="noopener noreferrer">country/${lc}.json ↗</a>`;
+        }).join("<br>") + `<br>${isEn ? "Full manifest:" : "Manifiesto completo:"} <a href="../api/v1/index.json" target="_blank" rel="noopener noreferrer">api/v1/index.json ↗</a>`;
       }
     }
 

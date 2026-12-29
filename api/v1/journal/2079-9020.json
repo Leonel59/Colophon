@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/sv-usam-masferrer.svg",
+  "journal": {
+    "slug": "sv-usam-masferrer",
+    "name": "Masferrer Investiga",
+    "repository_name_oai": "Masferrer Investiga",
+    "institution": "Universidad Salvadoreña Alberto Masferrer (USAM)",
+    "country_code": "SV",
+    "issn": "2079-9020",
+    "url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga",
+    "oai_url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 42,
+        "expires_at": "2027-02-09"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2025-05-31T17:28:51Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.65880/nr86ps72",
+        "10.65880/bzrrrb12",
+        "10.65880/kej7e588",
+        "10.65880/xfq3b478",
+        "10.65880/ce83ky84"
+      ],
+      "orcids_detected_oai": 42,
+      "orcids_detected_oai_alt": 42,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistas.usam.edu.sv/public/journals/1/cover_issue_18_es.jpg"
+  }
+}

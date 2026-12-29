@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-launiversidad.svg",
+  "journal": {
+    "slug": "ues-launiversidad",
+    "name": "La Universidad",
+    "repository_name_oai": "La Universidad",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "0009-0008",
+    "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "warn",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-10-21T15:48:51Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "oai_openaire_jats",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.66778/lu.e02v07ed02.01",
+        "10.66778/lu.e02v07ed02.02",
+        "10.66778/lu.e02v07ed02.03",
+        "10.66778/lu.e02v07ed02.04",
+        "10.66778/lu.e02v07ed02.05"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 7,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/2/cover_issue_534_es.jpg"
+  }
+}

@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "built_at": "2026-12-29T22:51:47Z",
+  "built_at": "2026-12-29T23:17:59Z",
   "base_url": "https://colofon.me/api/v1/",
   "hash_algorithm": "sha256",
-  "countries_count": 3,
-  "journals_total": 98,
-  "issn_endpoints_count": 94,
+  "countries_count": 4,
+  "journals_total": 130,
+  "issn_endpoints_count": 124,
   "countries": [
     {
       "code": "HN",
@@ -135,6 +135,49 @@
           "pct": 28.6
         }
       }
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "endpoint": "country/sv.json",
+      "badge": "badges/country-sv.svg",
+      "generated_at": "2026-12-29T23:11:24Z",
+      "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+      "sha256": "cd6c390b93705429dc6012629a36289b0e2fad7f8ce0fa4c6c51eccbd4f9fb1a",
+      "journals_audited": 32,
+      "average_score": 65.4,
+      "axes": {
+        "ssl": {
+          "ok": 32,
+          "total": 32,
+          "pct": 100.0
+        },
+        "oai": {
+          "ok": 29,
+          "total": 32,
+          "pct": 90.6
+        },
+        "doi": {
+          "ok": 15,
+          "total": 32,
+          "pct": 46.9
+        },
+        "orcid": {
+          "ok": 13,
+          "total": 32,
+          "pct": 40.6
+        },
+        "license": {
+          "ok": 21,
+          "total": 32,
+          "pct": 65.6
+        },
+        "preservation": {
+          "ok": 1,
+          "total": 32,
+          "pct": 3.1
+        }
+      }
     }
   ],
   "checksums_sha256": {
@@ -241,7 +284,7 @@
     "badges/ucr-rpsm.svg": "2872094198d4fc1b8631c880eb4338dd9f2163bbde069e475ecba4e1e3368972",
     "journal/2010-2022.json": "d41f665a1e54571430edd84d843096a3b8649f9cdf36a310e108676b7d8028f9",
     "badges/ucr-reconomicas.svg": "afbc851f94cdb7cf746886400eae4dbb8028dc9d92be7af7c2f221c1c9d4689d",
-    "journal/2010-2024.json": "51ac94e1e0723c0ea0d5901b1cc63c5258f6d51ba8df586ae8eb3b6949eab4be",
+    "journal/2010-2024.json": "19c1004c5ed8ac78fc7a07a07a65d69456d53deb1e702558e47c87da0f493fd4",
     "badges/ucr-rjuridicas.svg": "96c7a925aaffe5756c46e0857a03d6dd86ee3592c5839c050a8ff51ebadcd72d",
     "journal/0034-7787.json": "dc9f4820b521e622461b9e51f2e69a0e460a31b28bcf9b9642622713fe7d4670",
     "badges/ucr-rsociales.svg": "a3494b54322fc71701e21a7999ed30d6249ed634ad7df1cafb058272315f9d39",
@@ -334,6 +377,69 @@
     "badges/gt-revmed.svg": "5b1a6c7b2fd3a87c6d30299ace915c3def873bff6615eb4d7eda1959c7e0c824",
     "journal/2074-7004.json": "f9f2e866066198dbe17b7e6b9ecb8e66f0b944aa3d35e7d78d885c60280b55ca",
     "badges/gt-rcmv-udv.svg": "b317806f04954edfc653e1fde19d06b07f865d256bc884c8e42568d236591eab",
-    "journal/2958-9533.json": "9c078b3af33ed2c993eeceff70199dfe7289c10a0c3b520a2a75cf1eebcfb073"
+    "journal/2958-9533.json": "9c078b3af33ed2c993eeceff70199dfe7289c10a0c3b520a2a75cf1eebcfb073",
+    "country/sv.json": "cd6c390b93705429dc6012629a36289b0e2fad7f8ce0fa4c6c51eccbd4f9fb1a",
+    "badges/country-sv.svg": "f2810f64c58e39546493e74305ca182f395d1f6f0120af7f3e1401e784f213e4",
+    "badges/sv-udb-dl.svg": "92c8e37328a1a814720e2a059d1d584b95079c83c21b7c34bc08f96d8fb1b306",
+    "journal/1996-1642.json": "6abd4ab62f5c642b55f874f2eff460d200a86ea402b72ac69825ea61b0a55146",
+    "badges/sv-unab-panorama.svg": "ece28677e96832555beb8ab21e1a124b90d54b2937b1321ae254fcf91c0e16ca",
+    "journal/2957-6849.json": "5eb7d956b3a47abe6a1cd8891d13b12e2c0bf1b0dd41cfe0f5823b2b71ce1900",
+    "badges/ues-cti-fia.svg": "86bdfa0403484df995d3bd13c48bc4659f3398e2dffb130a10a2718b50a95f96",
+    "journal/3136-635X.json": "44d37077f7d04575fc713daf7c97836b5eacac2d4570e1af78126f3856a575b1",
+    "badges/ues-launiversidad.svg": "08688d653c228f593a162ba05686b7a8b2d33e7093d5043f98ea27b78abd7705",
+    "journal/0009-0008.json": "c4c386b5e35ad164c28d4e8f800ac319ad3a506ff740cf34241dd9b090d00b37",
+    "badges/sv-usam-masferrer.svg": "04f9df6dfd13b624fcfe0d959ede9a232af80fed658aeb5f13c8d452b4e0103c",
+    "journal/2079-9020.json": "178a09eae037059c8be5b11801d20babb17e402653f08b2c08984eef8ee37adf",
+    "badges/ues-agrociencia.svg": "540fb1dd0980f8e0e4aaa8b8e9160b9c4bcea3d1022f98cfa75806a5cdcd8b58",
+    "journal/2522-6509.json": "6a295fabfff1eac9bf5f06abbf1cdd725ab0210bc1a7bae282fa586fe27a0d20",
+    "badges/ues-reinter.svg": "a5ade02377f3da12b85f703854cc07e12016e1b7a33944bd6c49c9522af7439a",
+    "journal/2000-2025.json": "6478be401352a3de9eaf3ac992c7a52ca813e99eaf0780bff5a95dfe1e9ef465",
+    "badges/uca-eca.svg": "c3c9fedfef41f456a6801aa65344f31aa5e3354411aa57f83c62052edc94debe",
+    "journal/1880-1944.json": "f8b97e79de5bfbfd27e73677c4fc79a8e37dd6782b53a92759fc47e3c1a5a28f",
+    "badges/uca-ilia.svg": "433107c06c149059438ba3946cbe0a4ab5f0c571b04e62781cd12e7feb343196",
+    "journal/3078-2759.json": "006b9aeaeff87ecd6c4f48bffd3966f8e301d2f91c5f98561307e180ea75971f",
+    "badges/uca-iuca.svg": "a853526db310509f4aebda8369c890619a6a56ad7278f4218219e797cbc35ad1",
+    "journal/2789-4061.json": "4d590c169b470419b28e79239e210d729a8362ea1bfa2ad3a05ab33c1df928c7",
+    "badges/uca-proceso.svg": "a35136b583a66809218889c474d81e7c238ab11ad12f18f7e53a28a4cf53dd96",
+    "journal/2959-071X.json": "ddfb1d26aa93490903e0493d20be903ebfe598cac482c79e7226b73ea1b93608",
+    "badges/uca-reuca.svg": "a320ccc46f360941f876dece69e7181fe5bac019db4ba0666c3eed4fbbdf7c59",
+    "journal/2789-2689.json": "0c20f62ec08ee3604643478335e07c62a394237dbd2c9a876222c4ad28572b63",
+    "badges/uca-realidad.svg": "9f30344c86dd2cdb0847d017b691f1af73656fae58fd5bfcfe05dc441acf84ba",
+    "journal/2520-0526.json": "8893e09cbd71f7def6040e5755454fe379eaffbc4f525b633a0ac3525e4c48c1",
+    "badges/ues-revder.svg": "be4d166d9209deb4504b2b224ae5c881f78ab8883296c156bf5f6752b42255ab",
+    "journal/2411-1465.json": "6d0bfda1902f56460e4e27b3162155230da456f166b23b947f6dfa49d3a8bde5",
+    "badges/sv-camjol-ryr.svg": "1962b1b0cb123512f75978baf3eb1376d7cb96e0a0b497a110e9881a643c8f7a",
+    "journal/1992-6510.json": "385797e3b87b7067f91d3238d0d77dcde4bf86223189fc3180d2f29ad9fba69a",
+    "badges/sv-uso-integracion.svg": "45eb5f6ca83972a0e1b00e0b9df16503fbeb16a32e7f0c456fc0ab1d233c5f86",
+    "journal/2309-4516.json": "4a427c1848de92e86de6f4de4b5d645e1e24fcf26d57d15b02bb45ac566c6274",
+    "badges/ues-rce.svg": "b71d8600fd29a100542c71718262ac60d25470ff5525e7f8065dab731b42109c",
+    "journal/3007-0635.json": "74e0e647b08a96494e03027dbc422e103c86e402a8da68617a4a78178cb3b235",
+    "badges/ues-aqc.svg": "1d960f6888735dee9ec3992b9efe91951757b39d3d6b3840c0672ebe39a17917",
+    "journal/2960-2297.json": "fe3fc4c05efa962daa8a11612c93f3d6828948e6edc97f9531ccdc718c67d123",
+    "badges/ues-redised.svg": "9528b7dd15b0c2961672d26600613cb7a0d1f67776d90930649acfed6d75eb3d",
+    "journal/2958-0463.json": "027d356bdd606c1a43ff9e2db4f49c4bb711ce1177ede5ad709eeb21b8d5eb78",
+    "badges/ues-remi.svg": "5a6644b58aba63d26706173ae3ba8a30df000f685139c8972be935a41159ba25",
+    "journal/0000-0002.json": "210811ea3984bf3bd45e071bc4728b1994ca0ddd4c3ff516f1abb33993689e7a",
+    "badges/ues-si.svg": "03e5af7e639a268c73ba76084bea14793201c0d44c9225f6b59147aa9fb13a4f",
+    "journal/3005-5946.json": "750c34140ea325cc3704b4cb66db1246aa571341f022b189b54aea9445ff36d1",
+    "badges/uca-rlt.svg": "47c13a30756f35715784e30e6d907ff16fd52aeb2676d89e95129fea8b86a813",
+    "journal/2789-0406.json": "1c6eb42c5c0cb63802f90e206f0567707aed540d7996fe51fb78cc3b5f4222f1",
+    "badges/ues-conjsociologicas.svg": "ac6576975d42846009cb43284fa2e966a2e0c4df2bf00674ae2ca1901018d686",
+    "journal/2313-013X.json": "76976f684176faf2e127a3a0d7c4197208f66bf22fc8fb6ac1b85a681512182f",
+    "badges/ues-minerva.svg": "b3f57ddc99dd1f9d2043f25abe204075ef02d0eab3ff0393767ecf22583c9500",
+    "journal/2521-8794.json": "fbd1a28c8bb5c4028d09d028fe91adfaa82bc9147c0cacf65270737da8df1ee6",
+    "badges/sv-mh-abierta.svg": "2dab2d8878ef4af11c0a9e46d6b0bf9f9e1948359fabf25df58bc54641ad0a65",
+    "journal/1999-4044.json": "2f3aaad038e35a5c9b367eae11c7f93c44bcb4b1a60a6b160e09c8491fac8826",
+    "badges/uca-ases.svg": "a8dd11cb25189db5a170587b536ae653e8bb855bd2d5dcdf4465e3fbe3f18b2f",
+    "badges/sv-uped-csh.svg": "d5c1ed1ed1e3cda0946f184e33cba4e9f32e148b0fdd11aff1dd92aff3d7179c",
+    "journal/2958-1729.json": "5b1c26088066259d6c4ef4784675af60ecce9e5a6ef63f33f65b16d1ac0c93de",
+    "badges/ues-humanidades.svg": "be7c728c9860afd920daaf11d93047a9e71f569b00a77f930d35a677c4dfcf99",
+    "journal/1889-1906.json": "60366168d21d7e7182cb8779ef376b54b7b788450611591cec748ff467d90082",
+    "badges/ues-rj-ues.svg": "3629c38bfdedbed9560456f7032e8c08ac7d99d98e74043ad2ab3a51260db67a",
+    "journal/3078-6150.json": "7cee055aee392aa9ee34cece020f7ceefdca09d53ba271e0eaaf09c6e8e862e8",
+    "badges/ues-coyunec.svg": "cc3cd28c229289e455d04853903a228a3e1ebcba0798d2333cca3507911f9088",
+    "journal/2007-2013.json": "ddc0097eed66342126ceb4eab892f6dc7ba6075726f66ca8e400f9a306050076",
+    "badges/ues-comunicaciones.svg": "f1b66b0b1f18e83b4aef5c84e75d39ba51077b3fed6e0a3ea35c5358968b6143",
+    "badges/ues-rso.svg": "855c986bcb6a17cb500fba270a54176426aca542946c655dd8fd46ebebd0c1c6"
   }
 }

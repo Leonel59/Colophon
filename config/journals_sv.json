@@ -1,0 +1,332 @@
+{
+  "schema_version": "0.1.0",
+  "region": "El Salvador (UES + UCA + CAMJOL + Independientes)",
+  "verified_via": "OAI-PMH ListSets + Identify + OpenAlex/DOAJ live scan (2026-12-29).",
+  "notes": {
+    "host_breakdown": {
+      "ues": 17,
+      "uca": 8,
+      "camjol": 1,
+      "independent": 6
+    },
+    "excluded_portals": [
+      {
+        "portal": "redicces.org.sv (UDB repo)",
+        "reason": "Connection refused (WinError 10061) during probe."
+      },
+      {
+        "portal": "revistas.uees.edu.sv",
+        "reason": "DNS resolution failed (getaddrinfo failed) during probe."
+      },
+      {
+        "portal": "revistas.ufg.edu.sv",
+        "reason": "TLS certificate chain incomplete (unable to get local issuer certificate)."
+      },
+      {
+        "portal": "sv-camjol-reuca",
+        "reason": "Mirror duplicate of canonical uca-reuca (Realidad Empresarial, identical 75/100 score and cover)."
+      },
+      {
+        "portal": "uca-conia",
+        "reason": "Empty OJS container (0 OAI-PMH articles, no cover)."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "slug": "ues-launiversidad",
+      "name": "La Universidad",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-revder",
+      "name": "Revista Derecho",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/revder",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/revder/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-reinter",
+      "name": "Revista Relaciones Internacionales",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/reinter",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/reinter/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-minerva",
+      "name": "Revista Minerva",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/minerva",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/minerva/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-conjsociologicas",
+      "name": "Conjeturas Sociológicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/conjsociologicas",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/conjsociologicas/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-humanidades",
+      "name": "Revista Humanidades",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/humanidades",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/humanidades/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-cti-fia",
+      "name": "Revista Ciencia, Tecnología e Innovación en Ingeniería y Arquitectura (CTI-FIA)",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/cti-fia",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/cti-fia/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-si",
+      "name": "Revista Salud Integral",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/si",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/si/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-rj-ues",
+      "name": "Revista Jiboa",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/rj-ues",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rj-ues/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-aqc",
+      "name": "Revista de Divulgación Científica AQUACIENCIA",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/aqc",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/aqc/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-rce",
+      "name": "Revista Ciencias Económicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/rce",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rce/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-remi",
+      "name": "Revista Multidisciplinaria de Investigación",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/remi",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/remi/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-comunicaciones",
+      "name": "Revista Comunicaciones Científicas y Técnológicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/comunicaciones",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/comunicaciones/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-redised",
+      "name": "Revista Diálogo Interdisciplinario sobre Educación - REDISED",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/redised",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/redised/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-rso",
+      "name": "Revista Salvadoreña de Odontología",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/rso",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rso/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-agrociencia",
+      "name": "Revista Agrociencia",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/agrociencia",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/agrociencia/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "ues-coyunec",
+      "name": "El Salvador Coyuntura Económica",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "url": "https://revistas.ues.edu.sv/index.php/coyunec",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/coyunec/oai",
+      "host_type": "ues"
+    },
+    {
+      "slug": "uca-eca",
+      "name": "ECA: Estudios Centroamericanos",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/eca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/eca/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-ilia",
+      "name": "Investigaciones Latinoamericanas en Ingeniería y Arquitectura",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/ilia",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/ilia/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-realidad",
+      "name": "Realidad, Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/realidad",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/realidad/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-reuca",
+      "name": "Realidad Empresarial",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/reuca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/reuca/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-iuca",
+      "name": "Investigaciones UCA",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/iuca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/iuca/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-rlt",
+      "name": "Revista Latinoamericana de Teología",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/rlt",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/rlt/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-proceso",
+      "name": "Proceso",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/proceso",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/proceso/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "uca-ases",
+      "name": "Análisis Socioeconómico de El Salvador",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "url": "https://revistas.uca.edu.sv/index.php/ases",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/ases/oai",
+      "host_type": "uca"
+    },
+    {
+      "slug": "sv-camjol-ryr",
+      "name": "Realidad y Reflexión",
+      "institution": "Universidad Francisco Gavidia (UFG)",
+      "country_code": "SV",
+      "issn": "1992-6510",
+      "url": "https://camjol.info/index.php/RyR",
+      "oai_url": "https://camjol.info/index.php/RyR/oai",
+      "host_type": "camjol"
+    },
+    {
+      "slug": "sv-udb-dl",
+      "name": "Diá-logos",
+      "institution": "Universidad Don Bosco (UDB)",
+      "country_code": "SV",
+      "issn": "1996-1642",
+      "url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl",
+      "oai_url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "sv-unab-panorama",
+      "name": "Panorama UNAB",
+      "institution": "Universidad Dr. Andrés Bello (UNAB)",
+      "country_code": "SV",
+      "issn": "2957-6849",
+      "url": "https://revistas.unab.edu.sv/index.php/panoramaunab",
+      "oai_url": "https://revistas.unab.edu.sv/index.php/panoramaunab/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "sv-usam-masferrer",
+      "name": "Masferrer Investiga",
+      "institution": "Universidad Salvadoreña Alberto Masferrer (USAM)",
+      "country_code": "SV",
+      "issn": "2079-9020",
+      "url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga",
+      "oai_url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "sv-uso-integracion",
+      "name": "Revista Integración",
+      "institution": "Universidad de Sonsonate (USO)",
+      "country_code": "SV",
+      "issn": "2309-4516",
+      "url": "https://revistas.usonsonate.edu.sv/index.php/integracion",
+      "oai_url": "https://revistas.usonsonate.edu.sv/index.php/integracion/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "sv-mh-abierta",
+      "name": "Abierta Anuario de Investigación",
+      "institution": "Escuela de Comunicación Mónica Herrera",
+      "country_code": "SV",
+      "issn": "1999-4044",
+      "url": "https://revistaabierta.monicaherrera.edu.sv/index.php/abierta",
+      "oai_url": "https://revistaabierta.monicaherrera.edu.sv/index.php/abierta/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "sv-uped-csh",
+      "name": "Ciencias Sociales y Humanidades",
+      "institution": "Universidad Pedagógica de El Salvador (UPED)",
+      "country_code": "SV",
+      "issn": "2958-1729",
+      "url": "https://www.upedsociales.edu.sv/index.php/csh",
+      "oai_url": "https://www.upedsociales.edu.sv/index.php/csh/oai",
+      "host_type": "independent"
+    }
+  ]
+}

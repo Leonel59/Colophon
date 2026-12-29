@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/uca-eca.svg",
+  "journal": {
+    "slug": "uca-eca",
+    "name": "ECA: Estudios Centroamericanos",
+    "repository_name_oai": "ECA: Estudios Centroamericanos",
+    "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+    "country_code": "SV",
+    "issn": "1880-1944",
+    "url": "https://revistas.uca.edu.sv/index.php/eca",
+    "oai_url": "https://revistas.uca.edu.sv/index.php/eca/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 133,
+        "expires_at": "2027-05-11"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 25,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.51378/eca.v71i745.3178",
+        "10.51378/eca.v71i747.3200",
+        "10.51378/eca.v71i747.3201",
+        "10.51378/eca.v71i747.3202",
+        "10.51378/eca.v71i747.3203"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "uca",
+    "cover_url": "https://revistas.uca.edu.sv/public/journals/3/cover_issue_1416_es.jpg"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/uca-proceso.svg",
+  "journal": {
+    "slug": "uca-proceso",
+    "name": "Proceso",
+    "repository_name_oai": "Proceso",
+    "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+    "country_code": "SV",
+    "issn": "2959-071X",
+    "url": "https://revistas.uca.edu.sv/index.php/proceso",
+    "oai_url": "https://revistas.uca.edu.sv/index.php/proceso/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 133,
+        "expires_at": "2027-05-11"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 25,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.51378/p.v3i109.7486",
+        "10.51378/p.v3i109.7487",
+        "10.51378/p.v3i108.7488",
+        "10.51378/p.v3i108.7489",
+        "10.51378/p.v3i107.7490"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "uca",
+    "cover_url": "https://revistas.uca.edu.sv/public/journals/7/cover_issue_1228_es.jpg"
+  }
+}

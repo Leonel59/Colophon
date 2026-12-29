@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-agrociencia.svg",
+  "journal": {
+    "slug": "ues-agrociencia",
+    "name": "Revista Agrociencia",
+    "repository_name_oai": "Revista Agrociencia",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "2522-6509",
+    "url": "https://revistas.ues.edu.sv/index.php/agrociencia",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/agrociencia/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2017-08-28T10:44:29Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.66778/ra.a10n29.03",
+        "10.66778/ra.a10n29.05",
+        "10.66778/ra.a10n29.02",
+        "10.66778/ra.a10n29.01",
+        "10.66778/ra.a10n29.04"
+      ],
+      "orcids_detected_oai": 15,
+      "orcids_detected_oai_alt": 15,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/9/cover_issue_527_es.jpg"
+  }
+}

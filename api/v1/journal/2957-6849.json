@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/sv-unab-panorama.svg",
+  "journal": {
+    "slug": "sv-unab-panorama",
+    "name": "Panorama UNAB",
+    "repository_name_oai": "Panorama UNAB",
+    "institution": "Universidad Dr. Andrés Bello (UNAB)",
+    "country_code": "SV",
+    "issn": "2957-6849",
+    "url": "https://revistas.unab.edu.sv/index.php/panoramaunab",
+    "oai_url": "https://revistas.unab.edu.sv/index.php/panoramaunab/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 84,
+        "expires_at": "2027-03-24"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-09-09T21:12:28Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.63326/2x5ag970",
+        "10.63326/8a649c03",
+        "10.63326/xsdxef63",
+        "10.63326/jjav0s47",
+        "10.63326/47a2ag77"
+      ],
+      "orcids_detected_oai": 5,
+      "orcids_detected_oai_alt": 5,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistas.unab.edu.sv/public/journals/1/cover_issue_16_es.jpg"
+  }
+}

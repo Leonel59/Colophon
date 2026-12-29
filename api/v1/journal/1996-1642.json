@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/sv-udb-dl.svg",
+  "journal": {
+    "slug": "sv-udb-dl",
+    "name": "Diá-logos",
+    "repository_name_oai": "Diá-logos",
+    "institution": "Universidad Don Bosco (UDB)",
+    "country_code": "SV",
+    "issn": "1996-1642",
+    "url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl",
+    "oai_url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 143,
+        "expires_at": "2027-05-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2022-03-29T17:00:03Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_biblat",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.5377/dialogos.v24i1.14766",
+        "10.5377/dialogos.v24i1.14767",
+        "10.5377/dialogos.v24i1.14768",
+        "10.5377/dialogos.v1i25.15504",
+        "10.5377/dialogos.v1i25.15518"
+      ],
+      "orcids_detected_oai": 22,
+      "orcids_detected_oai_alt": 22,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://www.revistas.udb.edu.sv/ojs/public/journals/4/cover_issue_68_es_ES.png"
+  }
+}

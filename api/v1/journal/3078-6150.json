@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-rj-ues.svg",
+  "journal": {
+    "slug": "ues-rj-ues",
+    "name": "Revista Jiboa",
+    "repository_name_oai": "Revista Jiboa",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "3078-6150",
+    "url": "https://revistas.ues.edu.sv/index.php/rj-ues",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/rj-ues/oai",
+    "http_status": 200,
+    "score": 40,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "warn",
+      "doi": "bad",
+      "orcid": "warn",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2023-10-27T16:56:00Z",
+      "oai_sample_window": "none",
+      "oai_records_sampled": 0,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 4,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/18/cover_issue_365_es_ES.png"
+  }
+}

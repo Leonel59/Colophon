@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/sv-uped-csh.svg",
+  "journal": {
+    "slug": "sv-uped-csh",
+    "name": "Ciencias Sociales y Humanidades",
+    "repository_name_oai": "Revista de Ciencias Sociales y Humanidades",
+    "institution": "Universidad Pedagógica de El Salvador (UPED)",
+    "country_code": "SV",
+    "issn": "2958-1729",
+    "url": "https://www.upedsociales.edu.sv/index.php/csh",
+    "oai_url": "https://www.upedsociales.edu.sv/index.php/csh/oai",
+    "http_status": 200,
+    "score": 50,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "ok",
+      "license": "bad",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 59,
+        "expires_at": "2027-02-27"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2023-06-01T14:14:45Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 11,
+      "orcids_detected_oai_alt": 11,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": null,
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://www.upedsociales.edu.sv/public/journals/1/cover_issue_10_es_ES.jpg"
+  }
+}

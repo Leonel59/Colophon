@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-cti-fia.svg",
+  "journal": {
+    "slug": "ues-cti-fia",
+    "name": "Revista Ciencia, Tecnología e Innovación en Ingeniería y Arquitectura (CTI-FIA)",
+    "repository_name_oai": "Revista Ciencia, Tecnología e Innovación en Ingeniería y Arquitectura (CTI-FIA)",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "3136-635X",
+    "url": "https://revistas.ues.edu.sv/index.php/cti-fia",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/cti-fia/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2025-12-08T16:45:09Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 13,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.66778/cti.v02n01.05",
+        "10.66778/cti.v02n01.04",
+        "10.66778/cti.v02n01.02",
+        "10.66778/cti.v02n01.03",
+        "10.66778/cti.v02n01.01"
+      ],
+      "orcids_detected_oai": 14,
+      "orcids_detected_oai_alt": 14,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 6,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/19/cover_issue_531_es.png"
+  }
+}

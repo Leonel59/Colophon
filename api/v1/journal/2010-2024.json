@@ -1,66 +1,64 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T17:16:07Z",
-  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
-  "country_code": "CR",
-  "badge_svg": "badges/ucr-rsociales.svg",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/uca-ases.svg",
   "journal": {
-    "slug": "ucr-rsociales",
-    "name": "Revista de Ciencias Sociales",
-    "repository_name_oai": "Revista de Ciencias Sociales",
-    "institution": "Universidad de Costa Rica (UCR)",
-    "country_code": "CR",
+    "slug": "uca-ases",
+    "name": "Análisis Socioeconómico de El Salvador",
+    "repository_name_oai": "Análisis Socioeconómico de El Salvador",
+    "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+    "country_code": "SV",
     "issn": "2010-2024",
-    "url": "https://revistas.ucr.ac.cr/index.php/rsociales",
-    "oai_url": "https://revistas.ucr.ac.cr/index.php/rsociales/oai",
+    "url": "https://revistas.uca.edu.sv/index.php/ases",
+    "oai_url": "https://revistas.uca.edu.sv/index.php/ases/oai",
     "http_status": 200,
-    "score": 92,
-    "grade": "Alta",
+    "score": 50,
+    "grade": "Baja",
     "checks": {
       "ssl": "ok",
       "oai": "ok",
-      "doi": "ok",
-      "orcid": "ok",
-      "license": "warn",
-      "preservation": "ok"
+      "doi": "bad",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
     },
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 41,
-        "expires_at": "2027-02-04"
+        "days_remaining": 133,
+        "expires_at": "2027-05-11"
       },
       "oai_valid": true,
       "oai_set": null,
-      "oai_earliest_datestamp": "2026-01-28T22:21:14Z",
+      "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
       "oai_sample_window": "from=2023-01-01",
-      "oai_records_sampled": 50,
+      "oai_records_sampled": 10,
       "oai_metadata_formats": [
+        "jats",
         "marcxml",
         "oai_dc",
         "oai_marc",
         "rfc1807"
       ],
       "dois_tested": 5,
-      "dois_resolved_crossref": 4,
+      "dois_resolved_crossref": 0,
       "dois_sample": [
-        "10.15517/9v67my47",
-        "10.15517/jrs2w052",
-        "10.15517/qscd7275",
-        "10.15517/c2gvh327",
-        "10.15517/8jqd7f84"
+        "10.51378/ases.12.13276",
+        "10.51378/ases.12.13277",
+        "10.51378/ases.12.13278",
+        "10.51378/ases.12.13279",
+        "10.51378/ases.12.13280"
       ],
-      "orcids_detected_oai": 41,
-      "orcids_detected_oai_alt": 41,
-      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
       "orcids_detected_html": 0,
-      "license_label": "Creative Commons (genérico)",
-      "preservation_signals": [
-        "LOCKSS",
-        "PKP PN"
-      ]
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
     },
-    "host_type": "ucr",
-    "cover_url": "https://revistas.ucr.ac.cr/public/journals/35/cover_issue_1134_es.jpg"
+    "host_type": "uca",
+    "cover_url": "https://revistas.uca.edu.sv/public/journals/10/cover_issue_1418_es.jpg"
   }
 }

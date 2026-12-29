@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-rce.svg",
+  "journal": {
+    "slug": "ues-rce",
+    "name": "Revista Ciencias Económicas",
+    "repository_name_oai": "Revista Ciencias Económicas",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "3007-0635",
+    "url": "https://revistas.ues.edu.sv/index.php/rce",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/rce/oai",
+    "http_status": 200,
+    "score": 65,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-02-07T02:57:16Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 29,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [
+        "10.5281/zenodo.10627750",
+        "10.5281/zenodo.10621688",
+        "10.5281/zenodo.10626860",
+        "10.5281/zenodo.10626881",
+        "10.5281/zenodo.10626914"
+      ],
+      "orcids_detected_oai": 6,
+      "orcids_detected_oai_alt": 6,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (vía OAI-PMH)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/17/cover_issue_520_es.png"
+  }
+}

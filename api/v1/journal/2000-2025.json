@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-29T23:11:24Z",
+  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "country_code": "SV",
+  "badge_svg": "badges/ues-reinter.svg",
+  "journal": {
+    "slug": "ues-reinter",
+    "name": "Revista Relaciones Internacionales",
+    "repository_name_oai": "Revista Relaciones Internacionales",
+    "institution": "Universidad de El Salvador (UES)",
+    "country_code": "SV",
+    "issn": "2000-2025",
+    "url": "https://revistas.ues.edu.sv/index.php/reinter",
+    "oai_url": "https://revistas.ues.edu.sv/index.php/reinter/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 22,
+        "expires_at": "2027-01-21"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-06-07T16:14:45Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "oai_openaire_jats",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.66778/ri.v08n01.01",
+        "10.66778/ri.v08n01.02",
+        "10.66778/ri.v08n01.03",
+        "10.66778/ri.v08n01.04",
+        "10.66778/ri.v08n01.05"
+      ],
+      "orcids_detected_oai": 4,
+      "orcids_detected_oai_alt": 4,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 5,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "ues",
+    "cover_url": "https://revistas.ues.edu.sv/public/journals/3/cover_issue_533_es.png"
+  }
+}
