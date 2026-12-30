@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-oppinara.svg",
+  "journal": {
+    "slug": "pa-up-oppinara",
+    "name": "Oppinara",
+    "repository_name_oai": "Oppinara",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "3122-6140",
+    "url": "https://revistas.up.ac.pa/index.php/oppinara",
+    "oai_url": "https://revistas.up.ac.pa/index.php/oppinara/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-05-23T01:43:21Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 8,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 7,
+      "orcids_detected_oai_alt": 7,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": [
+        "LOCKSS"
+      ]
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/63/cover_issue_733_es_ES.jpg"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-vinculacion_universidad_sociedad.svg",
+  "journal": {
+    "slug": "pa-up-vinculacion_universidad_sociedad",
+    "name": "Vinculación universidad y sociedad",
+    "repository_name_oai": "Vinculación universidad y sociedad",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "1988-2019",
+    "url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad",
+    "oai_url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad/oai",
+    "http_status": 200,
+    "score": 65,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-08-31T00:21:32Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [
+        "10.48204/3072-9629.5620",
+        "10.48204/3072-9629.5621",
+        "10.48204/3072-9629.5623",
+        "10.48204/3072-9629.5624",
+        "10.48204/3072-9629.5625"
+      ],
+      "orcids_detected_oai": 53,
+      "orcids_detected_oai_alt": 53,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/47/cover_issue_831_es_ES.png"
+  }
+}

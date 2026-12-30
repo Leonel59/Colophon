@@ -1,0 +1,524 @@
+{
+  "schema_version": "0.1.0",
+  "region": "Panamá (UP + UDELAS + Independientes)",
+  "verified_via": "OAI-PMH ListSets (paginated) + Identify + OpenAlex/DOAJ live scan (2026-12-29).",
+  "notes": {
+    "host_breakdown": {
+      "up": 48,
+      "udelas": 4,
+      "independent": 2
+    },
+    "excluded_portals": [
+      {
+        "portal": "UTP (revistas.utp.ac.pa)",
+        "reason": "Read TimeoutError during live probe (2026-12-29)."
+      },
+      {
+        "portal": "UNACHI (revistas.unachi.ac.pa)",
+        "reason": "HTTP 500 Internal Server Error during live probe (2026-12-29)."
+      },
+      {
+        "portal": "UMIP (revistas.umip.ac.pa)",
+        "reason": "Redirects HTML to /challenge (bot protection); OAI-PMH open (1 journal: RCIDIM)."
+      },
+      {
+        "portal": "UIP (revistas.uip.ac.pa)",
+        "reason": "DNS resolution failed (getaddrinfo failed) during live probe."
+      },
+      {
+        "portal": "Ciencia Agropecuaria (revistacienciaagropecuaria.ac.pa)",
+        "reason": "Connection refused (WinError 10061) during live probe."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "slug": "pa-up-accion_reflexion_educativa",
+      "name": "Acción y Reflexión Educativa",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa",
+      "oai_url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-analitica",
+      "name": "Analítica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/analitica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/analitica/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-anuario_derecho",
+      "name": "Anuario de Derecho",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/anuario_derecho",
+      "oai_url": "https://revistas.up.ac.pa/index.php/anuario_derecho/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-catedra",
+      "name": "Cátedra",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/catedra",
+      "oai_url": "https://revistas.up.ac.pa/index.php/catedra/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-contacto_cientifico",
+      "name": "Contacto Científico",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/contacto_cientifico",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contacto_cientifico/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-cpa_panama",
+      "name": "CPA Panamá",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/cpa_panama",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cpa_panama/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-centros",
+      "name": "Centros: Revista Científica Universitaria",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/centros",
+      "oai_url": "https://revistas.up.ac.pa/index.php/centros/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-cuadernos_coyuntura",
+      "name": "Cuadernos de Coyuntura",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-cuadernos_nacionales",
+      "name": "Cuadernos Nacionales",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/cuadernos_nacionales",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cuadernos_nacionales/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-revistamedica",
+      "name": "Revista médica de Panamá",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/revistamedica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revistamedica/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-d_economia",
+      "name": "D´Economía",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/D_ECONOMIA",
+      "oai_url": "https://revistas.up.ac.pa/index.php/D_ECONOMIA/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-encuentros_educativos",
+      "name": "Encuentros educativos",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/encuentros_educativos",
+      "oai_url": "https://revistas.up.ac.pa/index.php/encuentros_educativos/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-enfoque",
+      "name": "Enfoque",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/enfoque",
+      "oai_url": "https://revistas.up.ac.pa/index.php/enfoque/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-enfoques_realidad",
+      "name": "Enfoques de la realidad nacional e internacional",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/enfoques_realidad",
+      "oai_url": "https://revistas.up.ac.pa/index.php/enfoques_realidad/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-iustitia",
+      "name": "De iustitia et lege",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/iustitia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/iustitia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-innovision",
+      "name": "Innovisión",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/innovision",
+      "oai_url": "https://revistas.up.ac.pa/index.php/innovision/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-graphosmedia",
+      "name": "Graphosmedia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/graphosmedia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/graphosmedia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-robm",
+      "name": "Revista de oceanografía y  biodiversidad marina",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/robm",
+      "oai_url": "https://revistas.up.ac.pa/index.php/robm/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-mas_tic",
+      "name": "Más TIC",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/mas_tic",
+      "oai_url": "https://revistas.up.ac.pa/index.php/mas_tic/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-punto_educativo",
+      "name": "Punto educativo",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/punto_educativo",
+      "oai_url": "https://revistas.up.ac.pa/index.php/punto_educativo/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-oppinara",
+      "name": "Oppinara",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/oppinara",
+      "oai_url": "https://revistas.up.ac.pa/index.php/oppinara/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-rea",
+      "name": "REA: Revista Científica Especializada en Educación y Ambiente",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/rea",
+      "oai_url": "https://revistas.up.ac.pa/index.php/rea/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-reciemt",
+      "name": "Reciemt",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/reciemt",
+      "oai_url": "https://revistas.up.ac.pa/index.php/reciemt/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-reicit",
+      "name": "REICIT",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/REICIT",
+      "oai_url": "https://revistas.up.ac.pa/index.php/REICIT/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-redepsic",
+      "name": "REDEPSIC",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/redepsic",
+      "oai_url": "https://revistas.up.ac.pa/index.php/redepsic/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-orbis_cognita",
+      "name": "Revista Científica Orbis Cógnita",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/orbis_cognita",
+      "oai_url": "https://revistas.up.ac.pa/index.php/orbis_cognita/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-guacamaya",
+      "name": "Revista Científica Guacamaya",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/guacamaya",
+      "oai_url": "https://revistas.up.ac.pa/index.php/guacamaya/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-revcolciencia",
+      "name": "Revista Colegiada de Ciencia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/revcolciencia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revcolciencia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-revista_colon_ctn",
+      "name": "Revista Colón Ciencias, Tecnología y Negocios",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-contacto",
+      "name": "Revista Contacto",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/contacto",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contacto/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-faeco_sapiens",
+      "name": "Revista FAECO Sapiens",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/faeco_sapiens",
+      "oai_url": "https://revistas.up.ac.pa/index.php/faeco_sapiens/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-revistamedicocientifica",
+      "name": "Revista médico científica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/revistamedicocientifica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revistamedicocientifica/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-investigaciones_agropecuarias",
+      "name": "Revista Investigaciones Agropecuarias",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias",
+      "oai_url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-semilla_este",
+      "name": "Revista Semilla del Este",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/semilla_este",
+      "oai_url": "https://revistas.up.ac.pa/index.php/semilla_este/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-saberes_apudep",
+      "name": "Revista Saberes APUDEP",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/saberes_apudep",
+      "oai_url": "https://revistas.up.ac.pa/index.php/saberes_apudep/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-scientia",
+      "name": "Scientia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/scientia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/scientia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-societas",
+      "name": "Societas",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/societas",
+      "oai_url": "https://revistas.up.ac.pa/index.php/societas/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-susbcity",
+      "name": "SusBCity",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/SusBCity",
+      "oai_url": "https://revistas.up.ac.pa/index.php/SusBCity/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-synergia",
+      "name": "Synergía",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/synergia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/synergia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-vinculacion_universidad_sociedad",
+      "name": "Vinculación universidad y sociedad",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad",
+      "oai_url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-tecnociencia",
+      "name": "Tecnociencia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/tecnociencia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/tecnociencia/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-antataura",
+      "name": "Visión Antataura",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/antataura",
+      "oai_url": "https://revistas.up.ac.pa/index.php/antataura/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-rev_pma_ciencias_sociales",
+      "name": "Revista Panameña de Ciencias Sociales",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/rev_pma_ciencias_sociales",
+      "oai_url": "https://revistas.up.ac.pa/index.php/rev_pma_ciencias_sociales/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-contraloria_fiscaliza",
+      "name": "Contraloría Fiscaliza",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/contraloria_fiscaliza",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contraloria_fiscaliza/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-scientific_journal",
+      "name": "Scientific journal T&E",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/scientific_journal",
+      "oai_url": "https://revistas.up.ac.pa/index.php/scientific_journal/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-mesoamericana",
+      "name": "Mesoamericana",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/mesoamericana",
+      "oai_url": "https://revistas.up.ac.pa/index.php/mesoamericana/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-holon",
+      "name": "Revista Holón",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/holon",
+      "oai_url": "https://revistas.up.ac.pa/index.php/holon/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-up-vanguardiajuridica",
+      "name": "Vanguardia Jurídica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "url": "https://revistas.up.ac.pa/index.php/vanguardiajuridica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/vanguardiajuridica/oai",
+      "host_type": "up"
+    },
+    {
+      "slug": "pa-udelas-redes",
+      "name": "Redes",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "url": "https://revistas.udelas.ac.pa/index.php/redes",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/redes/oai",
+      "host_type": "udelas"
+    },
+    {
+      "slug": "pa-udelas-karakol",
+      "name": "Karakol",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "url": "https://revistas.udelas.ac.pa/index.php/karakol",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/karakol/oai",
+      "host_type": "udelas"
+    },
+    {
+      "slug": "pa-udelas-vitascientiis",
+      "name": "VITAScientiis",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "url": "https://revistas.udelas.ac.pa/index.php/vitascientiis",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/vitascientiis/oai",
+      "host_type": "udelas"
+    },
+    {
+      "slug": "pa-udelas-hipocampo",
+      "name": "Hipocampo: Arte, Literatura y Pensamiento",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "url": "https://revistas.udelas.ac.pa/index.php/hipocampo",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/hipocampo/oai",
+      "host_type": "udelas"
+    },
+    {
+      "slug": "pa-usma-ipc",
+      "name": "Investigación y Pensamiento Crítico",
+      "institution": "Universidad Católica Santa María La Antigua (USMA)",
+      "country_code": "PA",
+      "issn": "1812-3864",
+      "url": "https://revistas.usma.ac.pa/ojs/index.php/ipc",
+      "oai_url": "https://revistas.usma.ac.pa/ojs/index.php/ipc/oai",
+      "host_type": "independent"
+    },
+    {
+      "slug": "pa-rmdp",
+      "name": "Revista Médica de Panamá",
+      "institution": "Academia Nacional de Medicina de Panamá",
+      "country_code": "PA",
+      "issn": "0379-1629",
+      "url": "https://www.revistamedica.org/index.php/rmdp",
+      "oai_url": "https://www.revistamedica.org/index.php/rmdp/oai",
+      "host_type": "independent"
+    }
+  ]
+}

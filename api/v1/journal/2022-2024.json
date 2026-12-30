@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-enfoque.svg",
+  "journal": {
+    "slug": "pa-up-enfoque",
+    "name": "Enfoque",
+    "repository_name_oai": "Enfoque",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2022-2024",
+    "url": "https://revistas.up.ac.pa/index.php/enfoque",
+    "oai_url": "https://revistas.up.ac.pa/index.php/enfoque/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2021-05-25T06:15:40Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.enfoque.v33n29.a3957",
+        "10.48204/j.enfoque.v33n29.a3958",
+        "10.48204/j.enfoque.v33n29.a3959",
+        "10.48204/j.enfoque.v33n29.a3960",
+        "10.48204/j.enfoque.v33n29.a3961"
+      ],
+      "orcids_detected_oai": 17,
+      "orcids_detected_oai_alt": 17,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/4/cover_issue_816_es_ES.png"
+  }
+}

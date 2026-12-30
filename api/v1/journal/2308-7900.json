@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-cuadernos_coyuntura.svg",
+  "journal": {
+    "slug": "pa-up-cuadernos_coyuntura",
+    "name": "Cuadernos de Coyuntura",
+    "repository_name_oai": "Cuadernos de Coyuntura",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2308-7900",
+    "url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura",
+    "oai_url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2024-01-31T01:57:27Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.cc.n1.a4283",
+        "10.48204/j.cc.n1.a4284",
+        "10.48204/j.cc.n1.a4285",
+        "10.48204/j.cc.n1.a4286",
+        "10.48204/j.cc.n1.a4287"
+      ],
+      "orcids_detected_oai": 17,
+      "orcids_detected_oai_alt": 17,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/41/cover_issue_867_es_ES.jpg"
+  }
+}

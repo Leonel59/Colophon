@@ -96,6 +96,7 @@ def build_api(root: Path, out_dir: Path | None = None) -> dict[str, Any]:
         ("gt", "Guatemala", root / "data" / "snapshots" / "journals_gt.json"),
         ("sv", "El Salvador", root / "data" / "snapshots" / "journals_sv.json"),
         ("ni", "Nicaragua", root / "data" / "snapshots" / "journals_ni.json"),
+        ("pa", "Panamá", root / "data" / "snapshots" / "journals_pa.json"),
     ]
 
     countries_meta: list[dict[str, Any]] = []

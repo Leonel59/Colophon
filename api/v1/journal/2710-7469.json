@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-semilla_este.svg",
+  "journal": {
+    "slug": "pa-up-semilla_este",
+    "name": "Revista Semilla del Este",
+    "repository_name_oai": "Revista Semilla del Este",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2710-7469",
+    "url": "https://revistas.up.ac.pa/index.php/semilla_este",
+    "oai_url": "https://revistas.up.ac.pa/index.php/semilla_este/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2023-05-03T03:25:40Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 2,
+      "dois_resolved_crossref": 2,
+      "dois_sample": [
+        "10.48204/semillaeste.v4n1.4425",
+        "10.48204/semillaeste.v4n1.4427"
+      ],
+      "orcids_detected_oai": 32,
+      "orcids_detected_oai_alt": 32,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/27/cover_issue_841_es_ES.png"
+  }
+}

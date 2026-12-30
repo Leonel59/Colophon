@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-investigaciones_agropecuarias.svg",
+  "journal": {
+    "slug": "pa-up-investigaciones_agropecuarias",
+    "name": "Revista Investigaciones Agropecuarias",
+    "repository_name_oai": "Revista Investigaciones Agropecuarias",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2644-3856",
+    "url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias",
+    "oai_url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2019-12-31T01:59:10Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.ia.v6n1.a4514",
+        "10.48204/j.ia.v6n1.a4515",
+        "10.48204/j.ia.v6n1.a4516",
+        "10.48204/j.ia.v6n1.a4517",
+        "10.48204/j.ia.v6n1.a4518"
+      ],
+      "orcids_detected_oai": 9,
+      "orcids_detected_oai_alt": 9,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/12/cover_issue_861_es_ES.png"
+  }
+}

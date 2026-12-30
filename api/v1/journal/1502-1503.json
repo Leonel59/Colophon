@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-reicit.svg",
+  "journal": {
+    "slug": "pa-up-reicit",
+    "name": "REICIT",
+    "repository_name_oai": "REICIT",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "1502-1503",
+    "url": "https://revistas.up.ac.pa/index.php/REICIT",
+    "oai_url": "https://revistas.up.ac.pa/index.php/REICIT/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2022-08-16T20:53:06Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/reict.v3n1.3947",
+        "10.48204/reict.v3n1.3948",
+        "10.48204/reict.v3n1.3949",
+        "10.48204/reict.v3n1.3950",
+        "10.48204/reict.v3n1.3951"
+      ],
+      "orcids_detected_oai": 21,
+      "orcids_detected_oai_alt": 21,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/32/cover_issue_865_es_ES.jpg"
+  }
+}

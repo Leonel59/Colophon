@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-revista_colon_ctn.svg",
+  "journal": {
+    "slug": "pa-up-revista_colon_ctn",
+    "name": "Revista Colón Ciencias, Tecnología y Negocios",
+    "repository_name_oai": "Revista Colón Ciencias, Tecnología y Negocios",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2313-7819",
+    "url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn",
+    "oai_url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2019-01-29T09:44:00Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 4,
+      "dois_sample": [
+        "10.48204/j.colonciencias.v9n2.a3595",
+        "10.48204/j.colonciencias.v10n2.a4137",
+        "10.48204/j.colonciencias.v10n2.a4138",
+        "10.48204/j.colonciencias.v10n2.a4139",
+        "10.48204/j.colonciencias.v10n2.a4140"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/5/cover_issue_751_es_ES.jpg"
+  }
+}

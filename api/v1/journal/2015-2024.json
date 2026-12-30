@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-cpa_panama.svg",
+  "journal": {
+    "slug": "pa-up-cpa_panama",
+    "name": "CPA Panamá",
+    "repository_name_oai": "CPA Panamá",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2015-2024",
+    "url": "https://revistas.up.ac.pa/index.php/cpa_panama",
+    "oai_url": "https://revistas.up.ac.pa/index.php/cpa_panama/oai",
+    "http_status": 200,
+    "score": 90,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2023-01-20T01:23:26Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/2953-3147.4096",
+        "10.48204/2953-3147.4097",
+        "10.48204/2953-3147.4098",
+        "10.48204/2953-3147.4099",
+        "10.48204/2953-3147.4101"
+      ],
+      "orcids_detected_oai": 16,
+      "orcids_detected_oai_alt": 16,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/35/cover_issue_776_es_ES.jpg"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-rmdp.svg",
+  "journal": {
+    "slug": "pa-rmdp",
+    "name": "Revista Médica de Panamá",
+    "repository_name_oai": "Revista Médica de Panamá",
+    "institution": "Academia Nacional de Medicina de Panamá",
+    "country_code": "PA",
+    "issn": "0379-1629",
+    "url": "https://www.revistamedica.org/index.php/rmdp",
+    "oai_url": "https://www.revistamedica.org/index.php/rmdp/oai",
+    "http_status": 200,
+    "score": 42,
+    "grade": "Baja",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "bad",
+      "orcid": "bad",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 75,
+        "expires_at": "2027-03-15"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2020-09-20T05:31:59Z",
+      "oai_sample_window": "unfiltered",
+      "oai_records_sampled": 11,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://www.revistamedica.org/public/journals/1/cover_issue_265_es.png"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-accion_reflexion_educativa.svg",
+  "journal": {
+    "slug": "pa-up-accion_reflexion_educativa",
+    "name": "Acción y Reflexión Educativa",
+    "repository_name_oai": "Acción y Reflexión Educativa",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2644-3775",
+    "url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa",
+    "oai_url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2019-12-26T21:56:37Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.are.n46a1",
+        "10.48204/j.are.n47.a2580",
+        "10.48204/j.are.n47.a2581",
+        "10.48204/j.are.n47.a2582",
+        "10.48204/j.are.n47.a2583"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/8/cover_issue_848_es_ES.png"
+  }
+}

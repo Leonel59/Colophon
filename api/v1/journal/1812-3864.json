@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-usma-ipc.svg",
+  "journal": {
+    "slug": "pa-usma-ipc",
+    "name": "Investigación y Pensamiento Crítico",
+    "repository_name_oai": "Investigación y Pensamiento Crítico",
+    "institution": "Universidad Católica Santa María La Antigua (USMA)",
+    "country_code": "PA",
+    "issn": "1812-3864",
+    "url": "https://revistas.usma.ac.pa/ojs/index.php/ipc",
+    "oai_url": "https://revistas.usma.ac.pa/ojs/index.php/ipc/oai",
+    "http_status": 200,
+    "score": 82,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "warn",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 72,
+        "expires_at": "2027-03-12"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2019-04-08T19:45:35Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.37387/ipc.v7i1.1",
+        "10.37387/ipc.v2i3.19",
+        "10.37387/ipc.v2i3.20",
+        "10.37387/ipc.v2i3.22",
+        "10.37387/ipc.v2i3.23"
+      ],
+      "orcids_detected_oai": 4,
+      "orcids_detected_oai_alt": 4,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "Creative Commons (genérico)",
+      "preservation_signals": []
+    },
+    "host_type": "independent",
+    "cover_url": "https://revistas.usma.ac.pa/ojs/public/journals/1/cover_issue_68_es_ES.png"
+  }
+}

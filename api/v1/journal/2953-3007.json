@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-30T00:38:45Z",
+  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-centros.svg",
+  "journal": {
+    "slug": "pa-up-centros",
+    "name": "Centros: Revista Científica Universitaria",
+    "repository_name_oai": "Centros: Revista Científica Universitaria",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2953-3007",
+    "url": "https://revistas.up.ac.pa/index.php/centros",
+    "oai_url": "https://revistas.up.ac.pa/index.php/centros/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 80,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2018-12-22T01:45:21Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.centros.v12n2.a4037",
+        "10.48204/j.centros.v12n2.a4038",
+        "10.48204/j.centros.v12n2.a4039",
+        "10.48204/j.centros.v12n2.a4040",
+        "10.48204/j.centros.v12n2.a4041"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/1/cover_issue_844_es_ES.jpg"
+  }
+}

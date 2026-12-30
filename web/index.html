@@ -1989,6 +1989,8 @@
             <a href="?country=sv" id="swSV" style="color:inherit;text-decoration:none;opacity:0.65;">SV</a>
             <span aria-hidden="true" style="opacity:0.4;">·</span>
             <a href="?country=ni" id="swNI" style="color:inherit;text-decoration:none;opacity:0.65;">NI</a>
+            <span aria-hidden="true" style="opacity:0.4;">·</span>
+            <a href="?country=pa" id="swPA" style="color:inherit;text-decoration:none;opacity:0.65;">PA</a>
           </span>
         </span>
       </div>
@@ -2477,6 +2479,16 @@
         aggregatedUrl: null,
         sourceLabel: "UNAN · URACCAN · BICU · CAMJOL",
         sourceUrl: "https://camjol.info"
+      },
+      pa: {
+        code: "PA",
+        name: "Panamá",
+        snapshotUrl: "../data/snapshots/journals_pa.json",
+        articlesUrl: "../data/snapshots/articles_pa.json",
+        historyUrl: null,
+        aggregatedUrl: null,
+        sourceLabel: "UP · UDELAS · PA",
+        sourceUrl: "https://revistas.up.ac.pa"
       }
     };
     const ACTIVE_COUNTRY = (() => {
@@ -2654,12 +2666,14 @@
       const isGT = ACTIVE_COUNTRY === "gt";
       const isSV = ACTIVE_COUNTRY === "sv";
       const isNI = ACTIVE_COUNTRY === "ni";
+      const isPA = ACTIVE_COUNTRY === "pa";
       const swHN = document.getElementById("swHN");
       const swCR = document.getElementById("swCR");
       const swGT = document.getElementById("swGT");
       const swSV = document.getElementById("swSV");
       const swNI = document.getElementById("swNI");
-      if (swHN && swCR && swGT && swSV && swNI) {
+      const swPA = document.getElementById("swPA");
+      if (swHN && swCR && swGT && swSV && swNI && swPA) {
         swHN.style.opacity = ACTIVE_COUNTRY === "hn" ? "1" : "0.55";
         swHN.style.fontWeight = ACTIVE_COUNTRY === "hn" ? "700" : "500";
         swCR.style.opacity = isCR ? "1" : "0.55";
@@ -2670,6 +2684,8 @@
         swSV.style.fontWeight = isSV ? "700" : "500";
         swNI.style.opacity = isNI ? "1" : "0.55";
         swNI.style.fontWeight = isNI ? "700" : "500";
+        swPA.style.opacity = isPA ? "1" : "0.55";
+        swPA.style.fontWeight = isPA ? "700" : "500";
       }
       document.getElementById("heroLead").innerHTML = isCR
         ? (LANG === "en"
@@ -2695,7 +2711,7 @@
       document.getElementById("fIndep").textContent = t.f_indep;
       ["fUnah", "fOther", "fCamjol", "fIndep"].forEach((id) => {
         const el = document.getElementById(id);
-        if (el) el.style.display = (isCR || isGT || isSV || isNI) ? "none" : "";
+        if (el) el.style.display = (isCR || isGT || isSV || isNI || isPA) ? "none" : "";
       });
       ["fUcr", "fTec"].forEach((id) => {
         const el = document.getElementById(id);
@@ -2833,6 +2849,8 @@
       if (j.host_type === "unan") return "UNAN-Managua (OJS)";
       if (j.host_type === "uraccan") return "URACCAN (OJS)";
       if (j.host_type === "bicu") return "BICU (OJS)";
+      if (j.host_type === "up") return "UP (OJS)";
+      if (j.host_type === "udelas") return "UDELAS (OJS)";
       if (j.host_type === "independent") return "Portal Independiente (OJS)";
       return "CAMJOL (OJS)";
     }
@@ -4351,7 +4369,7 @@
       { code: "GT", name: "Guatemala", live: true, query: "?country=gt" },
       { code: "SV", name: "El Salvador", live: true, query: "?country=sv" },
       { code: "NI", name: "Nicaragua", live: true, query: "?country=ni" },
-      { code: "PA", name: "Panamá", live: false }
+      { code: "PA", name: "Panamá", live: true, query: "?country=pa" }
     ];
     let introCountry = ACTIVE_COUNTRY.toUpperCase();
     const introCurtain = document.getElementById("introCurtain");
@@ -4364,7 +4382,7 @@
       titleEl.className = `intro-title c-${c.code}`;
       const pillEl = document.getElementById("introLivePill");
       pillEl.className = `intro-live-pill${c.live ? "" : " soon"}`;
-      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : (c.code === "GT" || c.code === "SV" || c.code === "NI") ? "2026-12-29" : "2026-12-23");
+      const snapDate = cs?.date || (c.code === "CR" ? "2026-12-24" : (c.code === "GT" || c.code === "SV" || c.code === "NI" || c.code === "PA") ? "2026-12-29" : "2026-12-23");
       pillEl.innerHTML = `<i class="intro-live-dot"></i> ${c.live
         ? (isEn ? `Active index · Snapshot ${snapDate}` : `Índice activo · Corte ${snapDate}`)
         : (isEn ? "Coming soon · In preparation" : "Próximamente · En preparación")}`;
@@ -4385,6 +4403,10 @@
                 ? (isEn
                   ? "Open technical audit of Nicaraguan OJS scientific journals (UNAN, URACCAN, BICU & CAMJOL) with 19/19 official covers and 175 live articles."
                   : "Auditoría técnica abierta de revistas científicas OJS de Nicaragua (UNAN, URACCAN, BICU y CAMJOL) con 19/19 portadas oficiales y 175 artículos en vivo.")
+                : c.code === "PA"
+                  ? (isEn
+                    ? "Open technical audit of Panamanian OJS scientific journals (UP, UDELAS, USMA & RMDP) with 497 live articles and objective evidence."
+                    : "Auditoría técnica abierta de revistas científicas OJS de Panamá (UP, UDELAS, USMA y RMDP) con 497 artículos en vivo y evidencia objetiva.")
               : (isEn
                 ? "First national chapter of Colophon: open technical audit of OJS scientific journals with real covers, reproducible evidence, and an actionable remediation guide."
                 : "Primer capítulo nacional de Colophon: auditoría técnica abierta de revistas científicas OJS con portadas reales, evidencia reproducible y guía de mejora."))
@@ -4395,9 +4417,9 @@
         ? (isEn ? `Enter ${c.name} →` : `Entrar a ${c.name} →`)
         : (isEn ? `Propose ${c.code} journal →` : `Proponer revista ${c.code} →`);
       document.getElementById("introMethodBtn").textContent = isEn ? "Methodology" : "Ver metodología";
-      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : c.code === "GT" ? 7 : c.code === "SV" ? 32 : c.code === "NI" ? 19 : 29)) : "—";
-      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : c.code === "GT" ? "76.4" : c.code === "SV" ? "65.4" : c.code === "NI" ? "78.7" : "80.9")) : "—";
-      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : c.code === "GT" ? String(cs?.arts ?? 70) : c.code === "SV" ? String(cs?.arts ?? 297) : c.code === "NI" ? String(cs?.arts ?? 175) : String(cs?.arts ?? 271)) : "—";
+      document.getElementById("introStatN").textContent = c.live ? String(cs?.n ?? (c.code === "CR" ? 62 : c.code === "GT" ? 7 : c.code === "SV" ? 32 : c.code === "NI" ? 19 : c.code === "PA" ? 54 : 29)) : "—";
+      document.getElementById("introStatAvg").textContent = c.live ? String(cs?.avg ?? (c.code === "CR" ? "83.0" : c.code === "GT" ? "76.4" : c.code === "SV" ? "65.4" : c.code === "NI" ? "78.7" : c.code === "PA" ? "74.6" : "80.9")) : "—";
+      document.getElementById("introStatArts").textContent = c.live ? (c.code === "CR" ? "49+13" : c.code === "GT" ? String(cs?.arts ?? 70) : c.code === "SV" ? String(cs?.arts ?? 297) : c.code === "NI" ? String(cs?.arts ?? 175) : c.code === "PA" ? String(cs?.arts ?? 497) : String(cs?.arts ?? 271)) : "—";
       document.getElementById("introStatNLbl").textContent = isEn ? "Verified journals" : "Revistas OJS";
       document.getElementById("introStatAvgLbl").textContent = isEn ? "Average health" : "Promedio / 100";
       document.getElementById("introStatArtsLbl").textContent = c.code === "CR"
@@ -4487,6 +4509,15 @@
             { src: "../assets/covers/ni-unan-raices.webp", alt: "Raíces UNAN" },
             { src: "../assets/covers/ni-unan-reice.webp", alt: "REICE UNAN" },
             { src: "../assets/covers/ni-bicu-wani.webp", alt: "Wani BICU" }
+          ]
+        },
+        PA: {
+          title: "Top PA · 90 / 90 / 90",
+          cap: "ANALÍTICA · CONTACTO · CPA",
+          covers: [
+            { src: "../assets/covers/pa-up-analitica.webp", alt: "Analítica UP" },
+            { src: "../assets/covers/pa-up-contacto_cientifico.webp", alt: "Contacto Científico UP" },
+            { src: "../assets/covers/pa-up-cpa_panama.webp", alt: "CPA Panamá UP" }
           ]
         }
       };
