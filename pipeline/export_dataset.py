@@ -125,7 +125,7 @@ def export_dataset(root: Path, out_dir: Path | None = None) -> dict[str, Any]:
     json_path = export_dir / json_name
 
     with csv_path.open("w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(fh, fieldnames=CSV_FIELDS)
+        writer = csv.DictWriter(fh, fieldnames=CSV_FIELDS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 

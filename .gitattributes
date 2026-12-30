@@ -1,0 +1,3 @@
+data/exports/*.csv text eol=lf
+data/exports/*.json text eol=lf
+data/exports/SHA256SUMS.txt text eol=lf
