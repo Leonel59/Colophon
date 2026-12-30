@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25779774"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25779774.svg" alt="DOI 10.5281/zenodo.25779774" /></a>
   <img src="https://img.shields.io/badge/Central%20America-6%2F6%20Countries-0d7a55?style=flat-square" alt="Central America 6/6 Countries" />
   <img src="https://img.shields.io/badge/Live%20Journals-203%20(100%25%20Covers)-a65712?style=flat-square" alt="203 Live Journals" />
   <img src="https://img.shields.io/badge/Live%20Articles-1%2C925%20(OAI--PMH)-1f2937?style=flat-square" alt="1,925 Live Articles" />
@@ -251,13 +252,16 @@ Open **`http://localhost:8090/web/`** (`HN`) or append **`?country=cr`**, **`?co
 ## Citation & Authorship
 
 **Luis Leonel Mejía Romero** — Tegucigalpa, Honduras  
-ORCID: [`0009-0002-4199-7460`](https://orcid.org/0009-0002-4199-7460) · GitHub: [`@Leonel59`](https://github.com/Leonel59)
+ORCID: [`0009-0002-4199-7460`](https://orcid.org/0009-0002-4199-7460) · GitHub: [`@Leonel59`](https://github.com/Leonel59) · DOI: [`10.5281/zenodo.25779774`](https://doi.org/10.5281/zenodo.25779774)
 
 ```bibtex
-@software{mejia_romero_2026_colophon,
-  author  = {Mejía Romero, Luis Leonel},
-  title   = {Colophon: Open Journal Health Index and Unified Observatory for Central American OJS Journals},
-  year    = {2026},
-  url     = {https://colofon.me}
+@dataset{mejia_romero_2026_colophon,
+  author    = {Mejía Romero, Luis Leonel},
+  title     = {Colophon: Open Journal Health Index Dataset for Central American OJS Journals (v1.0.0)},
+  year      = {2026},
+  version   = {v1.1.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25779774},
+  url       = {https://doi.org/10.5281/zenodo.25779774}
 }
 ```

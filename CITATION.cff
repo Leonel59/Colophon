@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "If you use Colophon or its audit snapshots in your research, please cite it using the metadata below."
-title: "Colophon: Open Journal Health Index and Unified Portal for Honduran OJS Journals"
+title: "Colophon: Open Journal Health Index Dataset for Central American OJS Journals"
 type: software
-version: 0.1.0
-date-released: 2026-12-23
+version: 1.1.0
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25779774"
 license: MIT
 repository-code: "https://github.com/Leonel59/Colophon"
 url: "https://colofon.me/"
@@ -17,11 +18,11 @@ keywords:
   - oai-pmh
   - crossref
   - orcid
+  - digital-preservation
   - bibliometrics
-  - honduras
   - central-america
 abstract: >-
-  Colophon is a zero-dependency, open, and reproducible observatory and unified
-  portal auditing six objective open-science infrastructure signals (HTTPS/SSL,
-  OAI-PMH, Crossref DOIs, 3-layer ORCID, Creative Commons license, and digital
-  preservation) across public OJS scientific journals in Honduras.
+  Colophon is a zero-dependency, open, and reproducible observatory auditing six
+  objective open-science infrastructure signals (HTTPS/SSL, OAI-PMH, Crossref
+  DOIs, ORCID, Creative Commons license, and digital preservation) across 203
+  live public OJS scientific journals in all six Central American countries.
