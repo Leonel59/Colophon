@@ -11,6 +11,7 @@ from pipeline import audit_aggregated as aa  # noqa: E402
 from pipeline import audit_ojs as ao  # noqa: E402
 from pipeline import build_api  # noqa: E402
 from pipeline import history  # noqa: E402
+from pipeline import monthly_refresh  # noqa: E402
 from pipeline import scoring  # noqa: E402
 
 
@@ -660,6 +661,32 @@ class TestPanamaSnapshotIntegrity(unittest.TestCase):
         counted = sum(len(b.get("articles", [])) for b in arts["by_slug"].values())
         self.assertEqual(arts["articles_saved"], counted)
         self.assertEqual(counted, 497)
+
+
+class TestMonthlyRefresh(unittest.TestCase):
+    def test_merge_preserving_metadata_keeps_covers_and_counts(self) -> None:
+        previous = {
+            "summary": {"camjol_count": 1, "independent_count": 0},
+            "journals": [
+                {
+                    "slug": "CEIBA",
+                    "cover_url": "https://camjol.info/cover.jpg",
+                    "host_type": "camjol",
+                    "evidence": {"orcids_article_html_hits": 3},
+                }
+            ],
+        }
+        fresh = {
+            "summary": {"journals_audited": 1},
+            "journals": [{"slug": "CEIBA", "evidence": {}}],
+        }
+        merged = monthly_refresh.merge_preserving_metadata(fresh, previous)
+        j = merged["journals"][0]
+        self.assertEqual(j["cover_url"], "https://camjol.info/cover.jpg")
+        self.assertEqual(j["host_type"], "camjol")
+        self.assertEqual(j["evidence"]["orcids_article_html_hits"], 3)
+        self.assertEqual(merged["summary"]["camjol_count"], 1)
+        self.assertEqual(merged["summary"]["independent_count"], 0)
 
 
 if __name__ == "__main__":

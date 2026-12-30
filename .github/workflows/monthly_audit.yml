@@ -1,0 +1,60 @@
+name: Monthly Live Audit
+
+on:
+  schedule:
+    # 1st day of every month at 06:00 UTC
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+    inputs:
+      country:
+        description: "Country code to audit (all, hn, cr, gt, sv, ni, pa)"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - hn
+          - cr
+          - gt
+          - sv
+          - ni
+          - pa
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    name: Refresh Central America Snapshots & Static API
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run monthly refresh runner
+        run: |
+          COUNTRY="${{ inputs.country || 'all' }}"
+          python pipeline/monthly_refresh.py --country "$COUNTRY" --delay 0.25 --doi-sample 5
+
+      - name: Verify snapshot integrity & unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit updated snapshots, history, and api/v1
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots/ api/v1/
+          if git diff --cached --quiet; then
+            echo "No snapshot changes to commit."
+            exit 0
+          fi
+          DATE_TAG=$(date -u +%Y-%m-%d)
+          git commit -m "chore(data): monthly live audit snapshot ($DATE_TAG)"
+          git push origin main
