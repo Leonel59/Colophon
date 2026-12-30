@@ -44,6 +44,14 @@
 
 ---
 
+## Why Colophon Exists
+
+Checking the technical health of OJS scientific journals across Central America has traditionally been manual, slow, and scattered: visiting portal after portal to verify whether TLS certificates are still valid, whether OAI-PMH responds cleanly, whether DOIs actually resolve in Crossref, whether author ORCIDs are exposed, whether a Creative Commons license is declared, and whether digital preservation is active.
+
+**Colophon was built to automate and make that entire audit reproducible.** With a single command — and an automated monthly cut on GitHub Actions — it audits **203 OJS journals across all 6 Central American countries**, publishes verifiable evidence with **SHA-256** checksums, and turns technical gaps into an actionable remediation guide for every editorial team.
+
+---
+
 ## Central America Benchmark (6/6 Countries)
 
 All figures come strictly from live, timestamped, reproducible snapshots (`data/snapshots/journals_*.json`). No scores, ISSNs, URLs, or counts are invented.

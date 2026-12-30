@@ -140,14 +140,15 @@ def export_dataset(root: Path, out_dir: Path | None = None) -> dict[str, Any]:
         "countries": countries_summary,
         "journals": rows,
     }
-    json_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    json_bytes = (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    json_path.write_bytes(json_bytes)
 
     sums_lines = [
         f"{sha256_bytes(csv_path.read_bytes())}  {csv_name}",
-        f"{sha256_bytes(json_path.read_bytes())}  {json_name}",
+        f"{sha256_bytes(json_bytes)}  {json_name}",
     ]
     sums_path = export_dir / "SHA256SUMS.txt"
-    sums_path.write_text("\n".join(sums_lines) + "\n", encoding="utf-8")
+    sums_path.write_bytes(("\n".join(sums_lines) + "\n").encode("utf-8"))
     return payload
 
 

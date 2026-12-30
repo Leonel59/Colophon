@@ -1,2 +1,2 @@
 f681d18f295be6042015a3abf91aa42b71022f22711c6f347c9433e467180966  colophon_ca_journals_v1.0.0.csv
-5abac0582f0cdf3dd00c363d34340e05056e60ff21e3bcceeb92c7cf3e7441fa  colophon_ca_journals_v1.0.0.json
+e037fd04121a540e94ceb9ac28f7676a30fa1e4623c7e767e9609c3c853993ad  colophon_ca_journals_v1.0.0.json
