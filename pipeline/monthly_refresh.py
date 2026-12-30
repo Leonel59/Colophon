@@ -48,6 +48,10 @@ def merge_preserving_metadata(fresh: dict[str, Any], previous: dict[str, Any] | 
             j["cover_url"] = prev_j["cover_url"]
         if not j.get("host_type") and prev_j.get("host_type"):
             j["host_type"] = prev_j["host_type"]
+        if not j.get("issn") and prev_j.get("issn"):
+            j["issn"] = prev_j["issn"]
+        if not j.get("institution") and prev_j.get("institution"):
+            j["institution"] = prev_j["institution"]
         prev_ev = prev_j.get("evidence") or {}
         ev = j.setdefault("evidence", {})
         for k in PRESERVE_EV_KEYS:

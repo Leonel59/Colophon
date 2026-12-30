@@ -671,6 +671,8 @@ class TestMonthlyRefresh(unittest.TestCase):
             "journals": [
                 {
                     "slug": "CEIBA",
+                    "issn": "0008-8692",
+                    "institution": "Zamorano",
                     "cover_url": "https://camjol.info/cover.jpg",
                     "host_type": "camjol",
                     "evidence": {"orcids_article_html_hits": 3},
@@ -679,10 +681,12 @@ class TestMonthlyRefresh(unittest.TestCase):
         }
         fresh = {
             "summary": {"journals_audited": 1},
-            "journals": [{"slug": "CEIBA", "evidence": {}}],
+            "journals": [{"slug": "CEIBA", "issn": None, "evidence": {}}],
         }
         merged = monthly_refresh.merge_preserving_metadata(fresh, previous)
         j = merged["journals"][0]
+        self.assertEqual(j["issn"], "0008-8692")
+        self.assertEqual(j["institution"], "Zamorano")
         self.assertEqual(j["cover_url"], "https://camjol.info/cover.jpg")
         self.assertEqual(j["host_type"], "camjol")
         self.assertEqual(j["evidence"]["orcids_article_html_hits"], 3)
