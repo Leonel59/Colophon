@@ -29,7 +29,7 @@ jobs:
           node-version: "20"
 
       - name: Check Python syntax
-        run: python -m py_compile pipeline/audit_ojs.py pipeline/audit_aggregated.py pipeline/build_api.py pipeline/history.py pipeline/monthly_refresh.py pipeline/scoring.py
+        run: python -m py_compile pipeline/audit_ojs.py pipeline/audit_aggregated.py pipeline/build_api.py pipeline/export_dataset.py pipeline/history.py pipeline/monthly_refresh.py pipeline/scoring.py
 
       - name: Run offline unit tests
         run: python -m unittest discover -s tests -v

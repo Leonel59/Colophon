@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from pipeline import audit_aggregated as aa  # noqa: E402
 from pipeline import audit_ojs as ao  # noqa: E402
 from pipeline import build_api  # noqa: E402
+from pipeline import export_dataset  # noqa: E402
 from pipeline import history  # noqa: E402
 from pipeline import monthly_refresh  # noqa: E402
 from pipeline import scoring  # noqa: E402
@@ -687,6 +688,37 @@ class TestMonthlyRefresh(unittest.TestCase):
         self.assertEqual(j["evidence"]["orcids_article_html_hits"], 3)
         self.assertEqual(merged["summary"]["camjol_count"], 1)
         self.assertEqual(merged["summary"]["independent_count"], 0)
+
+
+class TestDatasetExport(unittest.TestCase):
+    def test_consolidated_zenodo_export_and_checksums(self) -> None:
+        import json
+
+        root = Path(__file__).resolve().parent.parent
+        export_dir = root / "data" / "exports"
+        csv_path = export_dir / "colophon_ca_journals_v1.0.0.csv"
+        json_path = export_dir / "colophon_ca_journals_v1.0.0.json"
+        sums_path = export_dir / "SHA256SUMS.txt"
+
+        self.assertTrue(csv_path.exists())
+        self.assertTrue(json_path.exists())
+        self.assertTrue(sums_path.exists())
+
+        doc = json.loads(json_path.read_text(encoding="utf-8"))
+        self.assertEqual(doc["countries_count"], 6)
+        self.assertEqual(doc["journals_total"], 203)
+        self.assertEqual(len(doc["journals"]), 203)
+
+        # Verify SHA256SUMS matches actual files
+        for line in sums_path.read_text(encoding="utf-8").strip().splitlines():
+            expected_sha, fname = line.split("  ", 1)
+            actual_sha = export_dataset.sha256_bytes((export_dir / fname).read_bytes())
+            self.assertEqual(actual_sha, expected_sha)
+
+        # Validate .zenodo.json parses cleanly
+        z = json.loads((root / ".zenodo.json").read_text(encoding="utf-8"))
+        self.assertEqual(z["upload_type"], "dataset")
+        self.assertEqual(z["license"], "MIT")
 
 
 if __name__ == "__main__":

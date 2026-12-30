@@ -1,0 +1,38 @@
+{
+  "title": "Colophon: Open Journal Health Index Dataset for Central American OJS Journals (v1.0.0)",
+  "upload_type": "dataset",
+  "description": "Open, reproducible technical health audit dataset covering 203 live-audited Open Journal Systems (OJS) scientific journals across all 6 Central American countries (Costa Rica, Honduras, Nicaragua, Guatemala, Panama, El Salvador), including SSL/TLS, OAI-PMH 2.0, Crossref DOI resolution, ORCID exposure (including alternative marcxml format), Creative Commons licensing, and digital preservation signals (PKP PN, LOCKSS, CLOCKSS, Portico). Includes 1,925 real OAI-PMH article metadata links, static API v1 manifests with SHA-256 checksums, and transparent documentation of outages, expired TLS certificates, and WAF-gated portals.",
+  "creators": [
+    {
+      "name": "Mejía Romero, Luis Leonel",
+      "orcid": "0009-0002-4199-7460"
+    }
+  ],
+  "keywords": [
+    "Open Journal Systems",
+    "OJS",
+    "OAI-PMH",
+    "Central America",
+    "Open Science",
+    "ORCID",
+    "Crossref DOI",
+    "Digital Preservation",
+    "Scholarly Publishing",
+    "Bibliometrics"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "spa",
+  "related_identifiers": [
+    {
+      "identifier": "https://colofon.me",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Leonel59/Colophon",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
