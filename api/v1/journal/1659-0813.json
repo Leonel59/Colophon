@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T17:16:07Z",
-  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "generated_at": "2027-01-01T14:14:12Z",
+  "source_snapshot_sha256": "b68f16b7ae6f43a52bd546e46c23b38813de698346581ecd94a7025ed3527932",
   "country_code": "CR",
   "badge_svg": "badges/ucr-rgerontologia.svg",
   "journal": {
@@ -27,7 +27,7 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 41,
+        "days_remaining": 33,
         "expires_at": "2027-02-04"
       },
       "oai_valid": true,

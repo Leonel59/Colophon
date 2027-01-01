@@ -1,0 +1,385 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2027-01-01T14:15:28Z",
+  "region": "Guatemala (USAC + Portales Independientes)",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "summary": {
+    "journals_audited": 7,
+    "average_score": 46.1,
+    "ssl_ok": 7,
+    "oai_ok": 4,
+    "doi_ok": 3,
+    "orcid_ok": 1,
+    "license_ok": 2,
+    "preservation_ok": 1
+  },
+  "journals": [
+    {
+      "slug": "gt-medicina-ufm",
+      "name": "Revista de la Facultad de Medicina",
+      "repository_name_oai": "Revista de la Facultad de Medicina",
+      "institution": "Universidad Francisco Marroquín (UFM)",
+      "country_code": "GT",
+      "issn": "2304-5329",
+      "url": "https://revista-medicina.ufm.edu/index.php/revista",
+      "oai_url": "https://revista-medicina.ufm.edu/index.php/revista/oai",
+      "http_status": 200,
+      "score": 85,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 66,
+          "expires_at": "2027-03-08"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-03-03T14:57:10Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_biblat",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.37345/23045329.v1i23.67",
+          "10.37345/23045329.v1i23.57",
+          "10.37345/23045329.v1i22.51",
+          "10.37345/23045329.v1i22.45",
+          "10.37345/23045329.v1i20.38"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "independent",
+      "cover_url": "https://revista-medicina.ufm.edu/public/journals/1/cover_issue_44_es.jpg"
+    },
+    {
+      "slug": "gt-psicologos",
+      "name": "Revista Psicólogos",
+      "repository_name_oai": "Revista Psicólogos",
+      "institution": "Colegio de Psicólogos de Guatemala",
+      "country_code": "GT",
+      "issn": "2225-0816",
+      "url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista",
+      "oai_url": "https://ojs.colegiodepsicologos.org.gt/index.php/revista/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 87,
+          "expires_at": "2027-03-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-04-08T19:08:11Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.59205/rp.v9i24.5",
+          "10.59205/rp.v9i24",
+          "10.59205/rp.v9i24.5.g1",
+          "10.59205/rp.v7i20.6",
+          "10.59205/rp.v7i20"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://ojs.colegiodepsicologos.org.gt/public/journals/1/cover_issue_35_es_ES.jpg"
+    },
+    {
+      "slug": "gt-revmed",
+      "name": "Revista Médica (Colegio de Médicos y Cirujanos de Guatemala)",
+      "repository_name_oai": "Revista médica (Colegio de Médicos y Cirujanos de Guatemala)",
+      "institution": "Colegio de Médicos y Cirujanos de Guatemala",
+      "country_code": "GT",
+      "issn": "2074-7004",
+      "url": "https://revistamedicagt.org/index.php/RevMedGuatemala",
+      "oai_url": "https://revistamedicagt.org/index.php/RevMedGuatemala/oai",
+      "http_status": 200,
+      "score": 60,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 67,
+          "expires_at": "2027-03-09"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-09-01T19:17:45Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.36109/rmg.v155i1.33",
+          "10.36109/rmg.v155i1.32",
+          "10.36109/rmg.v155i1.31",
+          "10.36109/rmg.v155i1.30",
+          "10.36109/rmg.v155i1.29"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistamedicagt.org/public/journals/1/cover_issue_37_es.png"
+    },
+    {
+      "slug": "gt-rcmv-udv",
+      "name": "Revista de Ciencias Médicas y de la Vida",
+      "repository_name_oai": "Revista de Ciencias Médicas y de la Vida",
+      "institution": "Universidad Da Vinci de Guatemala (UDV)",
+      "country_code": "GT",
+      "issn": "2958-9533",
+      "url": "https://editorial.udv.edu.gt/index.php/RCMV",
+      "oai_url": "https://editorial.udv.edu.gt/index.php/RCMV/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 171,
+          "expires_at": "2027-06-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-05-16T20:52:10Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_biblat",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 44,
+        "orcids_detected_oai_alt": 44,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 1,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://editorial.udv.edu.gt/public/journals/4/cover_issue_4_es_ES.jpg"
+    },
+    {
+      "slug": "gt-opusmagna",
+      "name": "Opus Magna Constitucional",
+      "repository_name_oai": null,
+      "institution": "Corte de Constitucionalidad de Guatemala",
+      "country_code": "GT",
+      "issn": "2707-9856",
+      "url": "https://opusmagna.cc.gob.gt/index.php/revista",
+      "oai_url": "https://opusmagna.cc.gob.gt/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 69,
+          "expires_at": "2027-03-11"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://opusmagna.cc.gob.gt/public/journals/1/cover_issue_24_es_ES.jpg"
+    },
+    {
+      "slug": "gt-rcientifica",
+      "name": "Revista Científica",
+      "repository_name_oai": null,
+      "institution": "Universidad de San Carlos de Guatemala (USAC)",
+      "country_code": "GT",
+      "issn": "2070-8246",
+      "url": "https://rcientifica.usac.edu.gt/index.php/revista",
+      "oai_url": "https://rcientifica.usac.edu.gt/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 69,
+          "expires_at": "2027-03-11"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "usac",
+      "cover_url": "https://rcientifica.usac.edu.gt/public/journals/1/cover_issue_50_es.png"
+    },
+    {
+      "slug": "gt-cunsurori",
+      "name": "Revista Naturaleza, Sociedad y Ambiente",
+      "repository_name_oai": null,
+      "institution": "USAC — Centro Universitario de Sur Oriente (CUNSURORI)",
+      "country_code": "GT",
+      "issn": "2313-786X",
+      "url": "https://revistacunsurori.com/index.php/revista",
+      "oai_url": "https://revistacunsurori.com/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 42,
+          "expires_at": "2027-02-13"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "usac",
+      "cover_url": "https://revistacunsurori.com/public/journals/1/cover_issue_15_es.png"
+    }
+  ]
+}

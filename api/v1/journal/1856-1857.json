@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-01T14:14:12Z",
+  "source_snapshot_sha256": "b68f16b7ae6f43a52bd546e46c23b38813de698346581ecd94a7025ed3527932",
+  "country_code": "CR",
+  "badge_svg": "badges/ucr-rrehmlac.svg",
+  "journal": {
+    "slug": "ucr-rrehmlac",
+    "name": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
+    "repository_name_oai": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
+    "institution": "Universidad de Costa Rica (UCR)",
+    "country_code": "CR",
+    "issn": "1856-1857",
+    "url": "https://revistas.ucr.ac.cr/index.php/rrehmlac",
+    "oai_url": "https://revistas.ucr.ac.cr/index.php/rrehmlac/oai",
+    "http_status": 200,
+    "score": 100,
+    "grade": "Alta",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "ok",
+      "license": "ok",
+      "preservation": "ok"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 33,
+        "expires_at": "2027-02-04"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2026-01-28T22:19:08Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 4,
+      "dois_sample": [
+        "10.15517/13y1gv85",
+        "10.15517/av39vv68",
+        "10.15517/x3v14m03",
+        "10.15517/a68sgy44",
+        "10.15517/f634xj54"
+      ],
+      "orcids_detected_oai": 7,
+      "orcids_detected_oai_alt": 7,
+      "oai_alt_format_with_orcid": "marcxml",
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": [
+        "CLOCKSS",
+        "LOCKSS"
+      ]
+    },
+    "host_type": "ucr",
+    "cover_url": "https://revistas.ucr.ac.cr/public/journals/43/cover_issue_446_es.png"
+  }
+}

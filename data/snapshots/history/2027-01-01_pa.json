@@ -1,0 +1,2988 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2027-01-01T14:47:00Z",
+  "region": "Panamá (UP + UDELAS + Independientes)",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "summary": {
+    "journals_audited": 54,
+    "average_score": 74.6,
+    "ssl_ok": 54,
+    "oai_ok": 51,
+    "doi_ok": 34,
+    "orcid_ok": 34,
+    "license_ok": 48,
+    "preservation_ok": 2
+  },
+  "journals": [
+    {
+      "slug": "pa-up-analitica",
+      "name": "Analítica",
+      "repository_name_oai": "Analítica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2805-1815",
+      "url": "https://revistas.up.ac.pa/index.php/analitica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/analitica/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2021-10-13T00:07:12Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2805-1815.4309",
+          "10.48204/2805-1815.4310",
+          "10.48204/2805-1815.4312",
+          "10.48204/2805-1815.4313",
+          "10.48204/2805-1815.4327"
+        ],
+        "orcids_detected_oai": 19,
+        "orcids_detected_oai_alt": 19,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/33/cover_issue_843_es_ES.png"
+    },
+    {
+      "slug": "pa-up-contacto_cientifico",
+      "name": "Contacto Científico",
+      "repository_name_oai": "Contacto Científico",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2710-7825",
+      "url": "https://revistas.up.ac.pa/index.php/contacto_cientifico",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contacto_cientifico/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-11-23T02:18:54Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 47,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2710-7825.4244",
+          "10.48204/2710-7825.4245",
+          "10.48204/2710-7825.4246",
+          "10.48204/2710-7825.4247",
+          "10.48204/2710-7825.4248"
+        ],
+        "orcids_detected_oai": 38,
+        "orcids_detected_oai_alt": 38,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/34/cover_issue_745_es_ES.png"
+    },
+    {
+      "slug": "pa-up-cpa_panama",
+      "name": "CPA Panamá",
+      "repository_name_oai": "CPA Panamá",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2015-2024",
+      "url": "https://revistas.up.ac.pa/index.php/cpa_panama",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cpa_panama/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-01-20T01:23:26Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2953-3147.4096",
+          "10.48204/2953-3147.4097",
+          "10.48204/2953-3147.4098",
+          "10.48204/2953-3147.4099",
+          "10.48204/2953-3147.4101"
+        ],
+        "orcids_detected_oai": 16,
+        "orcids_detected_oai_alt": 16,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/35/cover_issue_776_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-cuadernos_coyuntura",
+      "name": "Cuadernos de Coyuntura",
+      "repository_name_oai": "Cuadernos de Coyuntura",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2308-7900",
+      "url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cuadernos_coyuntura/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-01-31T01:57:27Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.cc.n1.a4283",
+          "10.48204/j.cc.n1.a4284",
+          "10.48204/j.cc.n1.a4285",
+          "10.48204/j.cc.n1.a4286",
+          "10.48204/j.cc.n1.a4287"
+        ],
+        "orcids_detected_oai": 17,
+        "orcids_detected_oai_alt": 17,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/41/cover_issue_867_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-d_economia",
+      "name": "D´Economía",
+      "repository_name_oai": "D´Economía",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1982-2018",
+      "url": "https://revistas.up.ac.pa/index.php/D_ECONOMIA",
+      "oai_url": "https://revistas.up.ac.pa/index.php/D_ECONOMIA/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-09-01T01:17:47Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2710-7744.4230",
+          "10.48204/2710-7744.4231",
+          "10.48204/2710-7744.4232",
+          "10.48204/2710-7744.4234",
+          "10.48204/2710-7744.4235"
+        ],
+        "orcids_detected_oai": 18,
+        "orcids_detected_oai_alt": 18,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/28/cover_issue_706_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-enfoque",
+      "name": "Enfoque",
+      "repository_name_oai": "Enfoque",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2022-2024",
+      "url": "https://revistas.up.ac.pa/index.php/enfoque",
+      "oai_url": "https://revistas.up.ac.pa/index.php/enfoque/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2021-05-25T06:15:40Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.enfoque.v33n29.a3957",
+          "10.48204/j.enfoque.v33n29.a3958",
+          "10.48204/j.enfoque.v33n29.a3959",
+          "10.48204/j.enfoque.v33n29.a3960",
+          "10.48204/j.enfoque.v33n29.a3961"
+        ],
+        "orcids_detected_oai": 17,
+        "orcids_detected_oai_alt": 17,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/4/cover_issue_816_es_ES.png"
+    },
+    {
+      "slug": "pa-up-graphosmedia",
+      "name": "Graphosmedia",
+      "repository_name_oai": "Graphosmedia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3072-9777",
+      "url": "https://revistas.up.ac.pa/index.php/graphosmedia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/graphosmedia/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-04-14T23:57:57Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 21,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.graphos.v1n1.a6489",
+          "10.48204/j.graphos.v1n1.a6490",
+          "10.48204/j.graphos.v1n1.a6491",
+          "10.48204/j.graphos.v1n1.a6492",
+          "10.48204/j.graphos.v1n1.a6493"
+        ],
+        "orcids_detected_oai": 25,
+        "orcids_detected_oai_alt": 25,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/57/cover_issue_833_es_ES.png"
+    },
+    {
+      "slug": "pa-up-innovision",
+      "name": "Innovisión",
+      "repository_name_oai": "Innovisión",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.up.ac.pa/index.php/innovision",
+      "oai_url": "https://revistas.up.ac.pa/index.php/innovision/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-31T03:33:05Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 27,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/3073-0007.8070",
+          "10.48204/3073-0007.8071",
+          "10.48204/3073-0007.8072",
+          "10.48204/3073-0007.8073",
+          "10.48204/3073-0007.8074"
+        ],
+        "orcids_detected_oai": 47,
+        "orcids_detected_oai_alt": 47,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/59/cover_issue_824_es_ES.png"
+    },
+    {
+      "slug": "pa-up-mas_tic",
+      "name": "Más TIC",
+      "repository_name_oai": "Más TIC",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.up.ac.pa/index.php/mas_tic",
+      "oai_url": "https://revistas.up.ac.pa/index.php/mas_tic/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-03-07T04:11:02Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 17,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/3072-9696.6337",
+          "10.48204/3072-9696.6355",
+          "10.48204/3072-9696.6356",
+          "10.48204/3072-9696.6357",
+          "10.48204/3072-9696.6358"
+        ],
+        "orcids_detected_oai": 27,
+        "orcids_detected_oai_alt": 27,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/54/cover_issue_671_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-rea",
+      "name": "REA: Revista Científica Especializada en Educación y Ambiente",
+      "repository_name_oai": "REA: Revista Científica Especializada en Educación y Ambiente",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2953-2981",
+      "url": "https://revistas.up.ac.pa/index.php/rea",
+      "oai_url": "https://revistas.up.ac.pa/index.php/rea/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-05-12T02:20:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/rea.v2n2.4413",
+          "10.48204/rea.v2n2.4414",
+          "10.48204/rea.v2n2.4415",
+          "10.48204/rea.v2n2.4416",
+          "10.48204/rea.v2n2.4417"
+        ],
+        "orcids_detected_oai": 57,
+        "orcids_detected_oai_alt": 57,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/39/cover_issue_853_es_ES.png"
+    },
+    {
+      "slug": "pa-up-redepsic",
+      "name": "REDEPSIC",
+      "repository_name_oai": "REDEPSIC",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.up.ac.pa/index.php/redepsic",
+      "oai_url": "https://revistas.up.ac.pa/index.php/redepsic/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-01-19T20:06:55Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/red.v2n2.4007",
+          "10.48204/red.v2n2.4017",
+          "10.48204/red.v2n2.4020",
+          "10.48204/red.v2n2.4022",
+          "10.48204/red.v2n2.4023"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/36/journalThumbnail_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-reicit",
+      "name": "REICIT",
+      "repository_name_oai": "REICIT",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1502-1503",
+      "url": "https://revistas.up.ac.pa/index.php/REICIT",
+      "oai_url": "https://revistas.up.ac.pa/index.php/REICIT/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-08-16T20:53:06Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/reict.v3n1.3947",
+          "10.48204/reict.v3n1.3948",
+          "10.48204/reict.v3n1.3949",
+          "10.48204/reict.v3n1.3950",
+          "10.48204/reict.v3n1.3951"
+        ],
+        "orcids_detected_oai": 21,
+        "orcids_detected_oai_alt": 21,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/32/cover_issue_865_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-revcolciencia",
+      "name": "Revista Colegiada de Ciencia",
+      "repository_name_oai": "Revista Colegiada de Ciencia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1945-2025",
+      "url": "https://revistas.up.ac.pa/index.php/revcolciencia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revcolciencia/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-10-10T19:02:01Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.colegiada.v5n1.a4397",
+          "10.48204/j.colegiada.v5n1.a4399",
+          "10.48204/j.colegiada.v5n1.a4400",
+          "10.48204/j.colegiada.v5n1.a4401",
+          "10.48204/j.colegiada.v5n1.a4403"
+        ],
+        "orcids_detected_oai": 18,
+        "orcids_detected_oai_alt": 18,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/21/cover_issue_842_es_ES.png"
+    },
+    {
+      "slug": "pa-up-contacto",
+      "name": "Revista Contacto",
+      "repository_name_oai": "Revista Contacto",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2010-2025",
+      "url": "https://revistas.up.ac.pa/index.php/contacto",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contacto/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2021-09-15T21:18:30Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/contacto.v3n2.4423",
+          "10.48204/contacto.v3n2.4424",
+          "10.48204/contacto.v3n2.4426",
+          "10.48204/contacto.v3n2.4428",
+          "10.48204/contacto.v3n2.4430"
+        ],
+        "orcids_detected_oai": 20,
+        "orcids_detected_oai_alt": 20,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/30/cover_issue_862_es_ES.png"
+    },
+    {
+      "slug": "pa-up-holon",
+      "name": "Revista Holón",
+      "repository_name_oai": "Revista Holón",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.up.ac.pa/index.php/holon",
+      "oai_url": "https://revistas.up.ac.pa/index.php/holon/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-08-12T00:57:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.holon.n4.a4301",
+          "10.48204/j.holon.n1.a4797",
+          "10.48204/j.holon.n1.a4798",
+          "10.48204/j.holon.n1.a4799",
+          "10.48204/j.holon.n1.a4800"
+        ],
+        "orcids_detected_oai": 19,
+        "orcids_detected_oai_alt": 19,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/40/cover_issue_860_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-investigaciones_agropecuarias",
+      "name": "Revista Investigaciones Agropecuarias",
+      "repository_name_oai": "Revista Investigaciones Agropecuarias",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2644-3856",
+      "url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias",
+      "oai_url": "https://revistas.up.ac.pa/index.php/investigaciones_agropecuarias/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-12-31T01:59:10Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.ia.v6n1.a4514",
+          "10.48204/j.ia.v6n1.a4515",
+          "10.48204/j.ia.v6n1.a4516",
+          "10.48204/j.ia.v6n1.a4517",
+          "10.48204/j.ia.v6n1.a4518"
+        ],
+        "orcids_detected_oai": 9,
+        "orcids_detected_oai_alt": 9,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/12/cover_issue_861_es_ES.png"
+    },
+    {
+      "slug": "pa-up-rev_pma_ciencias_sociales",
+      "name": "Revista Panameña de Ciencias Sociales",
+      "repository_name_oai": "Revista Panameña de Ciencias Sociales",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2710-7531",
+      "url": "https://revistas.up.ac.pa/index.php/rev_pma_ciencias_sociales",
+      "oai_url": "https://revistas.up.ac.pa/index.php/rev_pma_ciencias_sociales/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-09-06T21:49:16Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2710-7531.5155",
+          "10.48204/2710-7531.5156",
+          "10.48204/2710-7531.5157",
+          "10.48204/2710-7531.5158",
+          "10.48204/2710-7531.5162"
+        ],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/29/cover_issue_752_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-semilla_este",
+      "name": "Revista Semilla del Este",
+      "repository_name_oai": "Revista Semilla del Este",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2710-7469",
+      "url": "https://revistas.up.ac.pa/index.php/semilla_este",
+      "oai_url": "https://revistas.up.ac.pa/index.php/semilla_este/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-05-03T03:25:40Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 2,
+        "dois_resolved_crossref": 2,
+        "dois_sample": [
+          "10.48204/semillaeste.v4n1.4425",
+          "10.48204/semillaeste.v4n1.4427"
+        ],
+        "orcids_detected_oai": 32,
+        "orcids_detected_oai_alt": 32,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/27/cover_issue_841_es_ES.png"
+    },
+    {
+      "slug": "pa-up-scientific_journal",
+      "name": "Scientific journal T&E",
+      "repository_name_oai": "Scientific journal T&E",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3072-9653",
+      "url": "https://revistas.up.ac.pa/index.php/scientific_journal",
+      "oai_url": "https://revistas.up.ac.pa/index.php/scientific_journal/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-10-08T00:00:23Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 33,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/3072-9653.5667",
+          "10.48204/3072-9653.5668",
+          "10.48204/3072-9653.5669",
+          "10.48204/3072-9653.5670",
+          "10.48204/3072-9653.5671"
+        ],
+        "orcids_detected_oai": 39,
+        "orcids_detected_oai_alt": 39,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/46/cover_issue_636_es_ES.png"
+    },
+    {
+      "slug": "pa-up-synergia",
+      "name": "Synergía",
+      "repository_name_oai": "Synergía",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2953-2973",
+      "url": "https://revistas.up.ac.pa/index.php/synergia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/synergia/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-05-05T04:30:37Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/synergia.v2n2.4450",
+          "10.48204/synergia.v2n2.4451",
+          "10.48204/synergia.v2n2.4452",
+          "10.48204/synergia.v2n2.4453",
+          "10.48204/synergia.v2n2.4454"
+        ],
+        "orcids_detected_oai": 17,
+        "orcids_detected_oai_alt": 17,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/38/cover_issue_847_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-vanguardiajuridica",
+      "name": "Vanguardia Jurídica",
+      "repository_name_oai": "Vanguardia Jurídica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2992-6629",
+      "url": "https://revistas.up.ac.pa/index.php/vanguardiajuridica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/vanguardiajuridica/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-02-26T23:50:45Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 36,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2992-6629.5507",
+          "10.48204/2992-6629.5510",
+          "10.48204/2992-6629.5512",
+          "10.48204/2992-6629.5514",
+          "10.48204/2992-6629.5518"
+        ],
+        "orcids_detected_oai": 23,
+        "orcids_detected_oai_alt": 23,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/44/cover_issue_782_es_ES.jpg"
+    },
+    {
+      "slug": "pa-usma-ipc",
+      "name": "Investigación y Pensamiento Crítico",
+      "repository_name_oai": "Investigación y Pensamiento Crítico",
+      "institution": "Universidad Católica Santa María La Antigua (USMA)",
+      "country_code": "PA",
+      "issn": "1812-3864",
+      "url": "https://revistas.usma.ac.pa/ojs/index.php/ipc",
+      "oai_url": "https://revistas.usma.ac.pa/ojs/index.php/ipc/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 70,
+          "expires_at": "2027-03-12"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-04-08T19:45:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.37387/ipc.v7i1.1",
+          "10.37387/ipc.v2i3.19",
+          "10.37387/ipc.v2i3.20",
+          "10.37387/ipc.v2i3.22",
+          "10.37387/ipc.v2i3.23"
+        ],
+        "orcids_detected_oai": 4,
+        "orcids_detected_oai_alt": 4,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.usma.ac.pa/ojs/public/journals/1/cover_issue_68_es_ES.png"
+    },
+    {
+      "slug": "pa-up-guacamaya",
+      "name": "Revista Científica Guacamaya",
+      "repository_name_oai": "Revista Científica Guacamaya",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2001-2026",
+      "url": "https://revistas.up.ac.pa/index.php/guacamaya",
+      "oai_url": "https://revistas.up.ac.pa/index.php/guacamaya/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-12-12T22:36:22Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.48204/j.guacamaya.v8n1.a4314",
+          "10.48204/j.guacamaya.v8n1.a4315",
+          "10.48204/j.guacamaya.v8n1.a4316",
+          "10.48204/j.guacamaya.v8n1.a4317",
+          "10.48204/j.guacamaya.v8n1.a4318"
+        ],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/11/cover_issue_846_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-saberes_apudep",
+      "name": "Revista Saberes APUDEP",
+      "repository_name_oai": "Revista Saberes APUDEP",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2953-321X",
+      "url": "https://revistas.up.ac.pa/index.php/saberes_apudep",
+      "oai_url": "https://revistas.up.ac.pa/index.php/saberes_apudep/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-08-23T23:58:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.saberes.v6n2.a4077",
+          "10.48204/j.saberes.v6n2.a4079",
+          "10.48204/j.saberes.v6n2.a4080",
+          "10.48204/j.saberes.v6n2.a4081",
+          "10.48204/j.saberes.v6n2.a4082"
+        ],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/10/cover_issue_758_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-accion_reflexion_educativa",
+      "name": "Acción y Reflexión Educativa",
+      "repository_name_oai": "Acción y Reflexión Educativa",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2644-3775",
+      "url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa",
+      "oai_url": "https://revistas.up.ac.pa/index.php/accion_reflexion_educativa/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-12-26T21:56:37Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.are.n46a1",
+          "10.48204/j.are.n47.a2580",
+          "10.48204/j.are.n47.a2581",
+          "10.48204/j.are.n47.a2582",
+          "10.48204/j.are.n47.a2583"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/8/cover_issue_848_es_ES.png"
+    },
+    {
+      "slug": "pa-up-anuario_derecho",
+      "name": "Anuario de Derecho",
+      "repository_name_oai": "Anuario de Derecho",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2953-299X",
+      "url": "https://revistas.up.ac.pa/index.php/anuario_derecho",
+      "oai_url": "https://revistas.up.ac.pa/index.php/anuario_derecho/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-05-02T22:03:35Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.aderecho.n48a14",
+          "10.48204/j.aderecho.n48a15",
+          "10.48204/j.aderecho.n48a16",
+          "10.48204/j.aderecho.n48a1",
+          "10.48204/j.aderecho.n48a17"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/22/cover_issue_687_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-centros",
+      "name": "Centros: Revista Científica Universitaria",
+      "repository_name_oai": "Centros: Revista Científica Universitaria",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2953-3007",
+      "url": "https://revistas.up.ac.pa/index.php/centros",
+      "oai_url": "https://revistas.up.ac.pa/index.php/centros/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-12-22T01:45:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.centros.v12n2.a4037",
+          "10.48204/j.centros.v12n2.a4038",
+          "10.48204/j.centros.v12n2.a4039",
+          "10.48204/j.centros.v12n2.a4040",
+          "10.48204/j.centros.v12n2.a4041"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/1/cover_issue_844_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-cuadernos_nacionales",
+      "name": "Cuadernos Nacionales",
+      "repository_name_oai": "Cuadernos Nacionales",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2644-4054",
+      "url": "https://revistas.up.ac.pa/index.php/cuadernos_nacionales",
+      "oai_url": "https://revistas.up.ac.pa/index.php/cuadernos_nacionales/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-09-04T21:46:31Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.cnacionales.n33.a4159",
+          "10.48204/j.cnacionales.n33.a4160",
+          "10.48204/j.cnacionales.n33.a4161",
+          "10.48204/j.cnacionales.n33.a4162",
+          "10.48204/j.cnacionales.n33.a4163"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/13/cover_issue_823_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-mesoamericana",
+      "name": "Mesoamericana",
+      "repository_name_oai": "Mesoamericana",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.up.ac.pa/index.php/mesoamericana",
+      "oai_url": "https://revistas.up.ac.pa/index.php/mesoamericana/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-09-06T02:15:11Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.mesoamericana.v26n1.a5071",
+          "10.48204/j.mesoamericana.v26n1.a5073",
+          "10.48204/j.mesoamericana.v26n1.a5074",
+          "10.48204/j.mesoamericana.v26n1.a5075",
+          "10.48204/j.mesoamericana.v26n1.a5077"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/15/cover_issue_839_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-oppinara",
+      "name": "Oppinara",
+      "repository_name_oai": "Oppinara",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3122-6140",
+      "url": "https://revistas.up.ac.pa/index.php/oppinara",
+      "oai_url": "https://revistas.up.ac.pa/index.php/oppinara/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-23T01:43:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 8,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 7,
+        "orcids_detected_oai_alt": 7,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": [
+          "LOCKSS"
+        ]
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/63/cover_issue_733_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-orbis_cognita",
+      "name": "Revista Científica Orbis Cógnita",
+      "repository_name_oai": "Revista Científica Orbis Cógnita",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2000-2025",
+      "url": "https://revistas.up.ac.pa/index.php/orbis_cognita",
+      "oai_url": "https://revistas.up.ac.pa/index.php/orbis_cognita/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-01-11T18:22:30Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.orbis.v6n2.a3119",
+          "10.48204/j.orbis.v7n2.a4149",
+          "10.48204/j.orbis.v7n2.a4153",
+          "10.48204/j.orbis.v7n2.a4156",
+          "10.48204/j.orbis.v7n2.a4157"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/9/cover_issue_818_es_ES.png"
+    },
+    {
+      "slug": "pa-up-revista_colon_ctn",
+      "name": "Revista Colón Ciencias, Tecnología y Negocios",
+      "repository_name_oai": "Revista Colón Ciencias, Tecnología y Negocios",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2313-7819",
+      "url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revista_colon_ctn/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-01-29T09:44:00Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 4,
+        "dois_sample": [
+          "10.48204/j.colonciencias.v9n2.a3595",
+          "10.48204/j.colonciencias.v10n2.a4137",
+          "10.48204/j.colonciencias.v10n2.a4138",
+          "10.48204/j.colonciencias.v10n2.a4139",
+          "10.48204/j.colonciencias.v10n2.a4140"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/5/cover_issue_751_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-faeco_sapiens",
+      "name": "Revista FAECO Sapiens",
+      "repository_name_oai": "Revista FAECO Sapiens",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2020-2021",
+      "url": "https://revistas.up.ac.pa/index.php/faeco_sapiens",
+      "oai_url": "https://revistas.up.ac.pa/index.php/faeco_sapiens/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2021-01-27T02:04:04Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.faeco.v6n2.a4005",
+          "10.48204/j.faeco.v6n2.a4006",
+          "10.48204/j.faeco.v6n2.a4009",
+          "10.48204/j.faeco.v6n2.a4010",
+          "10.48204/j.faeco.v6n2.a4011"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/19/cover_issue_777_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-susbcity",
+      "name": "SusBCity",
+      "repository_name_oai": "SusBCity",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2710-7426",
+      "url": "https://revistas.up.ac.pa/index.php/SusBCity",
+      "oai_url": "https://revistas.up.ac.pa/index.php/SusBCity/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-05-23T15:33:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 40,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/2710-7426.4774",
+          "10.48204/2710-7426.4775",
+          "10.48204/2710-7426.4776",
+          "10.48204/2710-7426.4777",
+          "10.48204/2710-7426.4778"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/18/cover_issue_742_es_ES.png"
+    },
+    {
+      "slug": "pa-up-antataura",
+      "name": "Visión Antataura",
+      "repository_name_oai": "Visión Antataura",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2520-9892",
+      "url": "https://revistas.up.ac.pa/index.php/antataura",
+      "oai_url": "https://revistas.up.ac.pa/index.php/antataura/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-06-17T22:39:37Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.48204/j.vian.v7n1.a3923",
+          "10.48204/j.vian.v7n1.a3924",
+          "10.48204/j.vian.v7n1.a3925",
+          "10.48204/j.vian.v7n1.a3927",
+          "10.48204/j.vian.v7n1.a3928"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/2/cover_issue_779_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-contraloria_fiscaliza",
+      "name": "Contraloría Fiscaliza",
+      "repository_name_oai": "Contraloría Fiscaliza",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3072-9696",
+      "url": "https://revistas.up.ac.pa/index.php/contraloria_fiscaliza",
+      "oai_url": "https://revistas.up.ac.pa/index.php/contraloria_fiscaliza/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-11-06T20:36:23Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 11,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 1,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/3072-9688.5986"
+        ],
+        "orcids_detected_oai": 20,
+        "orcids_detected_oai_alt": 20,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/49/cover_issue_559_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-catedra",
+      "name": "Cátedra",
+      "repository_name_oai": "Cátedra",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1826-2026",
+      "url": "https://revistas.up.ac.pa/index.php/catedra",
+      "oai_url": "https://revistas.up.ac.pa/index.php/catedra/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-03-31T05:18:19Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/j.catedra.n23.a4182",
+          "10.48204/j.catedra.n23.a4183",
+          "10.48204/j.catedra.n23.a4184",
+          "10.48204/j.catedra.n23.a4185",
+          "10.48204/j.catedra.n23.a4186"
+        ],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/16/cover_issue_775_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-iustitia",
+      "name": "De iustitia et lege",
+      "repository_name_oai": "De iustitia et lege",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3072-9785",
+      "url": "https://revistas.up.ac.pa/index.php/iustitia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/iustitia/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-07T18:23:55Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 35,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/j.iustitia.v1n1.a6435",
+          "10.48204/j.iustitia.v1n1.a6464",
+          "10.48204/j.iustitia.v1n1.a6465",
+          "10.48204/j.iustitia.v1n1.a6466",
+          "10.48204/j.iustitia.v1n1.a6467"
+        ],
+        "orcids_detected_oai": 21,
+        "orcids_detected_oai_alt": 21,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/55/cover_issue_728_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-encuentros_educativos",
+      "name": "Encuentros educativos",
+      "repository_name_oai": "Encuentros educativos",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3072-9998",
+      "url": "https://revistas.up.ac.pa/index.php/encuentros_educativos",
+      "oai_url": "https://revistas.up.ac.pa/index.php/encuentros_educativos/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-10-02T18:24:11Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 10,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 23,
+        "orcids_detected_oai_alt": 23,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/60/cover_issue_679_es_ES.png"
+    },
+    {
+      "slug": "pa-up-enfoques_realidad",
+      "name": "Enfoques de la realidad nacional e internacional",
+      "repository_name_oai": "Enfoques de la realidad nacional e internacional",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3122-6213",
+      "url": "https://revistas.up.ac.pa/index.php/enfoques_realidad",
+      "oai_url": "https://revistas.up.ac.pa/index.php/enfoques_realidad/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-11-23T14:55:23Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 11,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 12,
+        "orcids_detected_oai_alt": 12,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/64/cover_issue_769_es_ES.png"
+    },
+    {
+      "slug": "pa-up-punto_educativo",
+      "name": "Punto educativo",
+      "repository_name_oai": "Punto educativo",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1012-1029",
+      "url": "https://revistas.up.ac.pa/index.php/punto_educativo",
+      "oai_url": "https://revistas.up.ac.pa/index.php/punto_educativo/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-10-08T21:27:34Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 34,
+        "orcids_detected_oai_alt": 34,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/45/cover_issue_675_es_ES.png"
+    },
+    {
+      "slug": "pa-up-reciemt",
+      "name": "Reciemt",
+      "repository_name_oai": "Reciemt",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3122-6159",
+      "url": "https://revistas.up.ac.pa/index.php/reciemt",
+      "oai_url": "https://revistas.up.ac.pa/index.php/reciemt/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-05-20T02:28:49Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 22,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 29,
+        "orcids_detected_oai_alt": 29,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/61/cover_issue_864_es_ES.png"
+    },
+    {
+      "slug": "pa-up-scientia",
+      "name": "Scientia",
+      "repository_name_oai": "Scientia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2710-7647",
+      "url": "https://revistas.up.ac.pa/index.php/scientia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/scientia/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-06-28T02:55:44Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/j.scientia.v32n2.a3122",
+          "10.48204/j.scientia.v32n2.a3125",
+          "10.48204/j.scientia.v32n2.a3126",
+          "10.48204/j.scientia.v32n2.a3127",
+          "10.48204/j.scientia.v32n2.a3128"
+        ],
+        "orcids_detected_oai": 3,
+        "orcids_detected_oai_alt": 3,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/7/cover_issue_813_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-vinculacion_universidad_sociedad",
+      "name": "Vinculación universidad y sociedad",
+      "repository_name_oai": "Vinculación universidad y sociedad",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "1988-2019",
+      "url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad",
+      "oai_url": "https://revistas.up.ac.pa/index.php/vinculacion_universidad_sociedad/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-08-31T00:21:32Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/3072-9629.5620",
+          "10.48204/3072-9629.5621",
+          "10.48204/3072-9629.5623",
+          "10.48204/3072-9629.5624",
+          "10.48204/3072-9629.5625"
+        ],
+        "orcids_detected_oai": 53,
+        "orcids_detected_oai_alt": 53,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/47/cover_issue_831_es_ES.png"
+    },
+    {
+      "slug": "pa-udelas-karakol",
+      "name": "Karakol",
+      "repository_name_oai": "Karakol",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "issn": "2710-7795",
+      "url": "https://revistas.udelas.ac.pa/index.php/karakol",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/karakol/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 170,
+          "expires_at": "2027-06-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2021-08-09T13:27:33Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 2,
+        "orcids_detected_oai_alt": 2,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "udelas",
+      "cover_url": "https://revistas.udelas.ac.pa/public/journals/4/cover_issue_31_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-revistamedicocientifica",
+      "name": "Revista médico científica",
+      "repository_name_oai": "Revista médico científica",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2218-8266",
+      "url": "https://revistas.up.ac.pa/index.php/revistamedicocientifica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revistamedicocientifica/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-08-22T21:03:00Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/2218-8266.5192",
+          "10.48204/2218-8266.5200",
+          "10.48204/2218-8266.5204",
+          "10.48204/2218-8266.5206",
+          "10.48204/2218-8266.5209"
+        ],
+        "orcids_detected_oai": 27,
+        "orcids_detected_oai_alt": 27,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/43/cover_issue_851_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-tecnociencia",
+      "name": "Tecnociencia",
+      "repository_name_oai": "Tecnociencia",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2415-0940",
+      "url": "https://revistas.up.ac.pa/index.php/tecnociencia",
+      "oai_url": "https://revistas.up.ac.pa/index.php/tecnociencia/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2018-05-18T03:48:46Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 2,
+        "orcids_detected_oai_alt": 2,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/3/cover_issue_828_es_ES.png"
+    },
+    {
+      "slug": "pa-up-revistamedica",
+      "name": "Revista médica de Panamá",
+      "repository_name_oai": "Revista médica de Panamá",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "0379-1629",
+      "url": "https://revistas.up.ac.pa/index.php/revistamedica",
+      "oai_url": "https://revistas.up.ac.pa/index.php/revistamedica/oai",
+      "http_status": 200,
+      "score": 55,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-01-22T22:42:11Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 52,
+        "orcids_detected_oai_alt": 52,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/48/cover_issue_852_es_ES.jpg"
+    },
+    {
+      "slug": "pa-up-societas",
+      "name": "Societas",
+      "repository_name_oai": "Societas",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "2644-3791",
+      "url": "https://revistas.up.ac.pa/index.php/societas",
+      "oai_url": "https://revistas.up.ac.pa/index.php/societas/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2019-03-26T18:57:58Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.48204/societas.v23n2.2293",
+          "10.48204/societas.v25n2.4107",
+          "10.48204/societas.v25n2.4108",
+          "10.48204/societas.v25n2.4109",
+          "10.48204/societas.v25n2.4110"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/6/cover_issue_780_es_ES.jpg"
+    },
+    {
+      "slug": "pa-udelas-vitascientiis",
+      "name": "VITAScientiis",
+      "repository_name_oai": "VITAScientiis",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.udelas.ac.pa/index.php/vitascientiis",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/vitascientiis/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 170,
+          "expires_at": "2027-06-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-09-10T18:18:07Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 18,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "udelas",
+      "cover_url": "https://revistas.udelas.ac.pa/public/journals/3/cover_issue_29_es_ES.jpg"
+    },
+    {
+      "slug": "pa-udelas-redes",
+      "name": "Redes",
+      "repository_name_oai": "Redes",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "issn": "2710-768X",
+      "url": "https://revistas.udelas.ac.pa/index.php/redes",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/redes/oai",
+      "http_status": 200,
+      "score": 42,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 170,
+          "expires_at": "2027-06-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-10-26T16:48:24Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "udelas",
+      "cover_url": "https://revistas.udelas.ac.pa/public/journals/1/cover_issue_30_es_ES.png"
+    },
+    {
+      "slug": "pa-up-robm",
+      "name": "Revista de oceanografía y  biodiversidad marina",
+      "repository_name_oai": "Revista de oceanografía y  biodiversidad marina",
+      "institution": "Universidad de Panamá (UP)",
+      "country_code": "PA",
+      "issn": "3122-6361",
+      "url": "https://revistas.up.ac.pa/index.php/robm",
+      "oai_url": "https://revistas.up.ac.pa/index.php/robm/oai",
+      "http_status": 200,
+      "score": 42,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 77,
+          "expires_at": "2027-03-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2027-01-01T14:31:17Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "CLOCKSS",
+          "LOCKSS"
+        ]
+      },
+      "host_type": "up",
+      "cover_url": "https://revistas.up.ac.pa/public/journals/66/journalThumbnail_es_ES.jpg"
+    },
+    {
+      "slug": "pa-rmdp",
+      "name": "Revista Médica de Panamá",
+      "repository_name_oai": "Revista Médica de Panamá",
+      "institution": "Academia Nacional de Medicina de Panamá",
+      "country_code": "PA",
+      "issn": "0379-1629",
+      "url": "https://www.revistamedica.org/index.php/rmdp",
+      "oai_url": "https://www.revistamedica.org/index.php/rmdp/oai",
+      "http_status": 200,
+      "score": 42,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 73,
+          "expires_at": "2027-03-15"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-09-20T05:31:59Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 11,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://www.revistamedica.org/public/journals/1/cover_issue_265_es.png"
+    },
+    {
+      "slug": "pa-udelas-hipocampo",
+      "name": "Hipocampo: Arte, Literatura y Pensamiento",
+      "repository_name_oai": "Hipocampo: Arte, Literatura y Pensamiento",
+      "institution": "Universidad Especializada de las Américas (UDELAS)",
+      "country_code": "PA",
+      "issn": null,
+      "url": "https://revistas.udelas.ac.pa/index.php/hipocampo",
+      "oai_url": "https://revistas.udelas.ac.pa/index.php/hipocampo/oai",
+      "http_status": 200,
+      "score": 25,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 170,
+          "expires_at": "2027-06-20"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-11-08T15:24:11Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "udelas",
+      "cover_url": "https://revistas.udelas.ac.pa/public/journals/6/cover_issue_21_es_ES.png"
+    }
+  ]
+}

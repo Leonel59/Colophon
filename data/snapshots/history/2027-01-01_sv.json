@@ -1,0 +1,1764 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2027-01-01T14:21:49Z",
+  "region": "El Salvador (UES + UCA + CAMJOL + Independientes)",
+  "rubric_weights": {
+    "ssl": 15,
+    "oai": 20,
+    "doi": 25,
+    "orcid": 15,
+    "license": 15,
+    "preservation": 10
+  },
+  "summary": {
+    "journals_audited": 32,
+    "average_score": 63.0,
+    "ssl_ok": 32,
+    "oai_ok": 28,
+    "doi_ok": 13,
+    "orcid_ok": 13,
+    "license_ok": 21,
+    "preservation_ok": 1
+  },
+  "journals": [
+    {
+      "slug": "sv-udb-dl",
+      "name": "Diá-logos",
+      "repository_name_oai": "Diá-logos",
+      "institution": "Universidad Don Bosco (UDB)",
+      "country_code": "SV",
+      "issn": "1996-1642",
+      "url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl",
+      "oai_url": "https://www.revistas.udb.edu.sv/ojs/index.php/dl/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 140,
+          "expires_at": "2027-05-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-03-29T17:00:03Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_biblat",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/dialogos.v24i1.14766",
+          "10.5377/dialogos.v24i1.14767",
+          "10.5377/dialogos.v24i1.14768",
+          "10.5377/dialogos.v1i25.15504",
+          "10.5377/dialogos.v1i25.15518"
+        ],
+        "orcids_detected_oai": 22,
+        "orcids_detected_oai_alt": 22,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://www.revistas.udb.edu.sv/ojs/public/journals/4/cover_issue_68_es_ES.png"
+    },
+    {
+      "slug": "sv-unab-panorama",
+      "name": "Panorama UNAB",
+      "repository_name_oai": "Panorama UNAB",
+      "institution": "Universidad Dr. Andrés Bello (UNAB)",
+      "country_code": "SV",
+      "issn": "2957-6849",
+      "url": "https://revistas.unab.edu.sv/index.php/panoramaunab",
+      "oai_url": "https://revistas.unab.edu.sv/index.php/panoramaunab/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 81,
+          "expires_at": "2027-03-24"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-09-09T21:12:28Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.63326/2x5ag970",
+          "10.63326/8a649c03",
+          "10.63326/xsdxef63",
+          "10.63326/jjav0s47",
+          "10.63326/47a2ag77"
+        ],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.unab.edu.sv/public/journals/1/cover_issue_16_es.jpg"
+    },
+    {
+      "slug": "ues-cti-fia",
+      "name": "Revista Ciencia, Tecnología e Innovación en Ingeniería y Arquitectura (CTI-FIA)",
+      "repository_name_oai": "Revista Ciencia, Tecnología e Innovación en Ingeniería y Arquitectura (CTI-FIA)",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "3136-635X",
+      "url": "https://revistas.ues.edu.sv/index.php/cti-fia",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/cti-fia/oai",
+      "http_status": 200,
+      "score": 90,
+      "grade": "Alta",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-12-08T16:45:09Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 13,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.66778/cti.v02n01.05",
+          "10.66778/cti.v02n01.04",
+          "10.66778/cti.v02n01.02",
+          "10.66778/cti.v02n01.03",
+          "10.66778/cti.v02n01.01"
+        ],
+        "orcids_detected_oai": 14,
+        "orcids_detected_oai_alt": 14,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 6,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/19/cover_issue_531_es.png"
+    },
+    {
+      "slug": "sv-usam-masferrer",
+      "name": "Masferrer Investiga",
+      "repository_name_oai": "Masferrer Investiga",
+      "institution": "Universidad Salvadoreña Alberto Masferrer (USAM)",
+      "country_code": "SV",
+      "issn": "2079-9020",
+      "url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga",
+      "oai_url": "https://revistas.usam.edu.sv/index.php/masferrer_investiga/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 39,
+          "expires_at": "2027-02-09"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-05-31T17:28:51Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.65880/nr86ps72",
+          "10.65880/bzrrrb12",
+          "10.65880/kej7e588",
+          "10.65880/xfq3b478",
+          "10.65880/ce83ky84"
+        ],
+        "orcids_detected_oai": 42,
+        "orcids_detected_oai_alt": 42,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.usam.edu.sv/public/journals/1/cover_issue_18_es.jpg"
+    },
+    {
+      "slug": "ues-agrociencia",
+      "name": "Revista Agrociencia",
+      "repository_name_oai": "Revista Agrociencia",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2522-6509",
+      "url": "https://revistas.ues.edu.sv/index.php/agrociencia",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/agrociencia/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2017-08-28T10:44:29Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.66778/ra.a10n29.03",
+          "10.66778/ra.a10n29.05",
+          "10.66778/ra.a10n29.02",
+          "10.66778/ra.a10n29.01",
+          "10.66778/ra.a10n29.04"
+        ],
+        "orcids_detected_oai": 15,
+        "orcids_detected_oai_alt": 15,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/9/cover_issue_527_es.jpg"
+    },
+    {
+      "slug": "ues-reinter",
+      "name": "Revista Relaciones Internacionales",
+      "repository_name_oai": "Revista Relaciones Internacionales",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2000-2025",
+      "url": "https://revistas.ues.edu.sv/index.php/reinter",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/reinter/oai",
+      "http_status": 200,
+      "score": 82,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-06-07T16:14:45Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.66778/ri.v08n01.01",
+          "10.66778/ri.v08n01.02",
+          "10.66778/ri.v08n01.03",
+          "10.66778/ri.v08n01.04",
+          "10.66778/ri.v08n01.05"
+        ],
+        "orcids_detected_oai": 4,
+        "orcids_detected_oai_alt": 4,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 5,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/3/cover_issue_533_es.png"
+    },
+    {
+      "slug": "uca-eca",
+      "name": "ECA: Estudios Centroamericanos",
+      "repository_name_oai": "ECA: Estudios Centroamericanos",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "1880-1944",
+      "url": "https://revistas.uca.edu.sv/index.php/eca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/eca/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.51378/eca.v71i745.3178",
+          "10.51378/eca.v71i747.3200",
+          "10.51378/eca.v71i747.3201",
+          "10.51378/eca.v71i747.3202",
+          "10.51378/eca.v71i747.3203"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/3/cover_issue_1416_es.jpg"
+    },
+    {
+      "slug": "uca-ilia",
+      "name": "Investigaciones Latinoamericanas en Ingeniería y Arquitectura",
+      "repository_name_oai": "Investigaciones Latinoamericanas en Ingeniería y Arquitectura",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "3078-2759",
+      "url": "https://revistas.uca.edu.sv/index.php/ilia",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/ilia/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.51378/ilia.vi1.8493",
+          "10.51378/ilia.vi1.8494",
+          "10.51378/ilia.vi1.8495",
+          "10.51378/ilia.vi1.8496",
+          "10.51378/ilia.vi1.8497"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/9/cover_issue_1417_es.jpg"
+    },
+    {
+      "slug": "uca-iuca",
+      "name": "Investigaciones UCA",
+      "repository_name_oai": "Investigaciones UCA",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2789-4061",
+      "url": "https://revistas.uca.edu.sv/index.php/iuca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/iuca/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.51378/iuca.v1i1.6714",
+          "10.51378/iuca.v1i1.6716",
+          "10.51378/iuca.v1i1.6723",
+          "10.51378/iuca.v1i1.6767",
+          "10.51378/iuca.v1i1.6769"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/6/cover_issue_1133_es.jpg"
+    },
+    {
+      "slug": "uca-proceso",
+      "name": "Proceso",
+      "repository_name_oai": "Proceso",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2959-071X",
+      "url": "https://revistas.uca.edu.sv/index.php/proceso",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/proceso/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.51378/p.v3i109.7486",
+          "10.51378/p.v3i109.7487",
+          "10.51378/p.v3i108.7488",
+          "10.51378/p.v3i108.7489",
+          "10.51378/p.v3i107.7490"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/7/cover_issue_1228_es.jpg"
+    },
+    {
+      "slug": "uca-reuca",
+      "name": "Realidad Empresarial",
+      "repository_name_oai": "Realidad Empresarial",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2789-2689",
+      "url": "https://revistas.uca.edu.sv/index.php/reuca",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/reuca/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/reuca.v0i2.5883",
+          "10.5377/reuca.v0i2.5884",
+          "10.5377/reuca.v0i2.5886",
+          "10.5377/reuca.v0i2.5888",
+          "10.5377/reuca.v0i2.5889"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/2/cover_issue_1356_es.jpg"
+    },
+    {
+      "slug": "uca-realidad",
+      "name": "Realidad, Revista de Ciencias Sociales y Humanidades",
+      "repository_name_oai": "Realidad, Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2520-0526",
+      "url": "https://revistas.uca.edu.sv/index.php/realidad",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/realidad/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.5377/realidad.v0i155.10380",
+          "10.5377/realidad.v0i155.10381",
+          "10.5377/realidad.v0i155.10383",
+          "10.5377/realidad.v0i155.10384",
+          "10.5377/realidad.v0i155.10385"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/1/cover_issue_1346_es.jpg"
+    },
+    {
+      "slug": "ues-revder",
+      "name": "Revista Derecho",
+      "repository_name_oai": "Revista Derecho",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2411-1465",
+      "url": "https://revistas.ues.edu.sv/index.php/revder",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/revder/oai",
+      "http_status": 200,
+      "score": 75,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "ok",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-06-07T14:15:36Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 5,
+        "dois_sample": [
+          "10.66778/rd.v10n01.01",
+          "10.66778/rd.v10n01.02",
+          "10.66778/rd.v10n01.03",
+          "10.66778/rd.v10n01.04",
+          "10.66778/rd.v10n01.05"
+        ],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 5,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/11/cover_issue_536_es.png"
+    },
+    {
+      "slug": "sv-uso-integracion",
+      "name": "Revista Integración",
+      "repository_name_oai": "Revista Integración",
+      "institution": "Universidad de Sonsonate (USO)",
+      "country_code": "SV",
+      "issn": "2309-4516",
+      "url": "https://revistas.usonsonate.edu.sv/index.php/integracion",
+      "oai_url": "https://revistas.usonsonate.edu.sv/index.php/integracion/oai",
+      "http_status": 200,
+      "score": 68,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "warn",
+        "preservation": "ok"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 180,
+          "expires_at": "2027-06-30"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-02-27T20:41:14Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.66092/syhxth74",
+          "10.66092/sd7tj369",
+          "10.66092/z42j0b87",
+          "10.66092/heweyw11",
+          "10.66092/qggbys52"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 1,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": [
+          "PKP PN"
+        ]
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistas.usonsonate.edu.sv/public/journals/2/cover_issue_11_es.png"
+    },
+    {
+      "slug": "ues-rce",
+      "name": "Revista Ciencias Económicas",
+      "repository_name_oai": "Revista Ciencias Económicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "3007-0635",
+      "url": "https://revistas.ues.edu.sv/index.php/rce",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rce/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-02-07T02:57:16Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 29,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.5281/zenodo.10627750",
+          "10.5281/zenodo.10621688",
+          "10.5281/zenodo.10626860",
+          "10.5281/zenodo.10626881",
+          "10.5281/zenodo.10626914"
+        ],
+        "orcids_detected_oai": 6,
+        "orcids_detected_oai_alt": 6,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/17/cover_issue_520_es.png"
+    },
+    {
+      "slug": "ues-aqc",
+      "name": "Revista de Divulgación Científica AQUACIENCIA",
+      "repository_name_oai": "Revista de Divulgación Científica AQUACIENCIA",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2960-2297",
+      "url": "https://revistas.ues.edu.sv/index.php/aqc",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/aqc/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-08-31T02:59:15Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 40,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.5281/zenodo.10080657",
+          "10.5281/zenodo.10080696",
+          "10.5281/zenodo.10080713",
+          "10.5281/zenodo.10080747",
+          "10.5281/zenodo.10080776"
+        ],
+        "orcids_detected_oai": 8,
+        "orcids_detected_oai_alt": 8,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 5,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/14/cover_issue_519_es.png"
+    },
+    {
+      "slug": "ues-redised",
+      "name": "Revista Diálogo Interdisciplinario sobre Educación - REDISED",
+      "repository_name_oai": "Revista Diálogo Interdisciplinario sobre Educación - REDISED",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2958-0463",
+      "url": "https://revistas.ues.edu.sv/index.php/redised",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/redised/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-06-27T16:11:21Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 5,
+        "orcids_detected_oai_alt": 5,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/10/cover_issue_384_es_ES.png"
+    },
+    {
+      "slug": "ues-remi",
+      "name": "Revista Multidisciplinaria de Investigación",
+      "repository_name_oai": "Revista Multidisciplinaria de Investigación",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "0000-0002",
+      "url": "https://revistas.ues.edu.sv/index.php/remi",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/remi/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-06-23T16:31:13Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.5281/zenodo.8339243",
+          "10.5281/zenodo.8339271",
+          "10.5281/zenodo.8339284",
+          "10.5281/zenodo.8339297",
+          "10.5281/zenodo.8339313"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 1,
+        "license_label": "CC-BY-NC 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/15/cover_issue_522_es.png"
+    },
+    {
+      "slug": "ues-si",
+      "name": "Revista Salud Integral",
+      "repository_name_oai": "Revista Salud Integral",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "3005-5946",
+      "url": "https://revistas.ues.edu.sv/index.php/si",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/si/oai",
+      "http_status": 200,
+      "score": 65,
+      "grade": "Media",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-09-11T15:41:10Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.5281/zenodo.8256556",
+          "10.5281/zenodo.8256605",
+          "10.5281/zenodo.8256626",
+          "10.5281/zenodo.8256663",
+          "10.5281/zenodo.8256502"
+        ],
+        "orcids_detected_oai": 28,
+        "orcids_detected_oai_alt": 28,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 13,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/16/cover_issue_517_es.jpg"
+    },
+    {
+      "slug": "uca-rlt",
+      "name": "Revista Latinoamericana de Teología",
+      "repository_name_oai": "Revista Latinoamericana de Teología",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2789-0406",
+      "url": "https://revistas.uca.edu.sv/index.php/rlt",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/rlt/oai",
+      "http_status": 200,
+      "score": 62,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "warn",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 25,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 1,
+        "dois_sample": [
+          "10.51378/rlt.v38i114.7549",
+          "10.51378/rlt.v38i114.7550",
+          "10.51378/rlt.v38i114.7551",
+          "10.51378/rlt.v38i114.7552",
+          "10.51378/rlt.v38i114.7553"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "CC-BY-NC-ND 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/4/cover_issue_1191_es.jpg"
+    },
+    {
+      "slug": "ues-conjsociologicas",
+      "name": "Conjeturas Sociológicas",
+      "repository_name_oai": "Conjeturas Sociológicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2313-013X",
+      "url": "https://revistas.ues.edu.sv/index.php/conjsociologicas",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/conjsociologicas/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-02-06T16:54:54Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 2,
+        "orcids_detected_oai_alt": 2,
+        "oai_alt_format_with_orcid": "jats",
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/7/cover_issue_535_es.png"
+    },
+    {
+      "slug": "ues-launiversidad",
+      "name": "La Universidad",
+      "repository_name_oai": "La Universidad",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "0009-0008",
+      "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-10-21T15:48:51Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.66778/lu.e02v08.01",
+          "10.66778/lu.e02v08.02",
+          "10.66778/lu.e02v08.03",
+          "10.66778/lu.e02v08.04",
+          "10.66778/lu.e02v08.05"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 7,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/2/cover_issue_534_es.jpg"
+    },
+    {
+      "slug": "ues-minerva",
+      "name": "Revista Minerva",
+      "repository_name_oai": "Revista Minerva",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2521-8794",
+      "url": "https://revistas.ues.edu.sv/index.php/minerva",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/minerva/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2022-11-09T23:23:42Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 5,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/5/cover_issue_529_es.png"
+    },
+    {
+      "slug": "sv-mh-abierta",
+      "name": "Abierta Anuario de Investigación",
+      "repository_name_oai": "Abierta Anuario de Investigación",
+      "institution": "Escuela de Comunicación Mónica Herrera",
+      "country_code": "SV",
+      "issn": "1999-4044",
+      "url": "https://revistaabierta.monicaherrera.edu.sv/index.php/abierta",
+      "oai_url": "https://revistaabierta.monicaherrera.edu.sv/index.php/abierta/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 15,
+          "expires_at": "2027-01-16"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2026-03-09T20:27:06Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://revistaabierta.monicaherrera.edu.sv/public/journals/1/cover_issue_20_es_ES.jpg"
+    },
+    {
+      "slug": "uca-ases",
+      "name": "Análisis Socioeconómico de El Salvador",
+      "repository_name_oai": "Análisis Socioeconómico de El Salvador",
+      "institution": "Universidad Centroamericana José Simeón Cañas (UCA)",
+      "country_code": "SV",
+      "issn": "2010-2024",
+      "url": "https://revistas.uca.edu.sv/index.php/ases",
+      "oai_url": "https://revistas.uca.edu.sv/index.php/ases/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 130,
+          "expires_at": "2027-05-11"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2020-07-06T22:50:41Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 10,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.51378/ases.12.13276",
+          "10.51378/ases.12.13277",
+          "10.51378/ases.12.13278",
+          "10.51378/ases.12.13279",
+          "10.51378/ases.12.13280"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "uca",
+      "cover_url": "https://revistas.uca.edu.sv/public/journals/10/cover_issue_1418_es.jpg"
+    },
+    {
+      "slug": "sv-uped-csh",
+      "name": "Ciencias Sociales y Humanidades",
+      "repository_name_oai": "Revista de Ciencias Sociales y Humanidades",
+      "institution": "Universidad Pedagógica de El Salvador (UPED)",
+      "country_code": "SV",
+      "issn": "2958-1729",
+      "url": "https://www.upedsociales.edu.sv/index.php/csh",
+      "oai_url": "https://www.upedsociales.edu.sv/index.php/csh/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "ok",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 56,
+          "expires_at": "2027-02-27"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-06-01T14:14:45Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 11,
+        "orcids_detected_oai_alt": 11,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://www.upedsociales.edu.sv/public/journals/1/cover_issue_10_es_ES.jpg"
+    },
+    {
+      "slug": "ues-humanidades",
+      "name": "Revista Humanidades",
+      "repository_name_oai": "Revista Humanidades",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "1889-1906",
+      "url": "https://revistas.ues.edu.sv/index.php/humanidades",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/humanidades/oai",
+      "http_status": 200,
+      "score": 50,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2025-05-13T15:26:58Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": "Creative Commons (vía OAI-PMH)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/6/cover_issue_525_es.png"
+    },
+    {
+      "slug": "ues-rj-ues",
+      "name": "Revista Jiboa",
+      "repository_name_oai": "Revista Jiboa",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "3078-6150",
+      "url": "https://revistas.ues.edu.sv/index.php/rj-ues",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rj-ues/oai",
+      "http_status": 200,
+      "score": 40,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "warn",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2023-10-27T16:56:00Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 4,
+        "license_label": "Creative Commons (genérico)",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/18/cover_issue_365_es_ES.png"
+    },
+    {
+      "slug": "ues-coyunec",
+      "name": "El Salvador Coyuntura Económica",
+      "repository_name_oai": "El Salvador Coyuntura Económica",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "2007-2013",
+      "url": "https://revistas.ues.edu.sv/index.php/coyunec",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/coyunec/oai",
+      "http_status": 200,
+      "score": 35,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2017-07-10T11:12:19Z",
+        "oai_sample_window": "unfiltered",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/8/cover_issue_41_es_ES.png"
+    },
+    {
+      "slug": "ues-comunicaciones",
+      "name": "Revista Comunicaciones Científicas y Técnológicas",
+      "repository_name_oai": "Revista Comunicaciones Científicas y Técnológicas",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": null,
+      "url": "https://revistas.ues.edu.sv/index.php/comunicaciones",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/comunicaciones/oai",
+      "http_status": 200,
+      "score": 32,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2017-02-02T08:26:39Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 1,
+        "orcids_detected_oai_alt": 1,
+        "oai_alt_format_with_orcid": "marcxml",
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/1/cover_issue_309_es_ES.png"
+    },
+    {
+      "slug": "ues-rso",
+      "name": "Revista Salvadoreña de Odontología",
+      "repository_name_oai": "Revista Salvadoreña de Odontología",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": null,
+      "url": "https://revistas.ues.edu.sv/index.php/rso",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/rso/oai",
+      "http_status": 200,
+      "score": 25,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "warn",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2027-01-01T14:18:16Z",
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "rfc1807"
+        ],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/21/homepageImage_es.jpg"
+    },
+    {
+      "slug": "sv-camjol-ryr",
+      "name": "Realidad y Reflexión",
+      "repository_name_oai": null,
+      "institution": "Universidad Francisco Gavidia (UFG)",
+      "country_code": "SV",
+      "issn": "1992-6510",
+      "url": "https://camjol.info/index.php/RyR",
+      "oai_url": "https://camjol.info/index.php/RyR/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/40/cover_issue_2470_es.jpg"
+    }
+  ]
+}

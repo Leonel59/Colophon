@@ -3,8 +3,8 @@
   "country_code": "SV",
   "country_name": "El Salvador",
   "region": "El Salvador (UES + UCA + CAMJOL + Independientes)",
-  "generated_at": "2026-12-29T23:11:24Z",
-  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "generated_at": "2027-01-01T14:21:49Z",
+  "source_snapshot_sha256": "c5effc238f153277dcd9b4fe22c6b79a77d7226219836616e8cb835191fa0512",
   "rubric_weights": {
     "ssl": 15,
     "oai": 20,
@@ -15,7 +15,7 @@
   },
   "metrics": {
     "journals_audited": 32,
-    "average_score": 65.4,
+    "average_score": 63.0,
     "axes": {
       "ssl": {
         "ok": 32,
@@ -23,14 +23,14 @@
         "pct": 100.0
       },
       "oai": {
-        "ok": 29,
+        "ok": 28,
         "total": 32,
-        "pct": 90.6
+        "pct": 87.5
       },
       "doi": {
-        "ok": 15,
+        "ok": 13,
         "total": 32,
-        "pct": 46.9
+        "pct": 40.6
       },
       "orcid": {
         "ok": 13,
@@ -73,7 +73,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 143,
+          "days_remaining": 140,
           "expires_at": "2027-05-21"
         },
         "oai_valid": true,
@@ -130,7 +130,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 84,
+          "days_remaining": 81,
           "expires_at": "2027-03-24"
         },
         "oai_valid": true,
@@ -187,7 +187,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -221,64 +221,6 @@
       "cover_url": "https://revistas.ues.edu.sv/public/journals/19/cover_issue_531_es.png"
     },
     {
-      "slug": "ues-launiversidad",
-      "name": "La Universidad",
-      "repository_name_oai": "La Universidad",
-      "institution": "Universidad de El Salvador (UES)",
-      "country_code": "SV",
-      "issn": "0009-0008",
-      "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
-      "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
-      "http_status": 200,
-      "score": 82,
-      "grade": "Media",
-      "checks": {
-        "ssl": "ok",
-        "oai": "ok",
-        "doi": "ok",
-        "orcid": "warn",
-        "license": "ok",
-        "preservation": "bad"
-      },
-      "evidence": {
-        "ssl": {
-          "status": "ok",
-          "days_remaining": 22,
-          "expires_at": "2027-01-21"
-        },
-        "oai_valid": true,
-        "oai_set": null,
-        "oai_earliest_datestamp": "2024-10-21T15:48:51Z",
-        "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 50,
-        "oai_metadata_formats": [
-          "jats",
-          "marcxml",
-          "oai_dc",
-          "oai_marc",
-          "oai_openaire_jats",
-          "rfc1807"
-        ],
-        "dois_tested": 5,
-        "dois_resolved_crossref": 5,
-        "dois_sample": [
-          "10.66778/lu.e02v07ed02.01",
-          "10.66778/lu.e02v07ed02.02",
-          "10.66778/lu.e02v07ed02.03",
-          "10.66778/lu.e02v07ed02.04",
-          "10.66778/lu.e02v07ed02.05"
-        ],
-        "orcids_detected_oai": 0,
-        "orcids_detected_oai_alt": 0,
-        "oai_alt_format_with_orcid": null,
-        "orcids_detected_html": 7,
-        "license_label": "CC-BY-NC-SA 4.0",
-        "preservation_signals": []
-      },
-      "host_type": "ues",
-      "cover_url": "https://revistas.ues.edu.sv/public/journals/2/cover_issue_534_es.jpg"
-    },
-    {
       "slug": "sv-usam-masferrer",
       "name": "Masferrer Investiga",
       "repository_name_oai": "Masferrer Investiga",
@@ -301,7 +243,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 42,
+          "days_remaining": 39,
           "expires_at": "2027-02-09"
         },
         "oai_valid": true,
@@ -357,7 +299,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -413,7 +355,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -470,7 +412,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -527,7 +469,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -584,7 +526,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -641,7 +583,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -697,7 +639,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -753,7 +695,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -810,7 +752,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -845,62 +787,6 @@
       "cover_url": "https://revistas.ues.edu.sv/public/journals/11/cover_issue_536_es.png"
     },
     {
-      "slug": "sv-camjol-ryr",
-      "name": "Realidad y Reflexión",
-      "repository_name_oai": "Realidad y Reflexión",
-      "institution": "Universidad Francisco Gavidia (UFG)",
-      "country_code": "SV",
-      "issn": "1992-6510",
-      "url": "https://camjol.info/index.php/RyR",
-      "oai_url": "https://camjol.info/index.php/RyR/oai",
-      "http_status": 200,
-      "score": 68,
-      "grade": "Media",
-      "checks": {
-        "ssl": "ok",
-        "oai": "ok",
-        "doi": "ok",
-        "orcid": "bad",
-        "license": "warn",
-        "preservation": "bad"
-      },
-      "evidence": {
-        "ssl": {
-          "status": "ok",
-          "days_remaining": 35,
-          "expires_at": "2027-02-03"
-        },
-        "oai_valid": true,
-        "oai_set": null,
-        "oai_earliest_datestamp": "2017-07-17T16:26:54Z",
-        "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 50,
-        "oai_metadata_formats": [
-          "marcxml",
-          "oai_dc",
-          "oai_marc",
-          "rfc1807"
-        ],
-        "dois_tested": 5,
-        "dois_resolved_crossref": 5,
-        "dois_sample": [
-          "10.5377/ryr.v48i0.7104",
-          "10.5377/ryr.v49i49.8129",
-          "10.5377/ryr.v1i55.14409",
-          "10.5377/ryr.v1i55.14410",
-          "10.5377/ryr.v1i55.14411"
-        ],
-        "orcids_detected_oai": 0,
-        "orcids_detected_oai_alt": 0,
-        "oai_alt_format_with_orcid": null,
-        "orcids_detected_html": 0,
-        "license_label": "Creative Commons (genérico)",
-        "preservation_signals": []
-      },
-      "host_type": "camjol",
-      "cover_url": "https://camjol.info/public/journals/40/cover_issue_2470_es.jpg"
-    },
-    {
       "slug": "sv-uso-integracion",
       "name": "Revista Integración",
       "repository_name_oai": "Revista Integración",
@@ -923,7 +809,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 183,
+          "days_remaining": 180,
           "expires_at": "2027-06-30"
         },
         "oai_valid": true,
@@ -981,7 +867,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1037,7 +923,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1093,7 +979,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1143,7 +1029,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1199,7 +1085,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1256,7 +1142,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -1313,7 +1199,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1343,6 +1229,64 @@
       "cover_url": "https://revistas.ues.edu.sv/public/journals/7/cover_issue_535_es.png"
     },
     {
+      "slug": "ues-launiversidad",
+      "name": "La Universidad",
+      "repository_name_oai": "La Universidad",
+      "institution": "Universidad de El Salvador (UES)",
+      "country_code": "SV",
+      "issn": "0009-0008",
+      "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
+      "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
+      "http_status": 200,
+      "score": 58,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "ok",
+        "doi": "bad",
+        "orcid": "warn",
+        "license": "ok",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 20,
+          "expires_at": "2027-01-21"
+        },
+        "oai_valid": true,
+        "oai_set": null,
+        "oai_earliest_datestamp": "2024-10-21T15:48:51Z",
+        "oai_sample_window": "from=2023-01-01",
+        "oai_records_sampled": 50,
+        "oai_metadata_formats": [
+          "jats",
+          "marcxml",
+          "oai_dc",
+          "oai_marc",
+          "oai_openaire_jats",
+          "rfc1807"
+        ],
+        "dois_tested": 5,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [
+          "10.66778/lu.e02v08.01",
+          "10.66778/lu.e02v08.02",
+          "10.66778/lu.e02v08.03",
+          "10.66778/lu.e02v08.04",
+          "10.66778/lu.e02v08.05"
+        ],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 7,
+        "license_label": "CC-BY-NC-SA 4.0",
+        "preservation_signals": []
+      },
+      "host_type": "ues",
+      "cover_url": "https://revistas.ues.edu.sv/public/journals/2/cover_issue_534_es.jpg"
+    },
+    {
       "slug": "ues-minerva",
       "name": "Revista Minerva",
       "repository_name_oai": "Revista Minerva",
@@ -1365,7 +1309,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1415,7 +1359,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 18,
+          "days_remaining": 15,
           "expires_at": "2027-01-16"
         },
         "oai_valid": true,
@@ -1465,7 +1409,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 133,
+          "days_remaining": 130,
           "expires_at": "2027-05-11"
         },
         "oai_valid": true,
@@ -1522,7 +1466,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 59,
+          "days_remaining": 56,
           "expires_at": "2027-02-27"
         },
         "oai_valid": true,
@@ -1572,7 +1516,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1622,7 +1566,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1672,7 +1616,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1722,7 +1666,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
@@ -1773,12 +1717,12 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 22,
+          "days_remaining": 20,
           "expires_at": "2027-01-21"
         },
         "oai_valid": true,
         "oai_set": null,
-        "oai_earliest_datestamp": "2026-12-29T23:05:35Z",
+        "oai_earliest_datestamp": "2027-01-01T14:18:16Z",
         "oai_sample_window": "none",
         "oai_records_sampled": 0,
         "oai_metadata_formats": [
@@ -1799,6 +1743,51 @@
       },
       "host_type": "ues",
       "cover_url": "https://revistas.ues.edu.sv/public/journals/21/homepageImage_es.jpg"
+    },
+    {
+      "slug": "sv-camjol-ryr",
+      "name": "Realidad y Reflexión",
+      "repository_name_oai": null,
+      "institution": "Universidad Francisco Gavidia (UFG)",
+      "country_code": "SV",
+      "issn": "1992-6510",
+      "url": "https://camjol.info/index.php/RyR",
+      "oai_url": "https://camjol.info/index.php/RyR/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 32,
+          "expires_at": "2027-02-03"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "camjol",
+      "cover_url": "https://camjol.info/public/journals/40/cover_issue_2470_es.jpg"
     }
   ]
 }

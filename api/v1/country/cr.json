@@ -3,8 +3,8 @@
   "country_code": "CR",
   "country_name": "Costa Rica",
   "region": "Costa Rica (UCR + TEC)",
-  "generated_at": "2026-12-24T17:16:07Z",
-  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "generated_at": "2027-01-01T14:14:12Z",
+  "source_snapshot_sha256": "b68f16b7ae6f43a52bd546e46c23b38813de698346581ecd94a7025ed3527932",
   "rubric_weights": {
     "ssl": 15,
     "oai": 20,
@@ -73,7 +73,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -134,7 +134,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -192,7 +192,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -250,7 +250,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -308,7 +308,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -368,7 +368,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -427,7 +427,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -485,7 +485,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -543,7 +543,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -584,7 +584,7 @@
       "repository_name_oai": "Revista de Estudios Históricos de la Masonería Latinoamericana y Caribeña",
       "institution": "Universidad de Costa Rica (UCR)",
       "country_code": "CR",
-      "issn": "1792-1797",
+      "issn": "1856-1857",
       "url": "https://revistas.ucr.ac.cr/index.php/rrehmlac",
       "oai_url": "https://revistas.ucr.ac.cr/index.php/rrehmlac/oai",
       "http_status": 200,
@@ -601,14 +601,14 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
         "oai_set": null,
         "oai_earliest_datestamp": "2026-01-28T22:19:08Z",
         "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 44,
+        "oai_records_sampled": 50,
         "oai_metadata_formats": [
           "marcxml",
           "oai_dc",
@@ -660,7 +660,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -718,7 +718,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -776,7 +776,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -835,7 +835,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -894,7 +894,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -953,7 +953,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1012,7 +1012,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1071,7 +1071,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1130,7 +1130,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1188,7 +1188,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1246,7 +1246,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1304,7 +1304,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1362,7 +1362,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1421,7 +1421,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1477,7 +1477,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1533,7 +1533,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1589,7 +1589,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1645,7 +1645,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1702,7 +1702,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1758,7 +1758,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1817,7 +1817,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1876,7 +1876,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1934,7 +1934,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -1990,7 +1990,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2013,8 +2013,8 @@
           "10.15517/enferm.actual.cr.i46.53042",
           "10.15517/enferm.actual.cr.i46.54495"
         ],
-        "orcids_detected_oai": 122,
-        "orcids_detected_oai_alt": 122,
+        "orcids_detected_oai": 129,
+        "orcids_detected_oai_alt": 129,
         "oai_alt_format_with_orcid": "marcxml",
         "orcids_detected_html": 0,
         "license_label": "Creative Commons (genérico)",
@@ -2046,7 +2046,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2102,7 +2102,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2158,7 +2158,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2214,7 +2214,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2270,7 +2270,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2293,8 +2293,8 @@
           "10.15517/revedu.v49i2.61888",
           "10.15517/revedu.v49i2.60881"
         ],
-        "orcids_detected_oai": 53,
-        "orcids_detected_oai_alt": 53,
+        "orcids_detected_oai": 55,
+        "orcids_detected_oai_alt": 55,
         "oai_alt_format_with_orcid": "marcxml",
         "orcids_detected_html": 0,
         "license_label": "Creative Commons (genérico)",
@@ -2326,7 +2326,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2382,7 +2382,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2441,7 +2441,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2500,7 +2500,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2556,7 +2556,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2612,7 +2612,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -2670,7 +2670,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -2726,7 +2726,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -2783,7 +2783,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -2839,12 +2839,12 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
         "oai_set": null,
-        "oai_earliest_datestamp": "2026-12-24T17:12:13Z",
+        "oai_earliest_datestamp": "2027-01-01T14:11:59Z",
         "oai_sample_window": "from=2023-01-01",
         "oai_records_sampled": 50,
         "oai_metadata_formats": [
@@ -2896,7 +2896,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -2952,7 +2952,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -3010,7 +3010,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -3066,7 +3066,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -3123,7 +3123,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -3179,7 +3179,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -3235,7 +3235,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -3291,7 +3291,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -3347,7 +3347,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 41,
+          "days_remaining": 33,
           "expires_at": "2027-02-04"
         },
         "oai_valid": true,
@@ -3405,13 +3405,13 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
         "oai_set": null,
         "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
-        "oai_sample_window": "unfiltered",
+        "oai_sample_window": "from=2023-01-01",
         "oai_records_sampled": 50,
         "oai_metadata_formats": [
           "marcxml",
@@ -3461,26 +3461,28 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
         "oai_set": null,
         "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
         "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 36,
+        "oai_records_sampled": 50,
         "oai_metadata_formats": [
           "marcxml",
           "oai_dc",
           "oai_marc",
           "rfc1807"
         ],
-        "dois_tested": 3,
+        "dois_tested": 5,
         "dois_resolved_crossref": 0,
         "dois_sample": [
           "10.18845/rath.v3i2.6614",
           "10.18845/rath.v3i2.6615",
-          "10.18845/rath.v3i2.6616"
+          "10.18845/rath.v3i2.6616",
+          "10.18845/d99tm867",
+          "10.18845/ecpny498"
         ],
         "orcids_detected_oai": 0,
         "orcids_detected_oai_alt": 0,
@@ -3515,7 +3517,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,
@@ -3571,7 +3573,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 188,
+          "days_remaining": 180,
           "expires_at": "2027-07-01"
         },
         "oai_valid": true,

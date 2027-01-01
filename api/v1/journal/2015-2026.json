@@ -1,61 +1,55 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T20:20:19Z",
-  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "generated_at": "2027-01-01T14:01:19Z",
+  "source_snapshot_sha256": "b5eb8e0621bb604f5703520bcd0c45d3e61b999f71fd6cf318855401a22a3770",
   "country_code": "HN",
   "badge_svg": "badges/LRD.svg",
   "journal": {
     "slug": "LRD",
     "name": "La Revista de Derecho",
-    "repository_name_oai": "La Revista de Derecho",
+    "repository_name_oai": null,
     "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
     "country_code": "HN",
     "issn": "2015-2026",
     "url": "https://camjol.info/index.php/LRD",
     "oai_url": "https://camjol.info/index.php/LRD/oai",
-    "http_status": 200,
-    "score": 85,
-    "grade": "Alta",
+    "http_status": null,
+    "score": 15,
+    "grade": "Baja",
     "checks": {
       "ssl": "ok",
-      "oai": "ok",
-      "doi": "ok",
-      "orcid": "warn",
-      "license": "warn",
-      "preservation": "ok"
+      "oai": "bad",
+      "doi": "bad",
+      "orcid": "bad",
+      "license": "bad",
+      "preservation": "bad"
     },
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 41,
+        "days_remaining": 32,
         "expires_at": "2027-02-03"
       },
-      "oai_valid": true,
-      "oai_earliest_datestamp": "2016-05-20T11:44:25Z",
-      "oai_sample_window": "from=2023-01-01",
-      "oai_records_sampled": 50,
-      "dois_tested": 5,
-      "dois_resolved_crossref": 5,
-      "dois_sample": [
-        "10.5377/lrd.v44i1.17141",
-        "10.5377/lrd.v44i1.17142",
-        "10.5377/lrd.v44i1.17143",
-        "10.5377/lrd.v44i1.17144",
-        "10.5377/lrd.v44i1.17145"
-      ],
+      "oai_valid": false,
+      "oai_set": null,
+      "oai_earliest_datestamp": null,
+      "oai_sample_window": "none",
+      "oai_records_sampled": 0,
+      "oai_metadata_formats": [],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
       "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
       "orcids_detected_html": 0,
-      "license_label": "Creative Commons (genérico)",
-      "preservation_signals": [
-        "LOCKSS",
-        "PKP PN"
-      ],
-      "orcids_crossref_tested": 5,
+      "license_label": null,
+      "preservation_signals": [],
+      "orcids_article_html_hits": 3,
       "orcids_crossref_hits": 0,
-      "orcids_article_html_tested": 3,
-      "orcids_article_html_hits": 3
+      "orcids_crossref_tested": 5
     },
-    "cover_url": "https://camjol.info/public/journals/34/homepageImage_es_ES.png",
-    "host_type": "camjol"
+    "host_type": "camjol",
+    "cover_url": "https://camjol.info/public/journals/34/homepageImage_es_ES.png"
   }
 }

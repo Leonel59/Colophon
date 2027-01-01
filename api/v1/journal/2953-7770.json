@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-24T17:16:07Z",
-  "source_snapshot_sha256": "689c50b5eddfacf55ff76344dd449639bb8db6c89156717f152517dbb1c1de97",
+  "generated_at": "2027-01-01T14:14:12Z",
+  "source_snapshot_sha256": "b68f16b7ae6f43a52bd546e46c23b38813de698346581ecd94a7025ed3527932",
   "country_code": "CR",
   "badge_svg": "badges/tec-delzacate.svg",
   "journal": {
@@ -27,13 +27,13 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 188,
+        "days_remaining": 180,
         "expires_at": "2027-07-01"
       },
       "oai_valid": true,
       "oai_set": null,
       "oai_earliest_datestamp": "2015-04-08T21:53:15Z",
-      "oai_sample_window": "unfiltered",
+      "oai_sample_window": "from=2023-01-01",
       "oai_records_sampled": 50,
       "oai_metadata_formats": [
         "marcxml",

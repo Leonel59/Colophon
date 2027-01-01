@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T23:11:24Z",
-  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "generated_at": "2027-01-01T14:21:49Z",
+  "source_snapshot_sha256": "c5effc238f153277dcd9b4fe22c6b79a77d7226219836616e8cb835191fa0512",
   "country_code": "SV",
   "badge_svg": "badges/ues-launiversidad.svg",
   "journal": {
@@ -14,12 +14,12 @@
     "url": "https://revistas.ues.edu.sv/index.php/launiversidad",
     "oai_url": "https://revistas.ues.edu.sv/index.php/launiversidad/oai",
     "http_status": 200,
-    "score": 82,
-    "grade": "Media",
+    "score": 58,
+    "grade": "Baja",
     "checks": {
       "ssl": "ok",
       "oai": "ok",
-      "doi": "ok",
+      "doi": "bad",
       "orcid": "warn",
       "license": "ok",
       "preservation": "bad"
@@ -27,7 +27,7 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 22,
+        "days_remaining": 20,
         "expires_at": "2027-01-21"
       },
       "oai_valid": true,
@@ -44,13 +44,13 @@
         "rfc1807"
       ],
       "dois_tested": 5,
-      "dois_resolved_crossref": 5,
+      "dois_resolved_crossref": 0,
       "dois_sample": [
-        "10.66778/lu.e02v07ed02.01",
-        "10.66778/lu.e02v07ed02.02",
-        "10.66778/lu.e02v07ed02.03",
-        "10.66778/lu.e02v07ed02.04",
-        "10.66778/lu.e02v07ed02.05"
+        "10.66778/lu.e02v08.01",
+        "10.66778/lu.e02v08.02",
+        "10.66778/lu.e02v08.03",
+        "10.66778/lu.e02v08.04",
+        "10.66778/lu.e02v08.05"
       ],
       "orcids_detected_oai": 0,
       "orcids_detected_oai_alt": 0,

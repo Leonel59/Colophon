@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T23:37:12Z",
-  "source_snapshot_sha256": "09e11434bfe093f9c730de156e4fb63000e2fce992b7c092481a51fda14bf7cb",
+  "generated_at": "2027-01-01T14:24:40Z",
+  "source_snapshot_sha256": "8d1116ff0fc743024a4a45b1aa473e47ec0accad1f57ebc04c57c85c16c6f14c",
   "country_code": "NI",
   "badge_svg": "badges/ni-unan-hcs.svg",
   "journal": {
@@ -27,7 +27,7 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 32,
+        "days_remaining": 29,
         "expires_at": "2027-01-30"
       },
       "oai_valid": true,

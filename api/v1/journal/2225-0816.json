@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T22:49:05Z",
-  "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+  "generated_at": "2027-01-01T14:15:28Z",
+  "source_snapshot_sha256": "0919b39b67dfc63a0e79e0d8052aca9b5784b055a81d7a4f07438024620b91e1",
   "country_code": "GT",
   "badge_svg": "badges/gt-psicologos.svg",
   "journal": {
@@ -27,8 +27,8 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 34,
-        "expires_at": "2027-02-02"
+        "days_remaining": 87,
+        "expires_at": "2027-03-30"
       },
       "oai_valid": true,
       "oai_set": null,

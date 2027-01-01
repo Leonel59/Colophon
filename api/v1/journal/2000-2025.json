@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-30T00:38:45Z",
-  "source_snapshot_sha256": "df87cef7ad5d77d4a857747803d63da8204c3e9a713ee2dd5ed5346ea6a11614",
+  "generated_at": "2027-01-01T14:47:00Z",
+  "source_snapshot_sha256": "9f56ea93c316d2ef98dfd0a8a37982b2d6fca300f5badd87b09a810eba93b81d",
   "country_code": "PA",
   "badge_svg": "badges/pa-up-orbis_cognita.svg",
   "journal": {
@@ -27,7 +27,7 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 80,
+        "days_remaining": 77,
         "expires_at": "2027-03-20"
       },
       "oai_valid": true,

@@ -1,64 +1,50 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T22:49:05Z",
-  "source_snapshot_sha256": "f77cd8f8e27e69f63e56549686832a2b27c20b99e097cbb80ca13b082790b316",
+  "generated_at": "2027-01-01T14:15:28Z",
+  "source_snapshot_sha256": "0919b39b67dfc63a0e79e0d8052aca9b5784b055a81d7a4f07438024620b91e1",
   "country_code": "GT",
   "badge_svg": "badges/gt-opusmagna.svg",
   "journal": {
     "slug": "gt-opusmagna",
     "name": "Opus Magna Constitucional",
-    "repository_name_oai": "Opus Magna Constitucional",
+    "repository_name_oai": null,
     "institution": "Corte de Constitucionalidad de Guatemala",
     "country_code": "GT",
     "issn": "2707-9856",
     "url": "https://opusmagna.cc.gob.gt/index.php/revista",
     "oai_url": "https://opusmagna.cc.gob.gt/index.php/revista/oai",
-    "http_status": 200,
-    "score": 92,
-    "grade": "Alta",
+    "http_status": null,
+    "score": 15,
+    "grade": "Baja",
     "checks": {
       "ssl": "ok",
-      "oai": "ok",
-      "doi": "ok",
-      "orcid": "warn",
-      "license": "ok",
-      "preservation": "ok"
+      "oai": "bad",
+      "doi": "bad",
+      "orcid": "bad",
+      "license": "bad",
+      "preservation": "bad"
     },
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 71,
+        "days_remaining": 69,
         "expires_at": "2027-03-11"
       },
-      "oai_valid": true,
+      "oai_valid": false,
       "oai_set": null,
-      "oai_earliest_datestamp": "2022-05-20T17:52:06Z",
-      "oai_sample_window": "from=2023-01-01",
-      "oai_records_sampled": 50,
-      "oai_metadata_formats": [
-        "marcxml",
-        "oai_dc",
-        "oai_marc",
-        "oai_openaire_jats",
-        "rfc1807"
-      ],
-      "dois_tested": 5,
-      "dois_resolved_crossref": 5,
-      "dois_sample": [
-        "10.37346/opusmagna.v16i01.4",
-        "10.37346/opusmagna.v16i01.5",
-        "10.37346/opusmagna.v16i01.6",
-        "10.37346/opusmagna.v16i01.7",
-        "10.37346/opusmagna.v16i01.8"
-      ],
-      "orcids_detected_oai": 2,
-      "orcids_detected_oai_alt": 2,
-      "oai_alt_format_with_orcid": "marcxml",
+      "oai_earliest_datestamp": null,
+      "oai_sample_window": "none",
+      "oai_records_sampled": 0,
+      "oai_metadata_formats": [],
+      "dois_tested": 0,
+      "dois_resolved_crossref": 0,
+      "dois_sample": [],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
       "orcids_detected_html": 0,
-      "license_label": "CC-BY 4.0",
-      "preservation_signals": [
-        "LOCKSS"
-      ]
+      "license_label": null,
+      "preservation_signals": []
     },
     "host_type": "independent",
     "cover_url": "https://opusmagna.cc.gob.gt/public/journals/1/cover_issue_24_es_ES.jpg"

@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T20:20:19Z",
-  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "generated_at": "2027-01-01T14:01:19Z",
+  "source_snapshot_sha256": "b5eb8e0621bb604f5703520bcd0c45d3e61b999f71fd6cf318855401a22a3770",
   "country_code": "HN",
   "badge_svg": "badges/UNAHINNOV.svg",
   "journal": {
     "slug": "UNAHINNOV",
     "name": "Revista UNAH INNOV@",
-    "repository_name_oai": "Revista UNAH INNOV@",
+    "repository_name_oai": null,
     "institution": "Universidad Nacional Autónoma de Honduras (UNAH)",
     "country_code": "HN",
     "issn": "2020-2023",
     "url": "https://camjol.info/index.php/UNAHINNOV",
     "oai_url": "https://camjol.info/index.php/UNAHINNOV/oai",
-    "http_status": 200,
-    "score": 35,
+    "http_status": null,
+    "score": 15,
     "grade": "Baja",
     "checks": {
       "ssl": "ok",
-      "oai": "ok",
+      "oai": "bad",
       "doi": "bad",
       "orcid": "bad",
       "license": "bad",
@@ -27,26 +27,29 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 41,
+        "days_remaining": 32,
         "expires_at": "2027-02-03"
       },
-      "oai_valid": true,
-      "oai_earliest_datestamp": "2023-10-20T20:57:21Z",
-      "oai_sample_window": "from=2023-01-01",
-      "oai_records_sampled": 50,
+      "oai_valid": false,
+      "oai_set": null,
+      "oai_earliest_datestamp": null,
+      "oai_sample_window": "none",
+      "oai_records_sampled": 0,
+      "oai_metadata_formats": [],
       "dois_tested": 0,
       "dois_resolved_crossref": 0,
       "dois_sample": [],
       "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
       "orcids_detected_html": 0,
       "license_label": null,
       "preservation_signals": [],
-      "orcids_crossref_tested": 0,
+      "orcids_article_html_hits": 0,
       "orcids_crossref_hits": 0,
-      "orcids_article_html_tested": 3,
-      "orcids_article_html_hits": 0
+      "orcids_crossref_tested": 0
     },
-    "cover_url": "https://camjol.info/public/journals/48/homepageImage_es_ES.jpg",
-    "host_type": "camjol"
+    "host_type": "camjol",
+    "cover_url": "https://camjol.info/public/journals/48/homepageImage_es_ES.jpg"
   }
 }

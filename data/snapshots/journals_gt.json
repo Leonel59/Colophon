@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "generated_at": "2026-12-29T22:49:05Z",
+  "generated_at": "2027-01-01T14:15:28Z",
   "region": "Guatemala (USAC + Portales Independientes)",
   "rubric_weights": {
     "ssl": 15,
@@ -12,131 +12,15 @@
   },
   "summary": {
     "journals_audited": 7,
-    "average_score": 76.4,
+    "average_score": 46.1,
     "ssl_ok": 7,
-    "oai_ok": 7,
-    "doi_ok": 6,
-    "orcid_ok": 2,
-    "license_ok": 5,
-    "preservation_ok": 2
+    "oai_ok": 4,
+    "doi_ok": 3,
+    "orcid_ok": 1,
+    "license_ok": 2,
+    "preservation_ok": 1
   },
   "journals": [
-    {
-      "slug": "gt-opusmagna",
-      "name": "Opus Magna Constitucional",
-      "repository_name_oai": "Opus Magna Constitucional",
-      "institution": "Corte de Constitucionalidad de Guatemala",
-      "country_code": "GT",
-      "issn": "2707-9856",
-      "url": "https://opusmagna.cc.gob.gt/index.php/revista",
-      "oai_url": "https://opusmagna.cc.gob.gt/index.php/revista/oai",
-      "http_status": 200,
-      "score": 92,
-      "grade": "Alta",
-      "checks": {
-        "ssl": "ok",
-        "oai": "ok",
-        "doi": "ok",
-        "orcid": "warn",
-        "license": "ok",
-        "preservation": "ok"
-      },
-      "evidence": {
-        "ssl": {
-          "status": "ok",
-          "days_remaining": 71,
-          "expires_at": "2027-03-11"
-        },
-        "oai_valid": true,
-        "oai_set": null,
-        "oai_earliest_datestamp": "2022-05-20T17:52:06Z",
-        "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 50,
-        "oai_metadata_formats": [
-          "marcxml",
-          "oai_dc",
-          "oai_marc",
-          "oai_openaire_jats",
-          "rfc1807"
-        ],
-        "dois_tested": 5,
-        "dois_resolved_crossref": 5,
-        "dois_sample": [
-          "10.37346/opusmagna.v16i01.4",
-          "10.37346/opusmagna.v16i01.5",
-          "10.37346/opusmagna.v16i01.6",
-          "10.37346/opusmagna.v16i01.7",
-          "10.37346/opusmagna.v16i01.8"
-        ],
-        "orcids_detected_oai": 2,
-        "orcids_detected_oai_alt": 2,
-        "oai_alt_format_with_orcid": "marcxml",
-        "orcids_detected_html": 0,
-        "license_label": "CC-BY 4.0",
-        "preservation_signals": [
-          "LOCKSS"
-        ]
-      },
-      "host_type": "independent",
-      "cover_url": "https://opusmagna.cc.gob.gt/public/journals/1/cover_issue_24_es_ES.jpg"
-    },
-    {
-      "slug": "gt-rcientifica",
-      "name": "Revista Científica",
-      "repository_name_oai": "Revista Científica",
-      "institution": "Universidad de San Carlos de Guatemala (USAC)",
-      "country_code": "GT",
-      "issn": "2070-8246",
-      "url": "https://rcientifica.usac.edu.gt/index.php/revista",
-      "oai_url": "https://rcientifica.usac.edu.gt/index.php/revista/oai",
-      "http_status": 200,
-      "score": 90,
-      "grade": "Alta",
-      "checks": {
-        "ssl": "ok",
-        "oai": "ok",
-        "doi": "ok",
-        "orcid": "ok",
-        "license": "ok",
-        "preservation": "bad"
-      },
-      "evidence": {
-        "ssl": {
-          "status": "ok",
-          "days_remaining": 71,
-          "expires_at": "2027-03-11"
-        },
-        "oai_valid": true,
-        "oai_set": null,
-        "oai_earliest_datestamp": "2021-11-29T19:34:16Z",
-        "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 50,
-        "oai_metadata_formats": [
-          "marcxml",
-          "oai_dc",
-          "oai_marc",
-          "oai_openaire_jats",
-          "rfc1807"
-        ],
-        "dois_tested": 5,
-        "dois_resolved_crossref": 5,
-        "dois_sample": [
-          "10.54495/rev.cientifica.v30i1.13",
-          "10.54495/rev.cientifica.v30i1.15",
-          "10.54495/rev.cientifica.v30i1.17",
-          "10.54495/rev.cientifica.v30i1.18",
-          "10.54495/rev.cientifica.v30i1.19"
-        ],
-        "orcids_detected_oai": 4,
-        "orcids_detected_oai_alt": 4,
-        "oai_alt_format_with_orcid": "marcxml",
-        "orcids_detected_html": 0,
-        "license_label": "CC-BY 4.0",
-        "preservation_signals": []
-      },
-      "host_type": "usac",
-      "cover_url": "https://rcientifica.usac.edu.gt/public/journals/1/cover_issue_50_es.png"
-    },
     {
       "slug": "gt-medicina-ufm",
       "name": "Revista de la Facultad de Medicina",
@@ -160,7 +44,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 68,
+          "days_remaining": 66,
           "expires_at": "2027-03-08"
         },
         "oai_valid": true,
@@ -197,62 +81,6 @@
       "cover_url": "https://revista-medicina.ufm.edu/public/journals/1/cover_issue_44_es.jpg"
     },
     {
-      "slug": "gt-cunsurori",
-      "name": "Revista Naturaleza, Sociedad y Ambiente",
-      "repository_name_oai": "Revista Naturaleza, Sociedad y Ambiente",
-      "institution": "USAC — Centro Universitario de Sur Oriente (CUNSURORI)",
-      "country_code": "GT",
-      "issn": "2313-786X",
-      "url": "https://revistacunsurori.com/index.php/revista",
-      "oai_url": "https://revistacunsurori.com/index.php/revista/oai",
-      "http_status": 200,
-      "score": 75,
-      "grade": "Media",
-      "checks": {
-        "ssl": "ok",
-        "oai": "ok",
-        "doi": "ok",
-        "orcid": "bad",
-        "license": "ok",
-        "preservation": "bad"
-      },
-      "evidence": {
-        "ssl": {
-          "status": "ok",
-          "days_remaining": 45,
-          "expires_at": "2027-02-13"
-        },
-        "oai_valid": true,
-        "oai_set": null,
-        "oai_earliest_datestamp": "2025-03-20T22:44:49Z",
-        "oai_sample_window": "from=2023-01-01",
-        "oai_records_sampled": 50,
-        "oai_metadata_formats": [
-          "marcxml",
-          "oai_dc",
-          "oai_marc",
-          "rfc1807"
-        ],
-        "dois_tested": 5,
-        "dois_resolved_crossref": 5,
-        "dois_sample": [
-          "10.37533/cunsurori.v1i1.1",
-          "10.37533/cunsurori.v1i1.2",
-          "10.37533/cunsurori.v1i1.3",
-          "10.37533/cunsurori.v1i1.4",
-          "10.37533/cunsurori.v1i1.5"
-        ],
-        "orcids_detected_oai": 0,
-        "orcids_detected_oai_alt": 0,
-        "oai_alt_format_with_orcid": null,
-        "orcids_detected_html": 0,
-        "license_label": "CC-BY 4.0",
-        "preservation_signals": []
-      },
-      "host_type": "usac",
-      "cover_url": "https://revistacunsurori.com/public/journals/1/cover_issue_15_es.png"
-    },
-    {
       "slug": "gt-psicologos",
       "name": "Revista Psicólogos",
       "repository_name_oai": "Revista Psicólogos",
@@ -275,8 +103,8 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 34,
-          "expires_at": "2027-02-02"
+          "days_remaining": 87,
+          "expires_at": "2027-03-30"
         },
         "oai_valid": true,
         "oai_set": null,
@@ -332,7 +160,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 69,
+          "days_remaining": 67,
           "expires_at": "2027-03-09"
         },
         "oai_valid": true,
@@ -388,7 +216,7 @@
       "evidence": {
         "ssl": {
           "status": "ok",
-          "days_remaining": 173,
+          "days_remaining": 171,
           "expires_at": "2027-06-21"
         },
         "oai_valid": true,
@@ -417,6 +245,141 @@
       },
       "host_type": "independent",
       "cover_url": "https://editorial.udv.edu.gt/public/journals/4/cover_issue_4_es_ES.jpg"
+    },
+    {
+      "slug": "gt-opusmagna",
+      "name": "Opus Magna Constitucional",
+      "repository_name_oai": null,
+      "institution": "Corte de Constitucionalidad de Guatemala",
+      "country_code": "GT",
+      "issn": "2707-9856",
+      "url": "https://opusmagna.cc.gob.gt/index.php/revista",
+      "oai_url": "https://opusmagna.cc.gob.gt/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 69,
+          "expires_at": "2027-03-11"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "independent",
+      "cover_url": "https://opusmagna.cc.gob.gt/public/journals/1/cover_issue_24_es_ES.jpg"
+    },
+    {
+      "slug": "gt-rcientifica",
+      "name": "Revista Científica",
+      "repository_name_oai": null,
+      "institution": "Universidad de San Carlos de Guatemala (USAC)",
+      "country_code": "GT",
+      "issn": "2070-8246",
+      "url": "https://rcientifica.usac.edu.gt/index.php/revista",
+      "oai_url": "https://rcientifica.usac.edu.gt/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 69,
+          "expires_at": "2027-03-11"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "usac",
+      "cover_url": "https://rcientifica.usac.edu.gt/public/journals/1/cover_issue_50_es.png"
+    },
+    {
+      "slug": "gt-cunsurori",
+      "name": "Revista Naturaleza, Sociedad y Ambiente",
+      "repository_name_oai": null,
+      "institution": "USAC — Centro Universitario de Sur Oriente (CUNSURORI)",
+      "country_code": "GT",
+      "issn": "2313-786X",
+      "url": "https://revistacunsurori.com/index.php/revista",
+      "oai_url": "https://revistacunsurori.com/index.php/revista/oai",
+      "http_status": null,
+      "score": 15,
+      "grade": "Baja",
+      "checks": {
+        "ssl": "ok",
+        "oai": "bad",
+        "doi": "bad",
+        "orcid": "bad",
+        "license": "bad",
+        "preservation": "bad"
+      },
+      "evidence": {
+        "ssl": {
+          "status": "ok",
+          "days_remaining": 42,
+          "expires_at": "2027-02-13"
+        },
+        "oai_valid": false,
+        "oai_set": null,
+        "oai_earliest_datestamp": null,
+        "oai_sample_window": "none",
+        "oai_records_sampled": 0,
+        "oai_metadata_formats": [],
+        "dois_tested": 0,
+        "dois_resolved_crossref": 0,
+        "dois_sample": [],
+        "orcids_detected_oai": 0,
+        "orcids_detected_oai_alt": 0,
+        "oai_alt_format_with_orcid": null,
+        "orcids_detected_html": 0,
+        "license_label": null,
+        "preservation_signals": []
+      },
+      "host_type": "usac",
+      "cover_url": "https://revistacunsurori.com/public/journals/1/cover_issue_15_es.png"
     }
   ]
 }

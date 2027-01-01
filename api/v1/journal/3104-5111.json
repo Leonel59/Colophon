@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-23T20:20:19Z",
-  "source_snapshot_sha256": "a8a0aa863dabdd18400bed7235d4de0585511bff6777e87578ddbba2fd1a6576",
+  "generated_at": "2027-01-01T14:01:19Z",
+  "source_snapshot_sha256": "b5eb8e0621bb604f5703520bcd0c45d3e61b999f71fd6cf318855401a22a3770",
   "country_code": "HN",
   "badge_svg": "badges/SAPIENTIA.svg",
   "journal": {
@@ -14,26 +14,33 @@
     "url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate",
     "oai_url": "https://revistas.unicah.edu/index.php/sapientia-postgraduate/oai",
     "http_status": 200,
-    "score": 90,
-    "grade": "Alta",
+    "score": 75,
+    "grade": "Media",
     "checks": {
       "ssl": "ok",
       "oai": "ok",
       "doi": "ok",
-      "orcid": "ok",
+      "orcid": "bad",
       "license": "ok",
       "preservation": "bad"
     },
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 53,
+        "days_remaining": 44,
         "expires_at": "2027-02-15"
       },
       "oai_valid": true,
+      "oai_set": null,
       "oai_earliest_datestamp": "2025-09-09T14:48:35Z",
       "oai_sample_window": "from=2023-01-01",
       "oai_records_sampled": 21,
+      "oai_metadata_formats": [
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
       "dois_tested": 5,
       "dois_resolved_crossref": 5,
       "dois_sample": [
@@ -44,13 +51,14 @@
         "10.63975/sp.14"
       ],
       "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
       "orcids_detected_html": 0,
       "license_label": "Creative Commons (vía OAI-PMH)",
       "preservation_signals": [],
-      "orcids_crossref_hits": 5,
-      "orcids_crossref_tested": 5,
       "orcids_article_html_hits": 2,
-      "orcids_article_html_tested": 3
+      "orcids_crossref_hits": 5,
+      "orcids_crossref_tested": 5
     },
     "host_type": "independent",
     "cover_url": "https://revistas.unicah.edu/public/journals/2/cover_issue_8_es.jpg"

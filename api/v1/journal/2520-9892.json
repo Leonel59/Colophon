@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2027-01-01T14:47:00Z",
+  "source_snapshot_sha256": "9f56ea93c316d2ef98dfd0a8a37982b2d6fca300f5badd87b09a810eba93b81d",
+  "country_code": "PA",
+  "badge_svg": "badges/pa-up-antataura.svg",
+  "journal": {
+    "slug": "pa-up-antataura",
+    "name": "Visión Antataura",
+    "repository_name_oai": "Visión Antataura",
+    "institution": "Universidad de Panamá (UP)",
+    "country_code": "PA",
+    "issn": "2520-9892",
+    "url": "https://revistas.up.ac.pa/index.php/antataura",
+    "oai_url": "https://revistas.up.ac.pa/index.php/antataura/oai",
+    "http_status": 200,
+    "score": 75,
+    "grade": "Media",
+    "checks": {
+      "ssl": "ok",
+      "oai": "ok",
+      "doi": "ok",
+      "orcid": "bad",
+      "license": "ok",
+      "preservation": "bad"
+    },
+    "evidence": {
+      "ssl": {
+        "status": "ok",
+        "days_remaining": 77,
+        "expires_at": "2027-03-20"
+      },
+      "oai_valid": true,
+      "oai_set": null,
+      "oai_earliest_datestamp": "2019-06-17T22:39:37Z",
+      "oai_sample_window": "from=2023-01-01",
+      "oai_records_sampled": 50,
+      "oai_metadata_formats": [
+        "jats",
+        "marcxml",
+        "oai_dc",
+        "oai_marc",
+        "rfc1807"
+      ],
+      "dois_tested": 5,
+      "dois_resolved_crossref": 5,
+      "dois_sample": [
+        "10.48204/j.vian.v7n1.a3923",
+        "10.48204/j.vian.v7n1.a3924",
+        "10.48204/j.vian.v7n1.a3925",
+        "10.48204/j.vian.v7n1.a3927",
+        "10.48204/j.vian.v7n1.a3928"
+      ],
+      "orcids_detected_oai": 0,
+      "orcids_detected_oai_alt": 0,
+      "oai_alt_format_with_orcid": null,
+      "orcids_detected_html": 0,
+      "license_label": "CC-BY-NC-SA 4.0",
+      "preservation_signals": []
+    },
+    "host_type": "up",
+    "cover_url": "https://revistas.up.ac.pa/public/journals/2/cover_issue_779_es_ES.jpg"
+  }
+}

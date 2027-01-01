@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T23:11:24Z",
-  "source_snapshot_sha256": "01a90eabfbb5e6bf0035e2d967ae98582d9cb5d2a488d9f3a5de16218e36e8a5",
+  "generated_at": "2027-01-01T14:21:49Z",
+  "source_snapshot_sha256": "c5effc238f153277dcd9b4fe22c6b79a77d7226219836616e8cb835191fa0512",
   "country_code": "SV",
   "badge_svg": "badges/ues-remi.svg",
   "journal": {
@@ -27,7 +27,7 @@
     "evidence": {
       "ssl": {
         "status": "ok",
-        "days_remaining": 22,
+        "days_remaining": 20,
         "expires_at": "2027-01-21"
       },
       "oai_valid": true,
